@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agentes de IA para abogados: ejemplos y cómo crear el tuyo</title>
+<meta name="description" content="Ejemplos de agentes de IA para abogados: revisar contratos, ordenar plazos y preparar borradores. Con ficha de ejemplo y casos reales del Agentario.">
+<meta name="author" content="Daniel Olivares Martínez">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://laexperienciaeselcodigo.com/agentes-para/abogados/">
+<meta name="theme-color" content="#E9EEF2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101B2C" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="La experiencia es el código">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Agentes de IA para abogados: ejemplos y cómo crear el tuyo">
+<meta property="og:description" content="Tres tareas que un abogado puede delegar a un agente de IA, una ficha de ejemplo y casos reales para empezar sin programar.">
+<meta property="og:url" content="https://laexperienciaeselcodigo.com/agentes-para/abogados/">
+<meta property="og:image" content="https://laexperienciaeselcodigo.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-11-29">
+<meta property="article:author" content="Daniel Olivares Martínez">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agentes de IA para abogados: ejemplos y cómo crear el tuyo">
+<meta name="twitter:description" content="Tres tareas que un abogado puede delegar a un agente de IA, una ficha de ejemplo y casos reales para empezar sin programar.">
+<meta name="twitter:image" content="https://laexperienciaeselcodigo.com/og.png">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,700&family=Playfair+Display:ital,wght@0,700;1,600&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://laexperienciaeselcodigo.com/agentes-para/abogados/#guia",
+      "headline": "Agentes de IA para abogados: ejemplos y cómo crear el tuyo",
+      "description": "Ejemplos de agentes de IA para abogados: revisar contratos, ordenar plazos y preparar borradores. Con ficha de ejemplo y casos reales del Agentario.",
+      "inLanguage": "es",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Person",
+        "@id": "https://laexperienciaeselcodigo.com/#autor",
+        "name": "Daniel Olivares Martínez",
+        "url": "https://www.linkedin.com/in/dolivares/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "La experiencia es el código",
+        "url": "https://laexperienciaeselcodigo.com/"
+      },
+      "image": "https://laexperienciaeselcodigo.com/og.png",
+      "mainEntityOfPage": "https://laexperienciaeselcodigo.com/agentes-para/abogados/",
+      "about": [
+        "Agentes de inteligencia artificial",
+        "Inteligencia artificial para abogados"
+      ],
+      "isPartOf": {
+        "@id": "https://laexperienciaeselcodigo.com/#sitio"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "La experiencia es el código",
+          "item": "https://laexperienciaeselcodigo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Agentes de IA por profesión",
+          "item": "https://laexperienciaeselcodigo.com/agentes-para/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agentes de IA para abogados",
+          "item": "https://laexperienciaeselcodigo.com/agentes-para/abogados/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Un agente de IA puede reemplazar a un abogado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Puede hacer la primera lectura, ordenar plazos y preparar borradores, pero el criterio, la estrategia y la responsabilidad frente al cliente siguen siendo del abogado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito saber programar para crear un agente para mi estudio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Lo que necesitas es explicar con precisión la tarea, sus reglas y cómo se reconoce un buen resultado. El código lo puede escribir un agente de programación a partir de esa ficha. La guía en seis pasos muestra la ruta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es seguro entregarle contratos de clientes a un agente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de la herramienta y de cómo la configures. Revisa sus condiciones de uso de datos, prefiere opciones que no usen tus documentos para entrenar y, mientras pruebas, trabaja con documentos sin datos que identifiquen al cliente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por cuál tarea conviene empezar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por una que haces seguido, con reglas claras y en la que sabes reconocer un buen resultado. La primera revisión de contratos de un mismo tipo suele ser un buen comienzo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribir la ficha y probarla conversando con un asistente de IA se puede hacer con planes gratuitos. Para que el agente trabaje por su cuenta se necesita una clave de API propia, que se paga por uso."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --paper: #E9EEF2;
+    --card: #FBFCFD;
+    --ink: #14233A;
+    --muted: #4E5E72;
+    --line: #C3CDD7;
+    --pencil: #C9962B;
+    --pencil-soft: #F2E4C2;
+    --on-pencil: #14233A;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #101B2C;
+      --card: #172538;
+      --ink: #E6ECF2;
+      --muted: #A3B1C2;
+      --line: #2C3D55;
+      --pencil: #E0B04A;
+      --pencil-soft: #3A3220;
+      --on-pencil: #101B2C;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Literata", Georgia, "Times New Roman", serif;
+    font-size: 1.1875rem; line-height: 1.7;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--pencil); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+  .sans { font-family: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 1rem; top: 1rem; background: var(--card); padding: .5rem 1rem; z-index: 10; }
+
+  header.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: calc(1.25rem + env(safe-area-inset-top, 0px)) 0 1.25rem; font-size: 1rem; }
+  header.top .marca { text-decoration: none; font-weight: 600; }
+  header.top nav { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; }
+  header.top nav a { text-decoration: none; }
+  header.top nav a:hover { text-decoration: underline; }
+  header.top nav a.nav-cta { background: var(--ink); color: var(--paper); padding: .45rem .9rem; border-radius: 3px; font-weight: 600; }
+
+  .btn { display: inline-block; padding: .8rem 1.25rem; font: 600 1rem/1.2 "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif; text-decoration: none; border-radius: 3px; border: 2px solid var(--ink); background: transparent; color: var(--ink); }
+  .btn.primary { background: var(--pencil); border-color: var(--pencil); color: var(--on-pencil); }
+  .btn:hover { filter: brightness(1.06); }
+
+  /* Cabeza de la guía */
+  .migas { font-size: .95rem; color: var(--muted); margin: 1.5rem 0 1rem; }
+  .migas a { color: var(--muted); }
+  /* Títulos con la misma letra de la tapa del libro */
+  h1, article h2 { font-family: "Playfair Display", Georgia, "Times New Roman", serif; }
+  h1 { font-size: clamp(2.2rem, 5.2vw, 3.9rem); line-height: 1.06; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 1.25rem; max-width: 20ch; font-variation-settings: "opsz" 72; }
+  .respuesta { font-size: clamp(1.2rem, 2.2vw, 1.4rem); line-height: 1.55; max-width: 40rem; margin: 0 0 1rem; }
+  .autor { font-size: 1rem; color: var(--muted); margin: 0 0 3rem; }
+
+  /* Cuerpo: índice lateral y texto */
+  .cuerpo { display: grid; grid-template-columns: 14rem minmax(0, 42rem); gap: 4rem; align-items: start; padding-bottom: 4rem; }
+  .toc { position: sticky; top: 1.5rem; font-size: 1rem; border-top: 2px solid var(--pencil); padding-top: .75rem; }
+  .toc p { margin: 0 0 .5rem; font-weight: 600; }
+  .toc ol { list-style: none; margin: 0; padding: 0; }
+  .toc li { padding: .3rem 0; line-height: 1.35; }
+  .toc a { text-decoration: none; color: var(--muted); }
+  .toc a:hover { color: var(--ink); text-decoration: underline; }
+
+  article h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; margin: 3.5rem 0 1rem; font-weight: 700; letter-spacing: -0.01em; }
+  article h2:first-child { margin-top: 0; }
+  article h3 { font-size: 1.3rem; line-height: 1.3; margin: 0 0 .4rem; }
+  article p { margin: 0 0 1.1rem; }
+  article ul { margin: 0 0 1.25rem; padding-left: 1.2rem; }
+  article li { margin-bottom: .45rem; }
+
+  .contraste { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; margin: 1.5rem 0 1.25rem; }
+  .contraste > div { background: var(--card); padding: 1.1rem 1.25rem; }
+  .contraste h3 { font-size: 1.05rem; margin-bottom: .35rem; }
+  .contraste p { margin: 0; font-size: 1.05rem; line-height: 1.55; color: var(--muted); }
+  .contraste .agente h3 { color: var(--ink); }
+  .contraste .agente { border-top: 3px solid var(--pencil); }
+
+  /* La ruta: es una secuencia real, por eso va numerada */
+  ol.ruta { list-style: none; margin: 1.5rem 0 0; padding: 0; counter-reset: paso; }
+  ol.ruta > li { counter-increment: paso; display: grid; grid-template-columns: 3.25rem 1fr; gap: 0 1rem; padding: 1.4rem 0; border-bottom: 1px dotted var(--line); }
+  ol.ruta > li:first-child { padding-top: .25rem; }
+  ol.ruta > li::before { content: counter(paso); font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--pencil); }
+  ol.ruta p { margin: 0 0 .6rem; }
+  ol.ruta p:last-child { margin-bottom: 0; }
+  ol.ruta .dato { font-size: 1rem; color: var(--muted); }
+
+  /* La ficha: el elemento propio del sitio */
+  .ficha { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1.6rem 1.75rem 1.4rem; margin: 1.75rem 0 1.5rem; transform: rotate(-.8deg);
+    box-shadow: 10px 12px 0 -2px color-mix(in srgb, var(--pencil) 35%, transparent); }
+  .ficha .f-titulo { font-size: 1.05rem; font-weight: 600; margin: 0 0 1rem; padding-bottom: .6rem; border-bottom: 2px solid var(--pencil); }
+  .ficha dl { margin: 0; }
+  .ficha dt { font-size: .95rem; color: var(--muted); font-weight: 500; }
+  .ficha dd { margin: 0 0 .9rem; padding-bottom: .9rem; border-bottom: 1px solid var(--line); font-size: 1.05rem; line-height: 1.45; }
+  .ficha dd:last-of-type { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+
+  .errores { margin: 1rem 0 0; padding: 0; list-style: none; }
+  .errores li { padding: .9rem 0; border-bottom: 1px dotted var(--line); margin: 0; }
+  .errores strong { display: block; }
+  .errores span { color: var(--muted); }
+
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary { cursor: pointer; list-style: none; padding: 1.05rem 2rem 1.05rem 0; font-size: 1.15rem; font-weight: 500; position: relative; line-height: 1.4; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: .25rem; top: .9rem; font-size: 1.5rem; line-height: 1; color: var(--muted); }
+  .faq details[open] summary::after { content: "−"; }
+  .faq details p { color: var(--muted); }
+
+  ul.casos { list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+  ul.casos li { border-bottom: 1px dotted var(--line); margin: 0; }
+  ul.casos a { display: block; padding: .85rem 0; text-decoration: none; }
+  ul.casos a:hover { text-decoration: underline; }
+
+  .sigue { background: var(--card); border-left: 6px solid var(--pencil); padding: 1.5rem 1.6rem; margin: 3.5rem 0 0; border-radius: 0 4px 4px 0; }
+  .sigue h2 { margin-top: 0; }
+  .sigue .acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+
+  footer { padding: 3rem 0 calc(4rem + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); font-size: 1rem; color: var(--muted); }
+  footer p { margin: 0 0 .4rem; }
+  footer a { color: var(--ink); }
+
+  @media (max-width: 900px) {
+    .cuerpo { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .toc { position: static; }
+    .ficha { transform: none; }
+  }
+  @media (max-width: 600px) {
+    header.top { flex-direction: column; align-items: flex-start; }
+    header.top nav { gap: .9rem 1.1rem; }
+    .contraste { grid-template-columns: 1fr; }
+    ol.ruta > li { grid-template-columns: 2.4rem 1fr; }
+    ol.ruta > li::before { font-size: 2.1rem; }
+  }
+
+  ul.casos .que { display: block; font-size: 1rem; color: var(--muted); line-height: 1.5; margin-top: .2rem; }
+  .testimonio { margin: 1.5rem 0; padding: 1.25rem 1.5rem; background: var(--card); border-left: 6px solid var(--pencil); border-radius: 0 4px 4px 0; }
+  .testimonio p { margin: 0 0 .6rem; font-style: italic; }
+  .testimonio footer { padding: 0; border: 0; font-size: 1rem; color: var(--muted); font-style: normal; }
+  .aprende { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; margin: 1.5rem 0 2.5rem; padding: 0; list-style: none; }
+  .aprende li { margin: 0; }
+  .aprende a { display: block; height: 100%; background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--pencil); border-radius: 4px; padding: 1.1rem 1.2rem; text-decoration: none; }
+  .aprende a:hover .t { text-decoration: underline; }
+  .aprende .t { display: block; font-weight: 700; line-height: 1.3; margin-bottom: .35rem; }
+  .aprende .d { display: block; font-size: 1rem; line-height: 1.5; color: var(--muted); }
+  .simple { max-width: 46rem; padding-bottom: 4rem; }
+  .simple h2 { font-family: "Playfair Display", Georgia, "Times New Roman", serif; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; margin: 3rem 0 1rem; }
+  .simple p { margin: 0 0 1.1rem; }
+</style>
+<script src="/pixeles.js" defer></script>
+</head>
+<body>
+  <a class="skip sans" href="#contenido">Saltar al contenido</a>
+  <div class="wrap">
+    <header class="top sans">
+      <a class="marca" href="/">La experiencia es el código</a>
+      <nav aria-label="Secciones">
+        <a href="/#como-funciona">El libro</a>
+        <a href="https://agentario.laexperienciaeselcodigo.com/">Agentario</a>
+        <a href="/capitulo-1/">Capítulo 1</a>
+        <a class="nav-cta" href="/#preventa">Precomprar</a>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <p class="migas sans"><a href="/">Inicio</a> / <a href="/agentes-para/">Agentes por profesión</a> / Abogados</p>
+      <h1>Agentes de IA para abogados: ejemplos y cómo crear el tuyo</h1>
+      <p class="respuesta">Un agente de IA no litiga ni firma por ti. Lo que sí puede hacer es la primera lectura de un contrato, el orden de los plazos y el borrador que después corriges. Aquí verás tres tareas concretas, una ficha de ejemplo y casos reales para partir.</p>
+      <p class="autor sans">Por <a href="https://www.linkedin.com/in/dolivares/" rel="author">Daniel Olivares Martínez</a>. Publicada el 29 de noviembre de 2026</p>
+
+      <div class="cuerpo">
+        <nav class="toc sans" aria-label="En esta página">
+          <p>En esta página</p>
+          <ol>
+            <li><a href="#que-hace">Qué puede hacer un agente</a></li>
+            <li><a href="#tareas">Tres tareas para delegar</a></li>
+            <li><a href="#ficha">Un ejemplo de ficha</a></li>
+            <li><a href="#casos">Casos reales</a></li>
+            <li><a href="#testimonio">Lo que dice un colega</a></li>
+            <li><a href="#cuidado">Dónde poner cuidado</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
+          </ol>
+        </nav>
+
+        <article>
+          <h2 id="que-hace">Qué puede hacer un agente de IA en la práctica jurídica</h2>
+          <p>Buena parte del trabajo de un abogado es lectura atenta: contratos, bases, resoluciones, correos de la contraparte. Esa lectura sigue reglas que conoces de memoria. Sabes qué cláusula te hace levantar la ceja, qué fecha no se puede pasar y qué falta en un documento antes de que nadie te lo diga.</p>
+          <p>Un <a href="/agentes-de-ia/">agente de IA</a> puede hacer esa primera pasada si alguien le explica esas reglas con precisión. Lee el documento, lo compara con tu criterio, marca lo que encuentra y te entrega un resultado ordenado para que tú decidas. La responsabilidad profesional no se delega; el trabajo repetitivo, sí.</p>
+          <p>La parte técnica ya no es el obstáculo. El código lo puede escribir otro agente a partir de tus instrucciones. Lo difícil es escribir esas instrucciones, y eso lo hace mejor quien tiene años de oficio.</p>
+
+          <h2 id="tareas">Tres tareas repetitivas que puedes delegar</h2>
+          <p>No hace falta partir por lo más complejo. Estas tres tareas aparecen en casi cualquier estudio o área legal y tienen reglas claras.</p>
+          <ol class="ruta">
+            <li>
+              <div>
+                <h3>Primera revisión de contratos</h3>
+                <p>El agente lee el contrato, lo compara con tu lista de cláusulas sensibles (multas, renovación automática, limitación de responsabilidad, jurisdicción) y te entrega una tabla con cada hallazgo, por qué importa y una redacción alternativa. Tú decides qué se negocia.</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3>Control de plazos y vencimientos</h3>
+                <p>Lee las resoluciones, notificaciones o contratos que le entregas, extrae cada fecha relevante y arma un calendario con lo que vence esta semana y lo que viene. Si una fecha no está clara, no la adivina: te la marca para revisar.</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3>Borradores a partir de un modelo</h3>
+                <p>Con tus propios modelos de escritos, cartas o contratos, el agente prepara un primer borrador con los datos del caso y deja resaltado todo lo que tuvo que suponer. Ahorras la parte mecánica y conservas tu estilo.</p>
+              </div>
+            </li>
+          </ol>
+
+          <h2 id="ficha">Un ejemplo de ficha de especificación</h2>
+          <p>Esta es una ficha posible para la primera tarea. Con ella, un agente ya sabe qué buscar en un contrato de prestación de servicios y qué no debe hacer nunca.</p>
+          <div class="ficha" role="figure" aria-label="Ejemplo de ficha de especificación para abogados">
+            <p class="f-titulo sans">Ficha de especificación · Revisión de contratos de servicios</p>
+            <dl>
+              <dt class="sans">Lo que sé hacer mejor que nadie</dt>
+              <dd>Leer un contrato de servicios y detectar en pocos minutos las cláusulas que dejan expuesto a mi cliente.</dd>
+              <dt class="sans">Lo que nunca se debe hacer</dt>
+              <dd>Dar por aprobado un contrato o enviarlo a la contraparte. El agente solo propone; la versión final la revisa y la envía un abogado.</dd>
+              <dt class="sans">Cómo sé que salió bien</dt>
+              <dd>Cada cláusula riesgosa aparece en la tabla con su número, el riesgo explicado en una línea y una redacción alternativa. Nada queda marcado como «revisar» sin decir por qué.</dd>
+              <dt class="sans">Qué recibe y qué entrega</dt>
+              <dd>Recibe el contrato en Word o PDF y mi lista de cláusulas sensibles. Entrega una tabla con cláusula, riesgo, propuesta y prioridad, más un resumen de cinco líneas para el cliente.</dd>
+              <dt class="sans">Cuándo se detiene y pregunta</dt>
+              <dd>Si el contrato está en otro idioma, cita una ley que no reconoce o tiene anexos que no recibió.</dd>
+            </dl>
+          </div>
+          <p>No hay una sola palabra técnica. Es tu criterio de siempre, escrito para que otro lo pueda aplicar. Si quieres escribir la tuya, la <a href="/ficha-de-especificacion/">plantilla de ficha de especificación</a> trae las siete preguntas y un ejemplo completo.</p>
+
+          <h2 id="casos">Casos reales del Agentario</h2>
+          <p>Estos casos vienen del <a href="https://agentario.laexperienciaeselcodigo.com/">Agentario</a>, la colección de más de 130 casos de uso de agentes de IA en español que acompaña al libro. Cada uno trae su encargo listo para copiar.</p>
+          <ul class="casos">
+            <li><a href="https://agentario.laexperienciaeselcodigo.com/casos/revisar-contrato-proveedor-clausulas/">Revisar un contrato con un proveedor y proponer cambios<span class="que">Devuelve una tabla con las cláusulas riesgosas, por qué lo son y una redacción alternativa para cada una.</span></a></li>
+            <li><a href="https://agentario.laexperienciaeselcodigo.com/casos/revisar-contrato-control-cambios/">Revisar un contrato en Word con control de cambios<span class="que">Dentro de Word, reescribe las cláusulas que le indicas y responde cada comentario al margen, todo como control de cambios para que tú aceptes o rechaces.</span></a></li>
+            <li><a href="https://agentario.laexperienciaeselcodigo.com/casos/revisar-contrato-arriendo/">Revisar un contrato de arriendo antes de firmar<span class="que">Resume el contrato en lenguaje simple y lista las cláusulas que conviene negociar o consultar.</span></a></li>
+            <li><a href="https://agentario.laexperienciaeselcodigo.com/casos/demanda-menor-cuantia-arrendador/">Preparar un reclamo por una garantía de arriendo no devuelta<span class="que">Cruza el reclamo con la respuesta de la otra parte, encuentra contradicciones y ayuda a redactar una declaración clara.</span></a></li>
+            <li><a href="https://agentario.laexperienciaeselcodigo.com/casos/licitacion-mercado-publico/">Analizar las bases de una licitación de Mercado Público<span class="que">Entrega requisitos, fechas clave, criterios de evaluación y documentos a preparar, y avisa qué requisito podría dejarte fuera.</span></a></li>
+          </ul>
+
+          <h2 id="testimonio">Lo que dice un colega que ya lo usa</h2>
+          <blockquote class="testimonio">
+            <p>[COMPLETAR: testimonio real de un abogado o una abogada entrevistado: qué tarea delegó a un agente, qué cambió en su semana y qué sigue revisando en persona.]</p>
+            <footer class="sans">[COMPLETAR: nombre, cargo y ciudad, con su autorización]</footer>
+          </blockquote>
+
+          <h2 id="cuidado">Dónde poner cuidado</h2>
+          <p>El secreto profesional sigue siendo tuyo. Antes de entregarle un documento a cualquier herramienta, revisa qué hace con los datos y si los usa para entrenar sus modelos. Cuando puedas, trabaja con versiones sin nombres ni datos que identifiquen al cliente.</p>
+          <p>Un agente también puede equivocarse con seguridad: citar mal una norma o leer una fecha al revés. Por eso la ficha dice qué nunca debe hacer, y por eso cada resultado lo revisa una persona. Pruébalo primero con contratos que ya revisaste tú, para comparar.</p>
+
+          <h2 id="preguntas">Preguntas frecuentes</h2>
+          <div class="faq">
+            <details><summary>¿Un agente de IA puede reemplazar a un abogado?</summary><p>No. Puede hacer la primera lectura, ordenar plazos y preparar borradores, pero el criterio, la estrategia y la responsabilidad frente al cliente siguen siendo del abogado.</p></details>
+            <details><summary>¿Necesito saber programar para crear un agente para mi estudio?</summary><p>No. Lo que necesitas es explicar con precisión la tarea, sus reglas y cómo se reconoce un buen resultado. El código lo puede escribir un agente de programación a partir de esa ficha. La <a href="/aprender-a-crear-agentes-de-ia/">guía en seis pasos</a> muestra la ruta.</p></details>
+            <details><summary>¿Es seguro entregarle contratos de clientes a un agente?</summary><p>Depende de la herramienta y de cómo la configures. Revisa sus condiciones de uso de datos, prefiere opciones que no usen tus documentos para entrenar y, mientras pruebas, trabaja con documentos sin datos que identifiquen al cliente.</p></details>
+            <details><summary>¿Por cuál tarea conviene empezar?</summary><p>Por una que haces seguido, con reglas claras y en la que sabes reconocer un buen resultado. La primera revisión de contratos de un mismo tipo suele ser un buen comienzo.</p></details>
+            <details><summary>¿Cuánto cuesta?</summary><p>Escribir la ficha y probarla conversando con un asistente de IA se puede hacer con planes gratuitos. Para que el agente trabaje por su cuenta se necesita una clave de API propia, que se paga por uso.</p></details>
+          </div>
+
+          <section class="sigue" aria-labelledby="sigue-t">
+            <h2 id="sigue-t">Tu criterio es la parte difícil</h2>
+            <p>Un agente para abogados es tan bueno como las reglas que le escribe alguien que conoce el oficio. <em>La experiencia es el código</em> enseña a escribir esas instrucciones, capítulo por capítulo. Se escribe en vivo: quienes precompran reciben cada capítulo apenas se libera, y la comunidad fundadora lo construye junto al autor.</p>
+            <div class="acciones">
+              <a class="btn primary" href="/ficha-de-especificacion/">Escribir mi ficha con la plantilla</a>
+              <a class="btn" href="/#preventa">Ver la preventa del libro</a>
+              <a class="btn" href="/#comunidad">Unirme a la comunidad</a>
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <p>Una guía de <a href="https://www.linkedin.com/in/dolivares/" rel="author">Daniel Olivares Martínez</a>, autor de <a href="/"><em>La experiencia es el código</em></a>, escrita desde Santiago de Chile.</p>
+      <p>Sigue con <a href="/agentes-de-ia/">qué es un agente de IA</a>, la <a href="/aprender-a-crear-agentes-de-ia/">guía para crear agentes de IA sin programar</a>, los <a href="/agentes-para/">agentes de IA por profesión</a> o lee gratis el <a href="/capitulo-1/">capítulo 1</a>.</p>
+      <p>Explora los casos de uso en el <a href="https://agentario.laexperienciaeselcodigo.com/">Agentario</a>.</p>
+      <p>© 2026 La experiencia es el código</p>
+    </div>
+  </footer>
+<!--
+  Medición de Agentario → libro, para pegar en laexperienciaeselcodigo.com
+  justo antes de </body>. Usa la misma cuenta de GoatCounter que Agentario
+  (agentario.goatcounter.com), así todo el recorrido queda en un solo panel.
+
+  Qué registra (todo aparece en el panel con el prefijo "libro/"):
+  - libro/visita/<origen>/<caso>     llegada al sitio del libro desde Agentario
+  - libro/ve-preventa/<origen>/<caso> la persona llegó a ver la sección #preventa
+  - libro/clic-pagar/<nivel>/<origen>/<caso> clic en un botón o enlace de pago
+  - libro/compra/<origen>/<caso>     llegada a una página de gracias (ver nota)
+
+  <origen> y <caso> salen de las marcas utm_medium y utm_content que pone
+  Agentario en cada enlace. Si la visita no viene de Agentario, se anota "directo".
+
+  Nota: para medir compras reales, configura en Mercado Pago la URL de retorno
+  de pago aprobado hacia una página de tu sitio cuya dirección contenga "gracias"
+  (por ejemplo https://laexperienciaeselcodigo.com/gracias).
+-->
+<script>
+(function () {
+  var GC = 'https://agentario.goatcounter.com/count';
+  var KEY = 'agentario-origen';
+  var p = new URLSearchParams(location.search);
+  var o = null;
+  try {
+    if (p.get('utm_source') === 'agentario') {
+      o = { medio: p.get('utm_medium') || 'otro', caso: p.get('utm_content') || 'sin-caso' };
+      sessionStorage.setItem(KEY, JSON.stringify(o));
+    } else {
+      o = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+    }
+  } catch (e) {}
+  var etiqueta = o ? o.medio + '/' + o.caso : 'directo';
+  var cola = [];
+  function contar(path, title, evento) {
+    var d = { path: path, title: title, event: !!evento };
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count(d); else cola.push(d);
+  }
+  var s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = GC;
+  s.dataset.goatcounterSettings = '{"no_onload":true}';
+  s.onload = function () { while (cola.length) window.goatcounter.count(cola.shift()); };
+  document.head.appendChild(s);
+
+  // Visita al sitio del libro (como página) y, si viene de Agentario, también como evento
+  contar('/sitio-libro' + location.pathname, 'Sitio del libro: ' + document.title);
+  if (o) contar('libro/visita/' + etiqueta, 'Llegó al libro desde Agentario · ' + etiqueta, true);
+
+  // Compra: página de gracias tras el pago
+  if (/gracias/i.test(location.pathname + location.hash)) contar('libro/compra/' + etiqueta, 'Compra del libro · ' + etiqueta, true);
+
+  // Vio la sección de preventa
+  function observarPreventa() {
+    var sec = document.getElementById('preventa');
+    if (!sec || !('IntersectionObserver' in window)) return;
+    var visto = false;
+    new IntersectionObserver(function (es, obs) {
+      if (!visto && es.some(function (x) { return x.isIntersecting; })) {
+        visto = true; obs.disconnect();
+        contar('libro/ve-preventa/' + etiqueta, 'Vio la preventa · ' + etiqueta, true);
+      }
+    }, { threshold: 0, rootMargin: '0px 0px -40% 0px' }).observe(sec);
+  }
+
+  // Clic en pagar: enlaces o botones dentro de #preventa, o cualquier enlace a Mercado Pago
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('a,button'); if (!t) return;
+    var href = t.getAttribute('href') || '';
+    var enPreventa = !!t.closest('#preventa');
+    if (!enPreventa && !/mercadopago|mpago\.la|checkout|pago/i.test(href)) return;
+    var nivel = (t.closest('[data-nivel]') && t.closest('[data-nivel]').getAttribute('data-nivel')) ||
+      (t.textContent || 'boton').trim().toLowerCase().replace(/[^a-z0-9áéíóúñ ]/g, '').replace(/\s+/g, '-').slice(0, 30);
+    contar('libro/clic-pagar/' + nivel + '/' + etiqueta, 'Clic en pagar: ' + nivel + ' · ' + etiqueta, true);
+  }, true);
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', observarPreventa); else observarPreventa();
+})();
+</script>
+</body>
+</html>
