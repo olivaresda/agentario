@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glosario de agentes de IA: 41 términos sin tecnicismos</title>
+<meta name="description" content="Agente, skill, MCP, prompt, contexto, clave de API y más: 41 términos de IA agéntica en español simple, con enlaces a las guías.">
+<meta name="author" content="Daniel Olivares Martínez">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://laexperienciaeselcodigo.com/glosario/">
+<meta name="theme-color" content="#E9EEF2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101B2C" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La experiencia es el código">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Glosario de agentes de IA: 41 términos sin tecnicismos">
+<meta property="og:description" content="Agente, skill, MCP, prompt, contexto, clave de API y más, explicados en español simple.">
+<meta property="og:url" content="https://laexperienciaeselcodigo.com/glosario/">
+<meta property="og:image" content="https://laexperienciaeselcodigo.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Glosario de agentes de IA">
+<meta name="twitter:description" content="Agente, skill, MCP, prompt, contexto, clave de API y más, explicados en español simple.">
+<meta name="twitter:image" content="https://laexperienciaeselcodigo.com/og.png">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,700&family=Playfair+Display:ital,wght@0,700;1,600&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://laexperienciaeselcodigo.com/glosario/#glosario",
+      "name": "Glosario de agentes de IA",
+      "description": "Términos de inteligencia artificial y agentes explicados sin tecnicismos.",
+      "inLanguage": "es",
+      "url": "https://laexperienciaeselcodigo.com/glosario/",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#a2a",
+          "name": "A2A (Agent2Agent)",
+          "description": "Estándar abierto con que un agente conversa y coordina trabajo con otros agentes. Es el complemento de MCP: MCP conecta al agente con herramientas y datos; A2A, con otros agentes.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#a2a",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#agente",
+          "name": "Agente de IA",
+          "description": "Programa que recibe un encargo y lo cumple por su cuenta en varios pasos: usa herramientas, decide dentro de las reglas que le diste y entrega un resultado.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#agente",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#agente-de-programacion",
+          "name": "Agente de programación",
+          "description": "Agente especializado en escribir código, ejecutar comandos y corregir errores a partir de instrucciones en lenguaje natural. En el libro es el constructor de tus agentes y también tu tutor.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#agente-de-programacion",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#alucinacion",
+          "name": "Alucinación",
+          "description": "Respuesta de un modelo de lenguaje que suena segura pero es falsa o inventada. Por eso un agente se evalúa con casos reales y su trabajo se revisa.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#alucinacion",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#api",
+          "name": "API",
+          "description": "Puerta de entrada con que un programa le pide algo a otro servicio. Cuando un agente usa un modelo de lenguaje, normalmente lo hace a través de la API del proveedor.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#api",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#env",
+          "name": "Archivo .env",
+          "description": "Archivo de texto donde se guardan claves y configuraciones secretas de un proyecto, fuera del código. Nunca se comparte ni se sube a un repositorio.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#env",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#gitignore",
+          "name": "Archivo .gitignore",
+          "description": "Lista de archivos que Git no debe guardar en el historial, como el .env con tus claves.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#gitignore",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#asistente",
+          "name": "Asistente de IA",
+          "description": "Programa conversacional, como Claude, ChatGPT o Gemini, que responde lo que le preguntas. Cuando además recibe herramientas y un encargo de varios pasos, empieza a trabajar como agente.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#asistente",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#automatizacion",
+          "name": "Automatización",
+          "description": "Secuencia fija de pasos que se ejecuta sola, como «cuando llegue un correo, guarda el adjunto». Es muy confiable mientras todo llegue igual; un agente, en cambio, puede adaptarse cuando algo cambia.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#automatizacion",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#chatbot",
+          "name": "Chatbot",
+          "description": "Programa que responde preguntas en una conversación. Tú haces el resto del trabajo con su respuesta. Un agente, en cambio, hace la tarea completa.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#chatbot",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#api-key",
+          "name": "Clave de API (API key)",
+          "description": "Código secreto que un programa presenta en cada solicitud a un servicio. Se cuida como una contraseña, porque quien la tiene puede usarla a tu nombre. Su uso se paga según el consumo.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#api-key",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#codigo-abierto",
+          "name": "Código abierto (open source)",
+          "description": "Software cuya licencia permite usarlo, estudiarlo, modificarlo y redistribuirlo, por ejemplo bajo Apache 2.0 o MIT. No es lo mismo que «pesos abiertos» ni que «fuente disponible».",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#codigo-abierto",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#comando",
+          "name": "Comando",
+          "description": "Orden escrita en la terminal. Se ejecuta al presionar Enter.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#comando",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#conocimiento-tacito",
+          "name": "Conocimiento tácito",
+          "description": "Lo que un experto sabe y usa con seguridad, pero no puede poner del todo en palabras. Escribir la ficha de un agente es hacerlo explícito.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#conocimiento-tacito",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#contexto",
+          "name": "Contexto",
+          "description": "Todo lo que el modelo tiene a la vista al responder: tus instrucciones, la conversación, los documentos y los resultados de las herramientas. Lo que no está en el contexto, el modelo no lo sabe.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#contexto",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#credencial",
+          "name": "Credencial",
+          "description": "Término general para cualquier prueba de identidad: contraseñas, claves de API o permisos que un servicio entrega a tu computador después de iniciar sesión.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#credencial",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#desplegar",
+          "name": "Desplegar",
+          "description": "Poner un agente a funcionar en un servidor para que otros lo usen, sin depender de que tu computador esté encendido.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#desplegar",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#encargo",
+          "name": "Encargo",
+          "description": "La instrucción que le das a un agente: qué hacer, con qué y qué entregar. En el Agentario cada caso trae su encargo listo para copiar.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#encargo",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#evaluacion",
+          "name": "Evaluación",
+          "description": "Medir qué tan bien hace su trabajo un agente con un conjunto de casos reales y su respuesta correcta. Como un agente no responde siempre igual, no basta con probarlo una vez.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#evaluacion",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#ficha",
+          "name": "Ficha de especificación",
+          "description": "Documento breve que describe la tarea de un agente con tus palabras: qué sabes hacer, qué nunca debe hacerse, cómo se reconoce un buen resultado, qué recibe y qué entrega. Es el 90 % del agente.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#ficha",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#git",
+          "name": "Git",
+          "description": "Programa que guarda el historial de cambios de un proyecto. Permite volver atrás si algo se rompe.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#git",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#herramienta",
+          "name": "Herramienta (tool)",
+          "description": "Acción concreta que un agente puede ejecutar: leer un archivo, correr un comando, consultar una planilla o enviar un correo. Dale solo las herramientas que la tarea necesita.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#herramienta",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#humano-en-el-ciclo",
+          "name": "Humano en el ciclo",
+          "description": "Diseño en que el agente se detiene y pide aprobación a una persona antes de una acción delicada, como pagar, enviar o borrar.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#humano-en-el-ciclo",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#ia-agentica",
+          "name": "IA agéntica",
+          "description": "Inteligencia artificial que no solo responde: planifica, usa herramientas y ejecuta tareas de varios pasos hasta entregar un resultado.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#ia-agentica",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#ia-generativa",
+          "name": "IA generativa",
+          "description": "Inteligencia artificial que crea contenido a pedido: textos, imágenes, resúmenes. La IA agéntica usa esa capacidad para actuar.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#ia-generativa",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#instrucciones-de-sistema",
+          "name": "Instrucciones de sistema",
+          "description": "Texto fijo que acompaña cada conversación de un agente y le dice quién es, qué debe hacer y qué no. Es donde termina buena parte de tu ficha.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#instrucciones-de-sistema",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#mcp",
+          "name": "MCP (Model Context Protocol)",
+          "description": "Estándar abierto con que un agente se conecta a herramientas y datos externos, como una planilla, un CRM o una base de datos. Nació en Anthropic y hoy lo gobierna una fundación bajo la Linux Foundation.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#mcp",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#llm",
+          "name": "Modelo de lenguaje (LLM)",
+          "description": "El motor que entiende y produce texto dentro de un asistente o un agente, como los modelos detrás de Claude, ChatGPT o Gemini. Por sí solo conversa; con herramientas, actúa.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#llm",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#observabilidad",
+          "name": "Observabilidad",
+          "description": "Ver qué hace un agente mientras trabaja: qué decidió, qué herramienta usó y cuánto tardó, para detectar errores en operación.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#observabilidad",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#pesos-abiertos",
+          "name": "Pesos abiertos (open weights)",
+          "description": "Modelos de lenguaje cuyos parámetros se pueden descargar y ejecutar en tu propio equipo. No todos usan licencias de código abierto.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#pesos-abiertos",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#plataforma-de-automatizacion",
+          "name": "Plataforma de automatización",
+          "description": "Servicio como n8n, Make o Zapier que conecta aplicaciones en flujos de pasos, sin programar, y hoy permite sumar IA en medio.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#plataforma-de-automatizacion",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#prompt",
+          "name": "Prompt",
+          "description": "El texto que le escribes a un modelo de lenguaje para pedirle algo. Un buen prompt es concreto: dice qué hacer, con qué datos y cómo debe verse el resultado.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#prompt",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#rag",
+          "name": "RAG (generación aumentada por recuperación)",
+          "description": "Técnica en que el agente busca primero en tus documentos la información relevante y la usa para responder, en vez de depender solo de lo que el modelo sabe.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#rag",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#multiagente",
+          "name": "Sistema multiagente",
+          "description": "Varios agentes que se reparten un trabajo, cada uno con su especialidad, y se coordinan entre sí.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#multiagente",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#skill",
+          "name": "Skill",
+          "description": "Conocimiento empaquetado que le dice a un agente cómo y cuándo hacer bien un tipo de trabajo. Funciona como un manual de procedimientos y puede incluir herramientas propias.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#skill",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#terminal",
+          "name": "Terminal",
+          "description": "Ventana donde se escriben órdenes de texto al computador. En macOS se llama Terminal; en Windows, el libro usa la ventana de Ubuntu que se instala con WSL.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#terminal",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#token",
+          "name": "Token",
+          "description": "Unidad en que un modelo de lenguaje mide el texto; equivale aproximadamente a un fragmento de palabra. El uso de la API se cobra por tokens.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#token",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#traza",
+          "name": "Traza",
+          "description": "Registro paso a paso de lo que hizo un agente en una tarea. Sirve para entender por qué llegó a un resultado, como un libro de obra.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#traza",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#ventana-de-contexto",
+          "name": "Ventana de contexto",
+          "description": "Cantidad máxima de texto, medida en tokens, que un modelo puede tener a la vista a la vez. Si la conversación la supera, lo más antiguo se pierde o se resume.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#ventana-de-contexto",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#voz-silver",
+          "name": "Voz Silver",
+          "description": "Sección de cada capítulo del libro que da voz a profesionales de más de 50 años y reflexiona sobre la dimensión humana de aprender a trabajar con IA.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#voz-silver",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://laexperienciaeselcodigo.com/glosario/#wsl",
+          "name": "WSL",
+          "description": "Subsistema de Windows para Linux. Permite usar en Windows las mismas herramientas de terminal que en macOS o Linux.",
+          "url": "https://laexperienciaeselcodigo.com/glosario/#wsl",
+          "inDefinedTermSet": "https://laexperienciaeselcodigo.com/glosario/#glosario"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "La experiencia es el código",
+          "item": "https://laexperienciaeselcodigo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Glosario de agentes de IA",
+          "item": "https://laexperienciaeselcodigo.com/glosario/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --paper: #E9EEF2;
+    --card: #FBFCFD;
+    --ink: #14233A;
+    --muted: #4E5E72;
+    --line: #C3CDD7;
+    --pencil: #C9962B;
+    --pencil-soft: #F2E4C2;
+    --on-pencil: #14233A;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #101B2C;
+      --card: #172538;
+      --ink: #E6ECF2;
+      --muted: #A3B1C2;
+      --line: #2C3D55;
+      --pencil: #E0B04A;
+      --pencil-soft: #3A3220;
+      --on-pencil: #101B2C;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Literata", Georgia, "Times New Roman", serif;
+    font-size: 1.1875rem; line-height: 1.7;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--pencil); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+  .sans { font-family: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 1rem; top: 1rem; background: var(--card); padding: .5rem 1rem; z-index: 10; }
+
+  header.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: calc(1.25rem + env(safe-area-inset-top, 0px)) 0 1.25rem; font-size: 1rem; }
+  header.top .marca { text-decoration: none; font-weight: 600; }
+  header.top nav { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; }
+  header.top nav a { text-decoration: none; }
+  header.top nav a:hover { text-decoration: underline; }
+  header.top nav a.nav-cta { background: var(--ink); color: var(--paper); padding: .45rem .9rem; border-radius: 3px; font-weight: 600; }
+
+  .btn { display: inline-block; padding: .8rem 1.25rem; font: 600 1rem/1.2 "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif; text-decoration: none; border-radius: 3px; border: 2px solid var(--ink); background: transparent; color: var(--ink); }
+  .btn.primary { background: var(--pencil); border-color: var(--pencil); color: var(--on-pencil); }
+  .btn:hover { filter: brightness(1.06); }
+
+  /* Cabeza de la guía */
+  .migas { font-size: .95rem; color: var(--muted); margin: 1.5rem 0 1rem; }
+  .migas a { color: var(--muted); }
+  /* Títulos con la misma letra de la tapa del libro */
+  h1, article h2 { font-family: "Playfair Display", Georgia, "Times New Roman", serif; }
+  h1 { font-size: clamp(2.2rem, 5.2vw, 3.9rem); line-height: 1.06; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 1.25rem; max-width: 20ch; font-variation-settings: "opsz" 72; }
+  .respuesta { font-size: clamp(1.2rem, 2.2vw, 1.4rem); line-height: 1.55; max-width: 40rem; margin: 0 0 1rem; }
+  .autor { font-size: 1rem; color: var(--muted); margin: 0 0 3rem; }
+
+  /* Cuerpo: índice lateral y texto */
+  .cuerpo { display: grid; grid-template-columns: 14rem minmax(0, 42rem); gap: 4rem; align-items: start; padding-bottom: 4rem; }
+  .toc { position: sticky; top: 1.5rem; font-size: 1rem; border-top: 2px solid var(--pencil); padding-top: .75rem; }
+  .toc p { margin: 0 0 .5rem; font-weight: 600; }
+  .toc ol { list-style: none; margin: 0; padding: 0; }
+  .toc li { padding: .3rem 0; line-height: 1.35; }
+  .toc a { text-decoration: none; color: var(--muted); }
+  .toc a:hover { color: var(--ink); text-decoration: underline; }
+
+  article h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; margin: 3.5rem 0 1rem; font-weight: 700; letter-spacing: -0.01em; }
+  article h2:first-child { margin-top: 0; }
+  article h3 { font-size: 1.3rem; line-height: 1.3; margin: 0 0 .4rem; }
+  article p { margin: 0 0 1.1rem; }
+  article ul { margin: 0 0 1.25rem; padding-left: 1.2rem; }
+  article li { margin-bottom: .45rem; }
+
+  .contraste { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; margin: 1.5rem 0 1.25rem; }
+  .contraste > div { background: var(--card); padding: 1.1rem 1.25rem; }
+  .contraste h3 { font-size: 1.05rem; margin-bottom: .35rem; }
+  .contraste p { margin: 0; font-size: 1.05rem; line-height: 1.55; color: var(--muted); }
+  .contraste .agente h3 { color: var(--ink); }
+  .contraste .agente { border-top: 3px solid var(--pencil); }
+
+  /* La ruta: es una secuencia real, por eso va numerada */
+  ol.ruta { list-style: none; margin: 1.5rem 0 0; padding: 0; counter-reset: paso; }
+  ol.ruta > li { counter-increment: paso; display: grid; grid-template-columns: 3.25rem 1fr; gap: 0 1rem; padding: 1.4rem 0; border-bottom: 1px dotted var(--line); }
+  ol.ruta > li:first-child { padding-top: .25rem; }
+  ol.ruta > li::before { content: counter(paso); font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--pencil); }
+  ol.ruta p { margin: 0 0 .6rem; }
+  ol.ruta p:last-child { margin-bottom: 0; }
+  ol.ruta .dato { font-size: 1rem; color: var(--muted); }
+
+  /* La ficha: el elemento propio del sitio */
+  .ficha { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1.6rem 1.75rem 1.4rem; margin: 1.75rem 0 1.5rem; transform: rotate(-.8deg);
+    box-shadow: 10px 12px 0 -2px color-mix(in srgb, var(--pencil) 35%, transparent); }
+  .ficha .f-titulo { font-size: 1.05rem; font-weight: 600; margin: 0 0 1rem; padding-bottom: .6rem; border-bottom: 2px solid var(--pencil); }
+  .ficha dl { margin: 0; }
+  .ficha dt { font-size: .95rem; color: var(--muted); font-weight: 500; }
+  .ficha dd { margin: 0 0 .9rem; padding-bottom: .9rem; border-bottom: 1px solid var(--line); font-size: 1.05rem; line-height: 1.45; }
+  .ficha dd:last-of-type { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+
+  .errores { margin: 1rem 0 0; padding: 0; list-style: none; }
+  .errores li { padding: .9rem 0; border-bottom: 1px dotted var(--line); margin: 0; }
+  .errores strong { display: block; }
+  .errores span { color: var(--muted); }
+
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary { cursor: pointer; list-style: none; padding: 1.05rem 2rem 1.05rem 0; font-size: 1.15rem; font-weight: 500; position: relative; line-height: 1.4; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: .25rem; top: .9rem; font-size: 1.5rem; line-height: 1; color: var(--muted); }
+  .faq details[open] summary::after { content: "−"; }
+  .faq details p { color: var(--muted); }
+
+  ul.casos { list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+  ul.casos li { border-bottom: 1px dotted var(--line); margin: 0; }
+  ul.casos a { display: block; padding: .85rem 0; text-decoration: none; }
+  ul.casos a:hover { text-decoration: underline; }
+
+  .sigue { background: var(--card); border-left: 6px solid var(--pencil); padding: 1.5rem 1.6rem; margin: 3.5rem 0 0; border-radius: 0 4px 4px 0; }
+  .sigue h2 { margin-top: 0; }
+  .sigue .acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+
+  footer { padding: 3rem 0 calc(4rem + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); font-size: 1rem; color: var(--muted); }
+  footer p { margin: 0 0 .4rem; }
+  footer a { color: var(--ink); }
+
+  @media (max-width: 900px) {
+    .cuerpo { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .toc { position: static; }
+    .ficha { transform: none; }
+  }
+  @media (max-width: 600px) {
+    header.top { flex-direction: column; align-items: flex-start; }
+    header.top nav { gap: .9rem 1.1rem; }
+    .contraste { grid-template-columns: 1fr; }
+    ol.ruta > li { grid-template-columns: 2.4rem 1fr; }
+    ol.ruta > li::before { font-size: 2.1rem; }
+  }
+  .letras { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: 1.05rem; margin: 0 0 2rem; }
+  .letras a { text-decoration: none; font-weight: 600; }
+  .letras a:hover { text-decoration: underline; }
+  dl.glosario { margin: 0 0 1rem; }
+  dl.glosario dt { font-size: 1.25rem; font-weight: 700; margin-top: 1.4rem; scroll-margin-top: 1.5rem; }
+  dl.glosario dt dfn { font-style: normal; }
+  dl.glosario dt:target { background: var(--pencil-soft); }
+  dl.glosario .ancla { font-size: 1rem; color: var(--muted); text-decoration: none; margin-left: .25rem; }
+  dl.glosario dd { margin: .3rem 0 0; padding-bottom: 1rem; border-bottom: 1px dotted var(--line); }
+  dl.glosario dd p { margin: 0 0 .4rem; }
+  dl.glosario .ver { font-size: .95rem; color: var(--muted); margin: 0; }
+  dl.glosario .ver a { color: var(--muted); }
+</style>
+<script src="/pixeles.js" defer></script>
+</head>
+<body>
+  <a class="skip sans" href="#contenido">Saltar al contenido</a>
+  <div class="wrap">
+    <header class="top sans">
+      <a class="marca" href="/">La experiencia es el código</a>
+      <nav aria-label="Secciones">
+        <a href="/#como-funciona">El libro</a>
+        <a href="https://agentario.laexperienciaeselcodigo.com/">Agentario</a>
+        <a href="/capitulo-1/">Capítulo 1</a>
+        <a class="nav-cta" href="/#preventa">Precomprar</a>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <p class="migas sans"><a href="/">Inicio</a> / Glosario</p>
+      <h1>Glosario de agentes de IA</h1>
+      <p class="respuesta">Las palabras que aparecen cuando empiezas a trabajar con agentes de IA, explicadas sin tecnicismos. Cada término tiene su propio enlace, para que puedas compartirlo.</p>
+      <p class="autor sans">Por <a href="https://www.linkedin.com/in/dolivares/" rel="author">Daniel Olivares Martínez</a>. 41 términos. Actualizado el 6 de diciembre de 2026</p>
+
+      <div class="cuerpo">
+        <nav class="toc sans" aria-label="Guías relacionadas">
+          <p>Guías para seguir</p>
+          <ol>
+            <li><a href="/agentes-de-ia/">Qué es un agente de IA</a></li>
+            <li><a href="/ia-agentica/">Qué es la IA agéntica</a></li>
+            <li><a href="/aprender-a-crear-agentes-de-ia/">Crear agentes sin programar</a></li>
+            <li><a href="/ficha-de-especificacion/">Plantilla de ficha</a></li>
+            <li><a href="/herramientas-para-crear-agentes/">Comparativa de herramientas</a></li>
+            <li><a href="/aprender-ia-despues-de-los-50/">Aprender IA después de los 50</a></li>
+            <li><a href="/capitulo-1/">Capítulo 1 gratis</a></li>
+          </ol>
+        </nav>
+
+        <article>
+          <nav class="letras sans" aria-label="Letras del glosario"><a href="#letra-a">A</a> <a href="#letra-c">C</a> <a href="#letra-d">D</a> <a href="#letra-e">E</a> <a href="#letra-f">F</a> <a href="#letra-g">G</a> <a href="#letra-h">H</a> <a href="#letra-i">I</a> <a href="#letra-m">M</a> <a href="#letra-o">O</a> <a href="#letra-p">P</a> <a href="#letra-r">R</a> <a href="#letra-s">S</a> <a href="#letra-t">T</a> <a href="#letra-v">V</a> <a href="#letra-w">W</a></nav>
+          <h2 id="letra-a">A</h2>
+          <dl class="glosario">
+            <dt id="a2a"><dfn>A2A (Agent2Agent)</dfn> <a class="ancla" href="#a2a" aria-label="Enlace a A2A (Agent2Agent)">#</a></dt>
+            <dd><p>Estándar abierto con que un agente conversa y coordina trabajo con otros agentes. Es el complemento de MCP: MCP conecta al agente con herramientas y datos; A2A, con otros agentes.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-1">Capítulo 1: el stack tecnológico</a></p></dd>
+            <dt id="agente"><dfn>Agente de IA</dfn> <a class="ancla" href="#agente" aria-label="Enlace a Agente de IA">#</a></dt>
+            <dd><p>Programa que recibe un encargo y lo cumple por su cuenta en varios pasos: usa herramientas, decide dentro de las reglas que le diste y entrega un resultado.</p><p class="ver sans">Más en: <a href="/agentes-de-ia/">Qué es un agente de IA</a></p></dd>
+            <dt id="agente-de-programacion"><dfn>Agente de programación</dfn> <a class="ancla" href="#agente-de-programacion" aria-label="Enlace a Agente de programación">#</a></dt>
+            <dd><p>Agente especializado en escribir código, ejecutar comandos y corregir errores a partir de instrucciones en lenguaje natural. En el libro es el constructor de tus agentes y también tu tutor.</p><p class="ver sans">Más en: <a href="/aprender-a-crear-agentes-de-ia/">Guía para crear agentes sin programar</a> · <a href="/capitulo-1/">Capítulo 1</a></p></dd>
+            <dt id="alucinacion"><dfn>Alucinación</dfn> <a class="ancla" href="#alucinacion" aria-label="Enlace a Alucinación">#</a></dt>
+            <dd><p>Respuesta de un modelo de lenguaje que suena segura pero es falsa o inventada. Por eso un agente se evalúa con casos reales y su trabajo se revisa.</p><p class="ver sans">Más en: <a href="/agentes-de-ia/">Qué es un agente de IA</a></p></dd>
+            <dt id="api"><dfn>API</dfn> <a class="ancla" href="#api" aria-label="Enlace a API">#</a></dt>
+            <dd><p>Puerta de entrada con que un programa le pide algo a otro servicio. Cuando un agente usa un modelo de lenguaje, normalmente lo hace a través de la API del proveedor.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-3">Capítulo 1: autenticación</a></p></dd>
+            <dt id="env"><dfn>Archivo .env</dfn> <a class="ancla" href="#env" aria-label="Enlace a Archivo .env">#</a></dt>
+            <dd><p>Archivo de texto donde se guardan claves y configuraciones secretas de un proyecto, fuera del código. Nunca se comparte ni se sube a un repositorio.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-3">Capítulo 1: autenticación</a></p></dd>
+            <dt id="gitignore"><dfn>Archivo .gitignore</dfn> <a class="ancla" href="#gitignore" aria-label="Enlace a Archivo .gitignore">#</a></dt>
+            <dd><p>Lista de archivos que Git no debe guardar en el historial, como el .env con tus claves.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-3">Capítulo 1: autenticación</a></p></dd>
+            <dt id="asistente"><dfn>Asistente de IA</dfn> <a class="ancla" href="#asistente" aria-label="Enlace a Asistente de IA">#</a></dt>
+            <dd><p>Programa conversacional, como Claude, ChatGPT o Gemini, que responde lo que le preguntas. Cuando además recibe herramientas y un encargo de varios pasos, empieza a trabajar como agente.</p><p class="ver sans">Más en: <a href="/agentes-de-ia/">Qué es un agente de IA</a> · <a href="/herramientas-para-crear-agentes/">Comparativa de herramientas</a></p></dd>
+            <dt id="automatizacion"><dfn>Automatización</dfn> <a class="ancla" href="#automatizacion" aria-label="Enlace a Automatización">#</a></dt>
+            <dd><p>Secuencia fija de pasos que se ejecuta sola, como «cuando llegue un correo, guarda el adjunto». Es muy confiable mientras todo llegue igual; un agente, en cambio, puede adaptarse cuando algo cambia.</p><p class="ver sans">Más en: <a href="/agentes-de-ia/">Qué es un agente de IA</a> · <a href="/herramientas-para-crear-agentes/">n8n, Make y Zapier</a></p></dd>
+          </dl>
+          <h2 id="letra-c">C</h2>
+          <dl class="glosario">
+            <dt id="chatbot"><dfn>Chatbot</dfn> <a class="ancla" href="#chatbot" aria-label="Enlace a Chatbot">#</a></dt>
+            <dd><p>Programa que responde preguntas en una conversación. Tú haces el resto del trabajo con su respuesta. Un agente, en cambio, hace la tarea completa.</p><p class="ver sans">Más en: <a href="/aprender-a-crear-agentes-de-ia/#que-es">Chatbot y agente</a></p></dd>
+            <dt id="api-key"><dfn>Clave de API (API key)</dfn> <a class="ancla" href="#api-key" aria-label="Enlace a Clave de API (API key)">#</a></dt>
+            <dd><p>Código secreto que un programa presenta en cada solicitud a un servicio. Se cuida como una contraseña, porque quien la tiene puede usarla a tu nombre. Su uso se paga según el consumo.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-3">Capítulo 1: autenticación</a></p></dd>
+            <dt id="codigo-abierto"><dfn>Código abierto (open source)</dfn> <a class="ancla" href="#codigo-abierto" aria-label="Enlace a Código abierto (open source)">#</a></dt>
+            <dd><p>Software cuya licencia permite usarlo, estudiarlo, modificarlo y redistribuirlo, por ejemplo bajo Apache 2.0 o MIT. No es lo mismo que «pesos abiertos» ni que «fuente disponible».</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-1">Capítulo 1: el stack tecnológico</a></p></dd>
+            <dt id="comando"><dfn>Comando</dfn> <a class="ancla" href="#comando" aria-label="Enlace a Comando">#</a></dt>
+            <dd><p>Orden escrita en la terminal. Se ejecuta al presionar Enter.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-2">Capítulo 1: instalación guiada</a></p></dd>
+            <dt id="conocimiento-tacito"><dfn>Conocimiento tácito</dfn> <a class="ancla" href="#conocimiento-tacito" aria-label="Enlace a Conocimiento tácito">#</a></dt>
+            <dd><p>Lo que un experto sabe y usa con seguridad, pero no puede poner del todo en palabras. Escribir la ficha de un agente es hacerlo explícito.</p><p class="ver sans">Más en: <a href="/aprender-ia-despues-de-los-50/#prudencia">Aprender IA después de los 50</a></p></dd>
+            <dt id="contexto"><dfn>Contexto</dfn> <a class="ancla" href="#contexto" aria-label="Enlace a Contexto">#</a></dt>
+            <dd><p>Todo lo que el modelo tiene a la vista al responder: tus instrucciones, la conversación, los documentos y los resultados de las herramientas. Lo que no está en el contexto, el modelo no lo sabe.</p><p class="ver sans">Más en: <a href="/agentes-de-ia/">Qué es un agente de IA</a></p></dd>
+            <dt id="credencial"><dfn>Credencial</dfn> <a class="ancla" href="#credencial" aria-label="Enlace a Credencial">#</a></dt>
+            <dd><p>Término general para cualquier prueba de identidad: contraseñas, claves de API o permisos que un servicio entrega a tu computador después de iniciar sesión.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-3">Capítulo 1: autenticación</a></p></dd>
+          </dl>
+          <h2 id="letra-d">D</h2>
+          <dl class="glosario">
+            <dt id="desplegar"><dfn>Desplegar</dfn> <a class="ancla" href="#desplegar" aria-label="Enlace a Desplegar">#</a></dt>
+            <dd><p>Poner un agente a funcionar en un servidor para que otros lo usen, sin depender de que tu computador esté encendido.</p><p class="ver sans">Más en: <a href="/capitulo-1/">Capítulo 1</a></p></dd>
+          </dl>
+          <h2 id="letra-e">E</h2>
+          <dl class="glosario">
+            <dt id="encargo"><dfn>Encargo</dfn> <a class="ancla" href="#encargo" aria-label="Enlace a Encargo">#</a></dt>
+            <dd><p>La instrucción que le das a un agente: qué hacer, con qué y qué entregar. En el Agentario cada caso trae su encargo listo para copiar.</p><p class="ver sans">Más en: <a href="https://agentario.laexperienciaeselcodigo.com/">Agentario</a></p></dd>
+            <dt id="evaluacion"><dfn>Evaluación</dfn> <a class="ancla" href="#evaluacion" aria-label="Enlace a Evaluación">#</a></dt>
+            <dd><p>Medir qué tan bien hace su trabajo un agente con un conjunto de casos reales y su respuesta correcta. Como un agente no responde siempre igual, no basta con probarlo una vez.</p><p class="ver sans">Más en: <a href="/aprender-a-crear-agentes-de-ia/#ruta">Paso 6 de la ruta</a></p></dd>
+          </dl>
+          <h2 id="letra-f">F</h2>
+          <dl class="glosario">
+            <dt id="ficha"><dfn>Ficha de especificación</dfn> <a class="ancla" href="#ficha" aria-label="Enlace a Ficha de especificación">#</a></dt>
+            <dd><p>Documento breve que describe la tarea de un agente con tus palabras: qué sabes hacer, qué nunca debe hacerse, cómo se reconoce un buen resultado, qué recibe y qué entrega. Es el 90 % del agente.</p><p class="ver sans">Más en: <a href="/ficha-de-especificacion/">Plantilla de ficha</a> · <a href="/aprender-a-crear-agentes-de-ia/#ficha">Ejemplo de ficha</a></p></dd>
+          </dl>
+          <h2 id="letra-g">G</h2>
+          <dl class="glosario">
+            <dt id="git"><dfn>Git</dfn> <a class="ancla" href="#git" aria-label="Enlace a Git">#</a></dt>
+            <dd><p>Programa que guarda el historial de cambios de un proyecto. Permite volver atrás si algo se rompe.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-2">Capítulo 1: instalación guiada</a></p></dd>
+          </dl>
+          <h2 id="letra-h">H</h2>
+          <dl class="glosario">
+            <dt id="herramienta"><dfn>Herramienta (tool)</dfn> <a class="ancla" href="#herramienta" aria-label="Enlace a Herramienta (tool)">#</a></dt>
+            <dd><p>Acción concreta que un agente puede ejecutar: leer un archivo, correr un comando, consultar una planilla o enviar un correo. Dale solo las herramientas que la tarea necesita.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-4">Capítulo 1: skills y herramientas</a></p></dd>
+            <dt id="humano-en-el-ciclo"><dfn>Humano en el ciclo</dfn> <a class="ancla" href="#humano-en-el-ciclo" aria-label="Enlace a Humano en el ciclo">#</a></dt>
+            <dd><p>Diseño en que el agente se detiene y pide aprobación a una persona antes de una acción delicada, como pagar, enviar o borrar.</p><p class="ver sans">Más en: <a href="/agentes-de-ia/">Qué es un agente de IA</a></p></dd>
+          </dl>
+          <h2 id="letra-i">I</h2>
+          <dl class="glosario">
+            <dt id="ia-agentica"><dfn>IA agéntica</dfn> <a class="ancla" href="#ia-agentica" aria-label="Enlace a IA agéntica">#</a></dt>
+            <dd><p>Inteligencia artificial que no solo responde: planifica, usa herramientas y ejecuta tareas de varios pasos hasta entregar un resultado.</p><p class="ver sans">Más en: <a href="/ia-agentica/">Qué es la IA agéntica</a></p></dd>
+            <dt id="ia-generativa"><dfn>IA generativa</dfn> <a class="ancla" href="#ia-generativa" aria-label="Enlace a IA generativa">#</a></dt>
+            <dd><p>Inteligencia artificial que crea contenido a pedido: textos, imágenes, resúmenes. La IA agéntica usa esa capacidad para actuar.</p><p class="ver sans">Más en: <a href="/ia-agentica/">IA agéntica e IA generativa</a></p></dd>
+            <dt id="instrucciones-de-sistema"><dfn>Instrucciones de sistema</dfn> <a class="ancla" href="#instrucciones-de-sistema" aria-label="Enlace a Instrucciones de sistema">#</a></dt>
+            <dd><p>Texto fijo que acompaña cada conversación de un agente y le dice quién es, qué debe hacer y qué no. Es donde termina buena parte de tu ficha.</p><p class="ver sans">Más en: <a href="/ficha-de-especificacion/">Plantilla de ficha</a></p></dd>
+          </dl>
+          <h2 id="letra-m">M</h2>
+          <dl class="glosario">
+            <dt id="mcp"><dfn>MCP (Model Context Protocol)</dfn> <a class="ancla" href="#mcp" aria-label="Enlace a MCP (Model Context Protocol)">#</a></dt>
+            <dd><p>Estándar abierto con que un agente se conecta a herramientas y datos externos, como una planilla, un CRM o una base de datos. Nació en Anthropic y hoy lo gobierna una fundación bajo la Linux Foundation.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-1">Capítulo 1: el stack tecnológico</a></p></dd>
+            <dt id="llm"><dfn>Modelo de lenguaje (LLM)</dfn> <a class="ancla" href="#llm" aria-label="Enlace a Modelo de lenguaje (LLM)">#</a></dt>
+            <dd><p>El motor que entiende y produce texto dentro de un asistente o un agente, como los modelos detrás de Claude, ChatGPT o Gemini. Por sí solo conversa; con herramientas, actúa.</p><p class="ver sans">Más en: <a href="/agentes-de-ia/">Qué es un agente de IA</a></p></dd>
+          </dl>
+          <h2 id="letra-o">O</h2>
+          <dl class="glosario">
+            <dt id="observabilidad"><dfn>Observabilidad</dfn> <a class="ancla" href="#observabilidad" aria-label="Enlace a Observabilidad">#</a></dt>
+            <dd><p>Ver qué hace un agente mientras trabaja: qué decidió, qué herramienta usó y cuánto tardó, para detectar errores en operación.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-1">Capítulo 1: el stack tecnológico</a></p></dd>
+          </dl>
+          <h2 id="letra-p">P</h2>
+          <dl class="glosario">
+            <dt id="pesos-abiertos"><dfn>Pesos abiertos (open weights)</dfn> <a class="ancla" href="#pesos-abiertos" aria-label="Enlace a Pesos abiertos (open weights)">#</a></dt>
+            <dd><p>Modelos de lenguaje cuyos parámetros se pueden descargar y ejecutar en tu propio equipo. No todos usan licencias de código abierto.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-1">Capítulo 1: el stack tecnológico</a></p></dd>
+            <dt id="plataforma-de-automatizacion"><dfn>Plataforma de automatización</dfn> <a class="ancla" href="#plataforma-de-automatizacion" aria-label="Enlace a Plataforma de automatización">#</a></dt>
+            <dd><p>Servicio como n8n, Make o Zapier que conecta aplicaciones en flujos de pasos, sin programar, y hoy permite sumar IA en medio.</p><p class="ver sans">Más en: <a href="/herramientas-para-crear-agentes/">Comparativa de herramientas</a></p></dd>
+            <dt id="prompt"><dfn>Prompt</dfn> <a class="ancla" href="#prompt" aria-label="Enlace a Prompt">#</a></dt>
+            <dd><p>El texto que le escribes a un modelo de lenguaje para pedirle algo. Un buen prompt es concreto: dice qué hacer, con qué datos y cómo debe verse el resultado.</p><p class="ver sans">Más en: <a href="/aprender-a-crear-agentes-de-ia/#errores">Errores comunes</a></p></dd>
+          </dl>
+          <h2 id="letra-r">R</h2>
+          <dl class="glosario">
+            <dt id="rag"><dfn>RAG (generación aumentada por recuperación)</dfn> <a class="ancla" href="#rag" aria-label="Enlace a RAG (generación aumentada por recuperación)">#</a></dt>
+            <dd><p>Técnica en que el agente busca primero en tus documentos la información relevante y la usa para responder, en vez de depender solo de lo que el modelo sabe.</p><p class="ver sans">Más en: <a href="/agentes-de-ia/">Qué es un agente de IA</a></p></dd>
+          </dl>
+          <h2 id="letra-s">S</h2>
+          <dl class="glosario">
+            <dt id="multiagente"><dfn>Sistema multiagente</dfn> <a class="ancla" href="#multiagente" aria-label="Enlace a Sistema multiagente">#</a></dt>
+            <dd><p>Varios agentes que se reparten un trabajo, cada uno con su especialidad, y se coordinan entre sí.</p><p class="ver sans">Más en: <a href="/ia-agentica/">Qué es la IA agéntica</a></p></dd>
+            <dt id="skill"><dfn>Skill</dfn> <a class="ancla" href="#skill" aria-label="Enlace a Skill">#</a></dt>
+            <dd><p>Conocimiento empaquetado que le dice a un agente cómo y cuándo hacer bien un tipo de trabajo. Funciona como un manual de procedimientos y puede incluir herramientas propias.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-4">Capítulo 1: las skills</a></p></dd>
+          </dl>
+          <h2 id="letra-t">T</h2>
+          <dl class="glosario">
+            <dt id="terminal"><dfn>Terminal</dfn> <a class="ancla" href="#terminal" aria-label="Enlace a Terminal">#</a></dt>
+            <dd><p>Ventana donde se escriben órdenes de texto al computador. En macOS se llama Terminal; en Windows, el libro usa la ventana de Ubuntu que se instala con WSL.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-2">Capítulo 1: instalación guiada</a> · <a href="/aprender-ia-despues-de-los-50/">Aprender IA después de los 50</a></p></dd>
+            <dt id="token"><dfn>Token</dfn> <a class="ancla" href="#token" aria-label="Enlace a Token">#</a></dt>
+            <dd><p>Unidad en que un modelo de lenguaje mide el texto; equivale aproximadamente a un fragmento de palabra. El uso de la API se cobra por tokens.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-4">Capítulo 1: las skills</a></p></dd>
+            <dt id="traza"><dfn>Traza</dfn> <a class="ancla" href="#traza" aria-label="Enlace a Traza">#</a></dt>
+            <dd><p>Registro paso a paso de lo que hizo un agente en una tarea. Sirve para entender por qué llegó a un resultado, como un libro de obra.</p><p class="ver sans">Más en: <a href="/capitulo-1/">Capítulo 1</a></p></dd>
+          </dl>
+          <h2 id="letra-v">V</h2>
+          <dl class="glosario">
+            <dt id="ventana-de-contexto"><dfn>Ventana de contexto</dfn> <a class="ancla" href="#ventana-de-contexto" aria-label="Enlace a Ventana de contexto">#</a></dt>
+            <dd><p>Cantidad máxima de texto, medida en tokens, que un modelo puede tener a la vista a la vez. Si la conversación la supera, lo más antiguo se pierde o se resume.</p><p class="ver sans">Más en: <a href="/glosario/#contexto">Contexto</a></p></dd>
+            <dt id="voz-silver"><dfn>Voz Silver</dfn> <a class="ancla" href="#voz-silver" aria-label="Enlace a Voz Silver">#</a></dt>
+            <dd><p>Sección de cada capítulo del libro que da voz a profesionales de más de 50 años y reflexiona sobre la dimensión humana de aprender a trabajar con IA.</p><p class="ver sans">Más en: <a href="/aprender-ia-despues-de-los-50/">Aprender IA después de los 50</a> · <a href="/capitulo-1/#sec-1-6">Capítulo 1: Voz Silver</a></p></dd>
+          </dl>
+          <h2 id="letra-w">W</h2>
+          <dl class="glosario">
+            <dt id="wsl"><dfn>WSL</dfn> <a class="ancla" href="#wsl" aria-label="Enlace a WSL">#</a></dt>
+            <dd><p>Subsistema de Windows para Linux. Permite usar en Windows las mismas herramientas de terminal que en macOS o Linux.</p><p class="ver sans">Más en: <a href="/capitulo-1/#sec-1-2">Capítulo 1: instalación guiada</a></p></dd>
+          </dl>
+
+          <section class="sigue" aria-labelledby="sigue-t">
+            <h2 id="sigue-t">De las palabras a tu primer agente</h2>
+            <p>Conocer los términos ayuda, pero lo que hace bueno a un agente es tu conocimiento del oficio. <em>La experiencia es el código</em> te enseña a convertirlo en agentes, sin programar. El libro impreso sale el 5 de abril de 2027.</p>
+            <div class="acciones">
+              <a class="btn primary" href="/ficha-de-especificacion/">Usar la plantilla de ficha</a>
+              <a class="btn" href="/#preventa">Ver la preventa del libro</a>
+              <a class="btn" href="/#comunidad">Sumarme a la comunidad</a>
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <p>Un glosario de <a href="https://www.linkedin.com/in/dolivares/" rel="author">Daniel Olivares Martínez</a>, autor de <a href="/"><em>La experiencia es el código</em></a>, escrito desde Santiago de Chile.</p>
+      <p>Sigue con <a href="/agentes-de-ia/">qué es un agente de IA</a>, la <a href="/aprender-a-crear-agentes-de-ia/">guía para crear agentes de IA sin programar</a>, las <a href="/herramientas-para-crear-agentes/">herramientas para crear agentes</a> o lee gratis el <a href="/capitulo-1/">capítulo 1</a>.</p>
+      <p>Explora los casos de uso en el <a href="https://agentario.laexperienciaeselcodigo.com/">Agentario</a>.</p>
+      <p>© 2026 La experiencia es el código</p>
+    </div>
+  </footer>
+<!--
+  Medición de Agentario → libro, para pegar en laexperienciaeselcodigo.com
+  justo antes de </body>. Usa la misma cuenta de GoatCounter que Agentario
+  (agentario.goatcounter.com), así todo el recorrido queda en un solo panel.
+
+  Qué registra (todo aparece en el panel con el prefijo "libro/"):
+  - libro/visita/<origen>/<caso>     llegada al sitio del libro desde Agentario
+  - libro/ve-preventa/<origen>/<caso> la persona llegó a ver la sección #preventa
+  - libro/clic-pagar/<nivel>/<origen>/<caso> clic en un botón o enlace de pago
+  - libro/compra/<origen>/<caso>     llegada a una página de gracias (ver nota)
+
+  <origen> y <caso> salen de las marcas utm_medium y utm_content que pone
+  Agentario en cada enlace. Si la visita no viene de Agentario, se anota "directo".
+
+  Nota: para medir compras reales, configura en Mercado Pago la URL de retorno
+  de pago aprobado hacia una página de tu sitio cuya dirección contenga "gracias"
+  (por ejemplo https://laexperienciaeselcodigo.com/gracias).
+-->
+<script>
+(function () {
+  var GC = 'https://agentario.goatcounter.com/count';
+  var KEY = 'agentario-origen';
+  var p = new URLSearchParams(location.search);
+  var o = null;
+  try {
+    if (p.get('utm_source') === 'agentario') {
+      o = { medio: p.get('utm_medium') || 'otro', caso: p.get('utm_content') || 'sin-caso' };
+      sessionStorage.setItem(KEY, JSON.stringify(o));
+    } else {
+      o = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+    }
+  } catch (e) {}
+  var etiqueta = o ? o.medio + '/' + o.caso : 'directo';
+  var cola = [];
+  function contar(path, title, evento) {
+    var d = { path: path, title: title, event: !!evento };
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count(d); else cola.push(d);
+  }
+  var s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = GC;
+  s.dataset.goatcounterSettings = '{"no_onload":true}';
+  s.onload = function () { while (cola.length) window.goatcounter.count(cola.shift()); };
+  document.head.appendChild(s);
+
+  // Visita al sitio del libro (como página) y, si viene de Agentario, también como evento
+  contar('/sitio-libro' + location.pathname, 'Sitio del libro: ' + document.title);
+  if (o) contar('libro/visita/' + etiqueta, 'Llegó al libro desde Agentario · ' + etiqueta, true);
+
+  // Compra: página de gracias tras el pago
+  if (/gracias/i.test(location.pathname + location.hash)) contar('libro/compra/' + etiqueta, 'Compra del libro · ' + etiqueta, true);
+
+  // Vio la sección de preventa
+  function observarPreventa() {
+    var sec = document.getElementById('preventa');
+    if (!sec || !('IntersectionObserver' in window)) return;
+    var visto = false;
+    new IntersectionObserver(function (es, obs) {
+      if (!visto && es.some(function (x) { return x.isIntersecting; })) {
+        visto = true; obs.disconnect();
+        contar('libro/ve-preventa/' + etiqueta, 'Vio la preventa · ' + etiqueta, true);
+      }
+    }, { threshold: 0, rootMargin: '0px 0px -40% 0px' }).observe(sec);
+  }
+
+  // Clic en pagar: enlaces o botones dentro de #preventa, o cualquier enlace a Mercado Pago
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('a,button'); if (!t) return;
+    var href = t.getAttribute('href') || '';
+    var enPreventa = !!t.closest('#preventa');
+    if (!enPreventa && !/mercadopago|mpago\.la|checkout|pago/i.test(href)) return;
+    var nivel = (t.closest('[data-nivel]') && t.closest('[data-nivel]').getAttribute('data-nivel')) ||
+      (t.textContent || 'boton').trim().toLowerCase().replace(/[^a-z0-9áéíóúñ ]/g, '').replace(/\s+/g, '-').slice(0, 30);
+    contar('libro/clic-pagar/' + nivel + '/' + etiqueta, 'Clic en pagar: ' + nivel + ' · ' + etiqueta, true);
+  }, true);
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', observarPreventa); else observarPreventa();
+})();
+</script>
+</body>
+</html>
