@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Construir el sistema interno de tu restaurante en vez de pagar cinco aplicaciones | Agentario</title>
+<meta name="description" content="Un dueño sin experiencia programando construyó con Claude Code el sistema de su local: inventario, entregas de proveedores, cuadratura de caja, pagos…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://agentario.laexperienciaeselcodigo.com/casos/sistema-interno-restaurante-claude-code/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentario">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Construir el sistema interno de tu restaurante en vez de pagar cinco aplicaciones | Agentario">
+<meta property="og:description" content="Un dueño sin experiencia programando construyó con Claude Code el sistema de su local: inventario, entregas de proveedores, cuadratura de caja, pagos…">
+<meta property="og:url" content="https://agentario.laexperienciaeselcodigo.com/casos/sistema-interno-restaurante-claude-code/">
+<meta property="og:image" content="https://agentario.laexperienciaeselcodigo.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/recursos/paginas.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Construir el sistema interno de tu restaurante en vez de pagar cinco aplicaciones","description":"Un dueño sin experiencia programando construyó con Claude Code el sistema de su local: inventario, entregas de proveedores, cuadratura de caja, pagos, permisos, horas extra, bonos y mensajes por WhatsApp. Las pantallas siguen los formularios en papel que el equipo ya usaba.","inLanguage":"es","datePublished":"2026-12-12","dateModified":"2026-12-12","image":"https://agentario.laexperienciaeselcodigo.com/og.png","mainEntityOfPage":"https://agentario.laexperienciaeselcodigo.com/casos/sistema-interno-restaurante-claude-code/","articleSection":"Operaciones y PYME","about":{"@type":"SoftwareApplication","name":"Claude Code","applicationCategory":"AI agent"},"author":{"@type":"Person","@id":"https://laexperienciaeselcodigo.com/#autor","name":"Daniel Olivares Martínez"},"publisher":{"@type":"Person","@id":"https://laexperienciaeselcodigo.com/#autor","name":"Daniel Olivares Martínez"},"isPartOf":{"@type":"WebSite","@id":"https://agentario.laexperienciaeselcodigo.com/#sitio","name":"Agentario","url":"https://agentario.laexperienciaeselcodigo.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Agentario","item":"https://agentario.laexperienciaeselcodigo.com/"},{"@type":"ListItem","position":2,"name":"Operaciones y PYME","item":"https://agentario.laexperienciaeselcodigo.com/categoria/operaciones-y-pyme/"},{"@type":"ListItem","position":3,"name":"Construir el sistema interno de tu restaurante en vez de pagar cinco aplicaciones","item":"https://agentario.laexperienciaeselcodigo.com/casos/sistema-interno-restaurante-claude-code/"}]}</script>
+</head>
+<body data-caso="sistema-interno-restaurante-claude-code">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="dot" aria-hidden="true"></span>Agentario</a>
+    <nav class="main" aria-label="Principal">
+      <a href="/casos/">Todos los casos</a>
+      <a class="libro" href="https://laexperienciaeselcodigo.com/" data-libro="menu">El libro</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<nav class="migas" aria-label="Ruta"><ol><li><a href="/">Agentario</a></li><li><a href="/categoria/operaciones-y-pyme/">Operaciones y PYME</a></li><li aria-current="page">Construir el sistema interno de tu restaurante en vez de pagar cinco aplicaciones</li></ol></nav>
+<article class="caso">
+  <h1>Construir el sistema interno de tu restaurante en vez de pagar cinco aplicaciones</h1>
+  <p class="lead">Un dueño sin experiencia programando construyó con Claude Code el sistema de su local: inventario, entregas de proveedores, cuadratura de caja, pagos, permisos, horas extra, bonos y mensajes por WhatsApp. Las pantallas siguen los formularios en papel que el equipo ya usaba.</p>
+  <p class="meta">Agente: <a class="agent" href="/agente/claude-code/">Claude Code</a><a href="/categoria/operaciones-y-pyme/">Operaciones y PYME</a><span>Publicado el 12 de diciembre de 2026</span></p>
+  <p class="res"><strong>Resultado real:</strong> Lo construyó durante cerca de un año, en más de 250 cambios, y su equipo lo usa a diario. Dice que reemplazó varias aplicaciones de gestión, aunque mantuvo su sistema de caja pagado para cobros y boletas. En los comentarios le advirtieron sobre respaldos, seguridad y depender de una sola persona.</p>
+  
+  <h2>El prompt</h2>
+  <p class="tip">Cópialo o ábrelo directo en Claude, y reemplaza lo que está entre [corchetes] con tus datos.</p>
+  <div class="acciones">
+    <button class="btn copiar" type="button" data-copiar="prompt">Copiar prompt</button>
+    <a class="btn sec" href="https://claude.ai/new?q=Quiero%20construir%20un%20sistema%20interno%20simple%20para%20%5Bmi%20negocio%5D%20que%20reemplace%20%5Blas%20planillas%20o%20aplicaciones%20que%20uso%20hoy%5D.%20Empieza%20solo%20con%20%5Bun%20m%C3%B3dulo%2C%20por%20ejemplo%20inventario%20y%20recepci%C3%B3n%20de%20proveedores%5D%2C%20con%20pantallas%20que%20sigan%20este%20formulario%20en%20papel%3A%20%5Bdescribe%20o%20adjunta%5D.%20Antes%20de%20programar%2C%20prop%C3%B3n%20la%20estructura%20de%20datos%20y%20espera%20mi%20aprobaci%C3%B3n.%20Incluye%20desde%20el%20primer%20d%C3%ADa%20respaldos%20autom%C3%A1ticos%20diarios%20y%20usuarios%20con%20permisos%2C%20y%20no%20toques%20los%20cobros%20ni%20la%20facturaci%C3%B3n%2C%20que%20siguen%20en%20%5Bmi%20sistema%20de%20caja%5D." target="_blank" rel="noopener" data-abrir="claude">Abrir en Claude</a>
+  </div>
+  <pre class="prompt" id="prompt">Quiero construir un sistema interno simple para [mi negocio] que reemplace [las planillas o aplicaciones que uso hoy]. Empieza solo con [un módulo, por ejemplo inventario y recepción de proveedores], con pantallas que sigan este formulario en papel: [describe o adjunta]. Antes de programar, propón la estructura de datos y espera mi aprobación. Incluye desde el primer día respaldos automáticos diarios y usuarios con permisos, y no toques los cobros ni la facturación, que siguen en [mi sistema de caja].</pre>
+  <p class="oferta" id="oferta" hidden>¿Te sirvió? <a href="/#/kit" data-kit-origen="caso-copiar">Arma tu kit con 5 casos para tu trabajo</a> o <a href="/#novedades" data-capitulo="caso-copiar">recibe gratis el capítulo 1</a>.</p>
+  <p class="fuentes"><a class="fo" href="https://www.reddit.com/r/ClaudeAI/comments/1xqquzu/i_built_my_restaurants_whole_ops_platform_with" target="_blank" rel="noopener">Fuente original: Reddit r/ClaudeAI</a><a class="via" href="https://agentusecases.ai/use-case/build-a-restaurant-ops-platform-instead-of-buying-five-apps" target="_blank" rel="noopener">Vía Agent Use Cases</a></p>
+</article>
+<aside class="band">
+  <div>
+    <h2>Tu experiencia vale más que el código</h2>
+    <p>Este caso es parte de <em>La experiencia es el código</em>, un libro para profesionales que quieren crear sus propios agentes de IA sin programar.</p>
+  </div>
+  <a class="btn" href="https://laexperienciaeselcodigo.com/#preventa" data-libro="caso-pagina">Conocer el libro</a>
+</aside>
+<section class="block">
+  <h2>Más casos de operaciones y pyme</h2>
+  <ol class="cases"><li class="case">
+    <h3><a href="/casos/llamadas-pacientes-agente-voz/">Atender las llamadas de pacientes para agendar horas, pagar y pedir recetas</a></h3>
+    <p class="desc">Un agente de voz contesta el teléfono de la clínica: agenda, cambia y cancela horas, recibe pagos de cuentas y toma pedidos de reposición de recetas. Está conectado a la ficha clínica y deriva a una persona cuando hace falta.</p>
+    <p class="meta"><span class="agent">SoundHound</span><span>12 de diciembre de 2026</span></p>
+  </li><li class="case">
+    <h3><a href="/casos/pendientes-lista-diaria-cowork/">Llevar tus pendientes conversando y recibir cada mañana la lista del día</a></h3>
+    <p class="desc">Le cuentas a Claude Cowork en qué estás trabajando y él ordena las tareas en carpetas: planificadas, en curso y terminadas. Cada mañana te arma la lista priorizada del día y a las 5 de la tarde te pregunta cómo te fue.</p>
+    <p class="meta"><a class="agent" href="/agente/claude-cowork/">Claude Cowork</a><span>12 de diciembre de 2026</span></p>
+  </li><li class="case">
+    <h3><a href="/casos/reenviar-facturas-contabilidad-chatgpt/">Reenviar a contabilidad las facturas que te llegan por correo</a></h3>
+    <p class="desc">El asistente revisa tu correo cada cierto tiempo, identifica las facturas y las deja listas para reenviar a contabilidad, marcando cualquier adjunto que traiga datos sensibles.</p>
+    <p class="meta"><a class="agent" href="/agente/chatgpt/">ChatGPT</a><span>20 de noviembre de 2026</span></p>
+  </li><li class="case">
+    <h3><a href="/casos/correos-y-metricas-semanales-chrome/">Responder los correos de la semana y armar tu informe de cifras del lunes</a></h3>
+    <p class="desc">Claude en Chrome ordena tus correos sin leer, redacta respuestas para tu revisión y, cada lunes, junta las cifras de tus paneles de analítica, CRM y finanzas en un resumen semanal.</p>
+    <p class="meta"><a class="agent" href="/agente/claude-en-chrome/">Claude en Chrome</a><span>20 de noviembre de 2026</span></p>
+  </li><li class="case">
+    <h3><a href="/casos/solicitudes-mantencion-arrendatarios/">Coordinar las reparaciones que piden tus arrendatarios por correo</a></h3>
+    <p class="desc">El agente detecta en tu correo las solicitudes de mantención, revisa si el arrendatario está al día y deja listos el mensaje para el gasfíter y la confirmación para el arrendatario. Alguien del equipo revisa y envía.</p>
+    <p class="meta"><a class="agent" href="/agente/zapier-agents/">Zapier Agents</a><span>12 de noviembre de 2026</span></p>
+  </li></ol>
+  <p class="ver-row"><a class="ver" href="/categoria/operaciones-y-pyme/">Ver los 45 casos de operaciones y pyme</a><a class="ver kit" href="/#/kit" data-kit-origen="caso">Arma tu kit de 5 casos</a></p>
+</section>
+<nav class="sig" aria-label="Siguiente caso">
+  <a href="/casos/pendientes-lista-diaria-cowork/" data-siguiente="pendientes-lista-diaria-cowork"><span>Siguiente en operaciones y pyme</span><strong>Llevar tus pendientes conversando y recibir cada mañana la lista del día</strong><b aria-hidden="true">→</b></a>
+</nav>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Agentario es curado por <a href="https://www.linkedin.com/in/dolivares/" target="_blank" rel="noopener">Daniel Olivares</a> y es el adelanto abierto del libro <a href="https://laexperienciaeselcodigo.com/" data-libro="pie">La experiencia es el código</a>. Los casos son ideas para probar: revisa siempre lo que hace el agente antes de enviar, pagar o firmar.</p>
+    <p><a href="/">Inicio</a> · <a href="/casos/">Todos los casos</a> · <a href="/#/aporta">Aporta tu caso</a></p>
+    <p>¿Recién empiezas? Lee la <a href="https://laexperienciaeselcodigo.com/aprender-a-crear-agentes-de-ia/" data-libro="guia">guía para aprender a crear agentes de IA sin programar</a>.</p>
+  </div>
+</footer>
+<script src="/recursos/paginas.js" defer></script>
+</body>
+</html>
