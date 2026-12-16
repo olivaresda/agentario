@@ -17,6 +17,10 @@ Cada caso, categoría y agente (con 2 casos o más) tiene su propia página est�
 
 Los casos con `src` vienen de [agentusecases.ai](https://agentusecases.ai/), traducidos y adaptados al español. Cada uno enlaza a su página en Agent Use Cases (`src`) y a la fuente original (`fo`), e incluye el resultado real (`r`).
 
+## Listos para instalar
+
+La página `#/instalar` presenta colecciones gratuitas de GitHub con agentes y habilidades listos, elegidas para profesionales que no programan: [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) de Anthropic, [Agency Agents](https://github.com/msitarzewski/agency-agents) y [Agent Skills](https://github.com/addyosmani/agent-skills) de Addy Osmani, más dos para programadores. Cada colección muestra sus casos de Agentario, marcados con el campo `rp` (`kwp`, `agency` o `addy`). Los clics a cada repositorio se registran como `clic-repositorio/<repo>`.
+
 ## Aporta tu caso
 
 La sección `#/aporta` tiene un formulario para que cualquiera envíe su caso. En GitHub Pages llega por correo a `SUSCRIPCION_EMAIL` (FormSubmit); dentro de claude.ai se guarda en la colección `aportes` del artefacto, visible solo para el dueño.
