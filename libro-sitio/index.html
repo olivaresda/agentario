@@ -367,6 +367,10 @@
   dialog.precompra form.f { border: 0; padding: 0; background: transparent; }
   dialog.precompra .cerrar { position: absolute; right: .75rem; top: .6rem; background: none; border: 0; font-size: 1.8rem; line-height: 1; color: var(--muted); cursor: pointer; padding: .25rem .5rem; }
   dialog.precompra .resumen { background: var(--pencil-soft); padding: .75rem 1rem; border-radius: 3px; margin: 0 0 1.25rem; font-size: 1rem; }
+  dialog.precompra .pagar-ya { margin: 0 0 1.25rem; }
+  dialog.precompra .pagar-ya .btn { width: 100%; justify-content: center; text-align: center; }
+  dialog.precompra .pagar-ya p { margin: .6rem 0 0; font-size: .95rem; color: var(--muted); }
+  dialog.precompra .pagar-ya + .o { margin: 0 0 1rem; font-size: .95rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 1rem; }
   dialog.precompra .paso2 h3 { margin: 0 0 .75rem; font-size: 1.35rem; }
   dialog.precompra .paso2 p { margin: 0 0 1rem; }
 
@@ -746,6 +750,11 @@
       <form class="f" id="form-precompra" novalidate>
         <h3 id="dlg-t">Precomprar el libro</h3>
         <p class="resumen sans" id="dlg-resumen"></p>
+        <div class="pagar-ya" id="dlg-pagar-ya" hidden>
+          <a class="btn primary" id="dlg-mp" href="#" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+          <p>Desde Chile pagas en pesos con Mercado Pago, con tarjeta o transferencia. Te confirmamos por correo.</p>
+        </div>
+        <p class="o sans" id="dlg-o" hidden>¿Pagas desde otro país o prefieres que te escribamos? Déjanos tus datos.</p>
         <div class="campo"><label for="p-nombre">Nombre</label><input id="p-nombre" name="nombre" autocomplete="name" required></div>
         <div class="campo"><label for="p-email">Correo</label><input id="p-email" name="email" type="email" autocomplete="email" required></div>
         <div class="campo"><label for="p-pais">País</label>
@@ -858,7 +867,10 @@
     $("#p-empresa-campo").hidden = n.usd !== null;
     $("#p-empresa-campo label").textContent = lib ? "Librería y ciudad" : "Empresa y tamaño del equipo";
     $("#p-empresa").placeholder = lib ? "Ej.: Librería del Puerto, Valparaíso" : "Ej.: Distribuidora Sur, 25 personas";
-    $("#p-btn").textContent = nivelActual === "empresas" ? "Pedir cotización" : lib ? "Pedir condiciones" : "Precomprar mi ejemplar";
+    const mp = MP_LINKS[nivelActual];
+    $("#dlg-pagar-ya").hidden = !mp; $("#dlg-o").hidden = !mp;
+    if (mp) { $("#dlg-mp").href = mp; $("#dlg-mp").textContent = `Pagar ${pesos(n.clp)} con Mercado Pago`; }
+    $("#p-btn").textContent = nivelActual === "empresas" ? "Pedir cotización" : lib ? "Pedir condiciones" : mp ? "Enviar mis datos" : "Precomprar mi ejemplar";
     $("#paso2-t").textContent = nivelActual === "empresas" ? "Cotización pedida" : lib ? "Condiciones pedidas" : "Precompra registrada";
     fp.hidden = false; paso2.hidden = true; fp.querySelector(".msg").textContent = "";
     if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
@@ -899,6 +911,12 @@
           <p>En menos de 24 horas te enviaremos a <strong>${email}</strong> un enlace de pago internacional${nivelActual === "digital" ? "" : " y coordinaremos contigo el envío del libro"}.</p>`;
       }
     } catch (err) {
+      if (pais === "Chile" && MP_LINKS[nivelActual]) {
+        fp.hidden = true; paso2.hidden = false;
+        $("#paso2-cuerpo").innerHTML = `<p>Gracias, ${nombre.split(" ")[0]}. Paga <strong>${pesos(n.clp)}</strong> en Mercado Pago para asegurar tu ejemplar de <strong>${n.nombre}</strong>. Te confirmaremos por correo.</p>
+          <a class="btn primary" href="${MP_LINKS[nivelActual]}" target="_blank" rel="noopener">Pagar ${pesos(n.clp)} con Mercado Pago</a>`;
+        return;
+      }
       msg.innerHTML = `No pudimos registrar la precompra. Escríbenos a <a href="mailto:${CORREO}?subject=${encodeURIComponent("Precompra: " + n.nombre)}">${CORREO}</a> y te respondemos con tu cupo.`;
       msg.className = "msg err";
     } finally { btn.disabled = false; }
