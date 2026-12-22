@@ -86,8 +86,8 @@
           "bookFormat": "https://schema.org/Paperback",
           "inLanguage": "es",
           "offers": [
-            { "@type": "Offer", "name": "Lector fundador", "price": "55", "priceCurrency": "USD", "priceValidUntil": "2026-11-17", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
-            { "@type": "Offer", "name": "Lector fundador", "price": "52000", "priceCurrency": "CLP", "priceValidUntil": "2026-11-17", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
+            { "@type": "Offer", "name": "Lector fundador", "price": "55", "priceCurrency": "USD", "priceValidUntil": "2027-01-31", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
+            { "@type": "Offer", "name": "Lector fundador", "price": "52000", "priceCurrency": "CLP", "priceValidUntil": "2027-01-31", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
             { "@type": "Offer", "name": "Mecenas", "price": "450", "priceCurrency": "USD", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
             { "@type": "Offer", "name": "Mecenas", "price": "450000", "priceCurrency": "CLP", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" }
           ]
@@ -631,7 +631,7 @@
         </li>
         <li class="destacado">
           <div>
-            <span class="etapa sans" data-etapa-nombre>Precio de fundador, hasta el 17 de noviembre</span>
+            <span class="etapa sans" data-etapa-nombre>Precio de fundador, hasta el 31 de enero</span>
             <h3>Lector fundador</h3>
             <ul><li>Libro impreso firmado y ebook, con envío incluido en Chile</li><li>Capítulos digitales a medida que se liberan</li><li>Un taller en línea y en vivo para crear tu primer agente</li><li>Tu nombre en los agradecimientos y certificado de lector fundador</li></ul>
           </div>
@@ -666,9 +666,8 @@
         <details class="pliegue" open>
           <summary><h3>Cómo sube el precio del lector fundador</h3></summary>
           <ol class="etapas" id="etapas">
-            <li data-desde="2026-10-01" data-hasta="2026-11-17"><span class="p">USD 55</span> <span class="fecha">Fundadores: hasta el 17 de noviembre de 2026 o hasta completar 100 cupos</span></li>
-            <li data-desde="2026-11-18" data-hasta="2026-12-14"><span class="p">USD 65</span> <span class="fecha">Regalo de Navidad: del 18 de noviembre al 14 de diciembre. Durante Black Friday, del 27 al 30 de noviembre, baja a USD 59</span></li>
-            <li data-desde="2026-12-15" data-hasta="2027-04-04"><span class="p">USD 69</span> <span class="fecha">Del 15 de diciembre de 2026 al 4 de abril de 2027</span></li>
+            <li data-desde="2026-10-01" data-hasta="2027-01-31"><span class="p">USD 55</span> <span class="fecha">Fundadores: hasta el 31 de enero de 2027 o hasta completar 100 cupos</span></li>
+            <li data-desde="2027-02-01" data-hasta="2027-04-04"><span class="p">USD 69</span> <span class="fecha">Del 1 de febrero al 4 de abril de 2027</span></li>
             <li data-desde="2027-04-05" data-hasta="2099-12-31"><span class="p">USD 85</span> <span class="fecha">Desde el lanzamiento del libro impreso, el 5 de abril de 2027</span></li>
           </ol>
         </details>
@@ -778,10 +777,8 @@
   /* Precios por nivel. El lector fundador cambia por etapa; los demás, solo al lanzamiento. */
   const LANZAMIENTO = "2027-04-05";
   const ETAPAS = [
-    { desde: "2026-10-01", hasta: "2026-11-17", usd: 55, clp: 52000, nombre: "Precio de fundador, hasta el 17 de noviembre", corto: "Precio de fundador" },
-    { desde: "2026-11-27", hasta: "2026-11-30", usd: 59, clp: 56000, nombre: "Precio de Black Friday, hasta el 30 de noviembre", corto: "Precio de Black Friday" },
-    { desde: "2026-11-18", hasta: "2026-12-14", usd: 65, clp: 62000, nombre: "Precio de Navidad, hasta el 14 de diciembre", corto: "Precio de Navidad" },
-    { desde: "2026-12-15", hasta: "2027-04-04", usd: 69, clp: 65000, nombre: "Precio de preventa, hasta el 4 de abril", corto: "Precio de preventa" },
+    { desde: "2026-10-01", hasta: "2027-01-31", usd: 55, clp: 52000, nombre: "Precio de fundador, hasta el 31 de enero", corto: "Precio de fundador" },
+    { desde: "2027-02-01", hasta: "2027-04-04", usd: 69, clp: 65000, nombre: "Precio de preventa, hasta el 4 de abril", corto: "Precio de preventa" },
     { desde: "2027-04-05", hasta: "2099-12-31", usd: 85, clp: 80000, nombre: "Precio de lanzamiento" }
   ];
   const hoy = (() => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); })();
