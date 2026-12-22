@@ -1500,6 +1500,42 @@ Haz el cambio mínimo necesario, muéstrame qué cambiaste y explícame por qué
   <p>Cada sección se publica primero aquí, en versión de trabajo. Si algo no se entiende, si un comando falló en tu computador o si tu oficio tiene un caso que debería estar en el libro, escríbeme.</p>
   <div class="mail"><code>dolivaresm@fen.uchile.cl</code><button class="copy" type="button" data-copy="dolivaresm@fen.uchile.cl">Copiar correo</button></div>
   <p><a class="btn solid" href="https://laexperienciaeselcodigo.com/#preventa">Reservar el libro impreso</a></p>
+  <form class="aviso" id="form-aviso" novalidate>
+    <p class="contents-h" style="margin-top:32px">Te aviso cuando salga el capítulo 2</p>
+    <p>Déjame tu correo y te escribo cuando publique la siguiente sección, con un caso del Agentario para probar.</p>
+    <div class="aviso-campos">
+      <label class="sr" for="aviso-nombre">Nombre</label><input id="aviso-nombre" name="nombre" autocomplete="name" placeholder="Tu nombre">
+      <label class="sr" for="aviso-email">Correo</label><input id="aviso-email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+      <input class="sr" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Avísame</button>
+    </div>
+    <p class="small aviso-msg" role="status" aria-live="polite"></p>
+  </form>
+  <style>
+    .aviso p{margin:0 0 12px}
+    .aviso-campos{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+    .aviso-campos input{flex:1 1 180px;font:inherit;padding:12px;border:1px solid var(--ink);border-radius:2px;background:transparent;color:inherit}
+    .aviso .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  </style>
+  <script>
+  (function(){
+    var f=document.getElementById('form-aviso'); if(!f) return;
+    var msg=f.querySelector('.aviso-msg');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(f.querySelector('[name="_honey"]').value) return;
+      var nombre=f.querySelector('[name="nombre"]').value.trim(), email=f.querySelector('[name="email"]').value.trim().toLowerCase();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ msg.textContent='Revisa el correo: parece que falta algo.'; return; }
+      msg.textContent='Enviando…';
+      fetch('https://formsubmit.co/ajax/'+encodeURIComponent('dolivaresm@fen.uchile.cl'),{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify({nombre:nombre,email:email,origen:'Capítulo 1: aviso del capítulo 2',_subject:'Aviso de capítulos: '+(nombre||email),_template:'table',_captcha:'false'})})
+      .then(function(r){return r.json().then(function(j){ if(!r.ok||j.success===false||j.success==='false') throw new Error('envio'); });})
+      .then(function(){ f.querySelector('.aviso-campos').hidden=true; msg.textContent='Listo, '+(nombre.split(' ')[0]||'gracias')+'. Te escribo cuando salga el capítulo 2.';
+        try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:'libro/aviso-capitulos',title:'Dejó su correo en el capítulo 1',event:true}); }catch(x){} })
+      .catch(function(){ msg.innerHTML='No pude guardar tu correo. Escríbeme a <code>dolivaresm@fen.uchile.cl</code> y te aviso yo.'; });
+    });
+  })();
+  </script>
   <p class="small">¿Tienes una librería? Queremos que este libro también esté en tu tienda. <a href="https://laexperienciaeselcodigo.com/#librerias">Conoce las condiciones para librerías</a>.</p>
   <p class="contents-h" style="margin-top:40px">Registro de cambios</p>
   <ul class="changes"><li><span>6 nov 2026</span>Las alternativas a Antigravity se mencionan como «otros agentes de programación comerciales», sin marcas; el libro impreso las detalla en notas al pie.</li><li><span>6 nov 2026</span>Capítulo completo en versión de trabajo: introducción, 1.4 Las skills, 1.5 Primera victoria, 1.6 Voz Silver y 1.7 Síntesis; epígrafes y reflexiones filosóficas en todas las secciones.</li><li><span>25 oct 2026</span>Primera versión pública del capítulo: secciones 1.1, 1.2 y 1.3.</li><li><span>24 oct 2026</span>Se escriben 1.2 Instalación guiada y 1.3 Autenticación.</li><li><span>15 oct 2026</span>Se escribe 1.1 El stack tecnológico.</li></ul>
