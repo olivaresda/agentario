@@ -86,8 +86,8 @@
           "bookFormat": "https://schema.org/Paperback",
           "inLanguage": "es",
           "offers": [
-            { "@type": "Offer", "name": "Lector fundador", "price": "55", "priceCurrency": "USD", "priceValidUntil": "2026-11-17", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
-            { "@type": "Offer", "name": "Lector fundador", "price": "52000", "priceCurrency": "CLP", "priceValidUntil": "2026-11-17", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
+            { "@type": "Offer", "name": "Lector fundador", "price": "55", "priceCurrency": "USD", "priceValidUntil": "2027-01-31", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
+            { "@type": "Offer", "name": "Lector fundador", "price": "52000", "priceCurrency": "CLP", "priceValidUntil": "2027-01-31", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
             { "@type": "Offer", "name": "Mecenas", "price": "450", "priceCurrency": "USD", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" },
             { "@type": "Offer", "name": "Mecenas", "price": "450000", "priceCurrency": "CLP", "availability": "https://schema.org/PreOrder", "url": "https://laexperienciaeselcodigo.com/#preventa" }
           ]
@@ -367,6 +367,10 @@
   dialog.precompra form.f { border: 0; padding: 0; background: transparent; }
   dialog.precompra .cerrar { position: absolute; right: .75rem; top: .6rem; background: none; border: 0; font-size: 1.8rem; line-height: 1; color: var(--muted); cursor: pointer; padding: .25rem .5rem; }
   dialog.precompra .resumen { background: var(--pencil-soft); padding: .75rem 1rem; border-radius: 3px; margin: 0 0 1.25rem; font-size: 1rem; }
+  dialog.precompra .pagar-ya { margin: 0 0 1.25rem; }
+  dialog.precompra .pagar-ya .btn { width: 100%; justify-content: center; text-align: center; }
+  dialog.precompra .pagar-ya p { margin: .6rem 0 0; font-size: .95rem; color: var(--muted); }
+  dialog.precompra .pagar-ya + .o { margin: 0 0 1rem; font-size: .95rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 1rem; }
   dialog.precompra .paso2 h3 { margin: 0 0 .75rem; font-size: 1.35rem; }
   dialog.precompra .paso2 p { margin: 0 0 1rem; }
 
@@ -631,7 +635,7 @@
         </li>
         <li class="destacado">
           <div>
-            <span class="etapa sans" data-etapa-nombre>Precio de fundador, hasta el 17 de noviembre</span>
+            <span class="etapa sans" data-etapa-nombre>Precio de fundador, hasta el 31 de enero</span>
             <h3>Lector fundador</h3>
             <ul><li>Libro impreso firmado y ebook, con envío incluido en Chile</li><li>Capítulos digitales a medida que se liberan</li><li>Un taller en línea y en vivo para crear tu primer agente</li><li>Tu nombre en los agradecimientos y certificado de lector fundador</li></ul>
           </div>
@@ -666,9 +670,8 @@
         <details class="pliegue" open>
           <summary><h3>Cómo sube el precio del lector fundador</h3></summary>
           <ol class="etapas" id="etapas">
-            <li data-desde="2026-10-01" data-hasta="2026-11-17"><span class="p">USD 55</span> <span class="fecha">Fundadores: hasta el 17 de noviembre de 2026 o hasta completar 100 cupos</span></li>
-            <li data-desde="2026-11-18" data-hasta="2026-12-14"><span class="p">USD 65</span> <span class="fecha">Regalo de Navidad: del 18 de noviembre al 14 de diciembre. Durante Black Friday, del 27 al 30 de noviembre, baja a USD 59</span></li>
-            <li data-desde="2026-12-15" data-hasta="2027-04-04"><span class="p">USD 69</span> <span class="fecha">Del 15 de diciembre de 2026 al 4 de abril de 2027</span></li>
+            <li data-desde="2026-10-01" data-hasta="2027-01-31"><span class="p">USD 55</span> <span class="fecha">Fundadores: hasta el 31 de enero de 2027 o hasta completar 100 cupos</span></li>
+            <li data-desde="2027-02-01" data-hasta="2027-04-04"><span class="p">USD 69</span> <span class="fecha">Del 1 de febrero al 4 de abril de 2027</span></li>
             <li data-desde="2027-04-05" data-hasta="2099-12-31"><span class="p">USD 85</span> <span class="fecha">Desde el lanzamiento del libro impreso, el 5 de abril de 2027</span></li>
           </ol>
         </details>
@@ -747,6 +750,11 @@
       <form class="f" id="form-precompra" novalidate>
         <h3 id="dlg-t">Precomprar el libro</h3>
         <p class="resumen sans" id="dlg-resumen"></p>
+        <div class="pagar-ya" id="dlg-pagar-ya" hidden>
+          <a class="btn primary" id="dlg-mp" href="#" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+          <p>Desde Chile pagas en pesos con Mercado Pago, con tarjeta o transferencia. Te confirmamos por correo.</p>
+        </div>
+        <p class="o sans" id="dlg-o" hidden>¿Pagas desde otro país o prefieres que te escribamos? Déjanos tus datos.</p>
         <div class="campo"><label for="p-nombre">Nombre</label><input id="p-nombre" name="nombre" autocomplete="name" required></div>
         <div class="campo"><label for="p-email">Correo</label><input id="p-email" name="email" type="email" autocomplete="email" required></div>
         <div class="campo"><label for="p-pais">País</label>
@@ -778,10 +786,8 @@
   /* Precios por nivel. El lector fundador cambia por etapa; los demás, solo al lanzamiento. */
   const LANZAMIENTO = "2027-04-05";
   const ETAPAS = [
-    { desde: "2026-10-01", hasta: "2026-11-17", usd: 55, clp: 52000, nombre: "Precio de fundador, hasta el 17 de noviembre", corto: "Precio de fundador" },
-    { desde: "2026-11-27", hasta: "2026-11-30", usd: 59, clp: 56000, nombre: "Precio de Black Friday, hasta el 30 de noviembre", corto: "Precio de Black Friday" },
-    { desde: "2026-11-18", hasta: "2026-12-14", usd: 65, clp: 62000, nombre: "Precio de Navidad, hasta el 14 de diciembre", corto: "Precio de Navidad" },
-    { desde: "2026-12-15", hasta: "2027-04-04", usd: 69, clp: 65000, nombre: "Precio de preventa, hasta el 4 de abril", corto: "Precio de preventa" },
+    { desde: "2026-10-01", hasta: "2027-01-31", usd: 55, clp: 52000, nombre: "Precio de fundador, hasta el 31 de enero", corto: "Precio de fundador" },
+    { desde: "2027-02-01", hasta: "2027-04-04", usd: 69, clp: 65000, nombre: "Precio de preventa, hasta el 4 de abril", corto: "Precio de preventa" },
     { desde: "2027-04-05", hasta: "2099-12-31", usd: 85, clp: 80000, nombre: "Precio de lanzamiento" }
   ];
   const hoy = (() => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); })();
@@ -861,7 +867,10 @@
     $("#p-empresa-campo").hidden = n.usd !== null;
     $("#p-empresa-campo label").textContent = lib ? "Librería y ciudad" : "Empresa y tamaño del equipo";
     $("#p-empresa").placeholder = lib ? "Ej.: Librería del Puerto, Valparaíso" : "Ej.: Distribuidora Sur, 25 personas";
-    $("#p-btn").textContent = nivelActual === "empresas" ? "Pedir cotización" : lib ? "Pedir condiciones" : "Precomprar mi ejemplar";
+    const mp = MP_LINKS[nivelActual];
+    $("#dlg-pagar-ya").hidden = !mp; $("#dlg-o").hidden = !mp;
+    if (mp) { $("#dlg-mp").href = mp; $("#dlg-mp").textContent = `Pagar ${pesos(n.clp)} con Mercado Pago`; }
+    $("#p-btn").textContent = nivelActual === "empresas" ? "Pedir cotización" : lib ? "Pedir condiciones" : mp ? "Enviar mis datos" : "Precomprar mi ejemplar";
     $("#paso2-t").textContent = nivelActual === "empresas" ? "Cotización pedida" : lib ? "Condiciones pedidas" : "Precompra registrada";
     fp.hidden = false; paso2.hidden = true; fp.querySelector(".msg").textContent = "";
     if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
@@ -902,6 +911,12 @@
           <p>En menos de 24 horas te enviaremos a <strong>${email}</strong> un enlace de pago internacional${nivelActual === "digital" ? "" : " y coordinaremos contigo el envío del libro"}.</p>`;
       }
     } catch (err) {
+      if (pais === "Chile" && MP_LINKS[nivelActual]) {
+        fp.hidden = true; paso2.hidden = false;
+        $("#paso2-cuerpo").innerHTML = `<p>Gracias, ${nombre.split(" ")[0]}. Paga <strong>${pesos(n.clp)}</strong> en Mercado Pago para asegurar tu ejemplar de <strong>${n.nombre}</strong>. Te confirmaremos por correo.</p>
+          <a class="btn primary" href="${MP_LINKS[nivelActual]}" target="_blank" rel="noopener">Pagar ${pesos(n.clp)} con Mercado Pago</a>`;
+        return;
+      }
       msg.innerHTML = `No pudimos registrar la precompra. Escríbenos a <a href="mailto:${CORREO}?subject=${encodeURIComponent("Precompra: " + n.nombre)}">${CORREO}</a> y te respondemos con tu cupo.`;
       msg.className = "msg err";
     } finally { btn.disabled = false; }
