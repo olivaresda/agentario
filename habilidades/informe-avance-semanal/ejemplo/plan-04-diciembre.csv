@@ -1,0 +1,8 @@
+Código;Hito;Responsable;Inicio;Fecha original;Fecha actual;Avance;Estado;Depende de;Actualizado
+H1;Permiso municipal;Laura Soto;02-11-2026;04-12-2026;11-12-2026;80%;Amarillo;;03-12-2026
+H2;Obra eléctrica;Iván Mella;16-11-2026;18-12-2026;18-12-2026;45%;Verde;;04-12-2026
+H3;Muebles y vitrinas;Paula Ríos;20-11-2026;08-01-2027;08-01-2027;30%;Verde;;04-12-2026
+H4;Contratación del equipo;Diego Lara;01-12-2026;15-01-2027;15-01-2027;10%;Verde;;04-12-2026
+H5;Sistema de cajas;Iván Mella;04-01-2027;12-01-2027;12-01-2027;0%;Verde;H2;04-12-2026
+H6;Inauguración;Laura Soto;18-01-2027;25-01-2027;25-01-2027;0%;Verde;H1, H3, H5;04-12-2026
+H7;Letrero exterior;Paula Ríos;01-12-2026;20-01-2027;20-01-2027;0%;Verde;H1;04-12-2026
