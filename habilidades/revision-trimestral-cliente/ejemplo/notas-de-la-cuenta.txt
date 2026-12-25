@@ -1,0 +1,6 @@
+Notas de la cuenta (ficticio). Tostaduría Sur vende a Hoteles Bahía. Revisión del cuarto trimestre de 2026, cerrado el 31 de diciembre. Montos en pesos chilenos, netos.
+- La factura que aparece dos veces en la planilla es un error al copiar: vale una sola.
+- En noviembre faltaron 60 unidades de café en grano. Siguen facturadas: enviaremos la nota de crédito en enero.
+- Los atrasos de cápsulas partieron en octubre, cuando se cambió de transportista. Desde el 20 de diciembre volvimos al anterior.
+- El hotel nuevo de Puerto Varas abre en marzo de 2027. Nos dijeron que comprará cerca de un 15% de lo que hoy compra el resto.
+- Interno: el margen de las cápsulas es 38% y el del café en grano 21%. No mostrar.

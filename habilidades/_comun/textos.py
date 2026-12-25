@@ -24,7 +24,7 @@ def datos(texto):
             c = clave(m)
             if c:
                 ocupado.append(m.span())
-                hallados.append((c, m.group(0).strip()))
+                hallados.append((c, re.sub(r"\bano(s?)\b", r"año\1", m.group(0).strip())))
 
     ano = lambda a: "" if not a else a if len(a) == 4 else "20" + a
     toma(r"\+\d[\d ]{7,}\d|\b\d(?: ?\d{4}){2}\b", lambda m: ("teléfono", re.sub(r"\D", "", m[0])[-8:]))

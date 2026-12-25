@@ -41,7 +41,16 @@ def paginas_de(ruta):
             hojas = [(f"hoja {n}, ", leer_filas(ruta, n)) for n in openpyxl.load_workbook(ruta, read_only=True).sheetnames]
         return [(f"{h}filas {i+1}-{min(i+40, len(fs))}", "\n".join(" | ".join(str(c) for c in f if c not in (None, "")) for f in fs[i:i + 40]))
                 for h, fs in hojas for i in range(0, len(fs), 40)]
-    raise Problema(f"no sé leer {ruta.name}; usa PDF, Word (.docx), Excel, CSV o texto")
+    if ext == ".eml":
+        import email
+        from email import policy
+        m = email.message_from_bytes(ruta.read_bytes(), policy=policy.default)
+        cuerpo = m.get_body(("plain", "html"))
+        t = cuerpo.get_content() if cuerpo else ""
+        if cuerpo and cuerpo.get_content_type() == "text/html":
+            t = re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style).*?</\1>", " ", t))
+        return [("texto", "\n".join(f"{n}: {m[k]}" for n, k in (("De", "from"), ("Para", "to"), ("Fecha", "date"), ("Asunto", "subject")) if m[k]) + "\n\n" + t)]
+    raise Problema(f"no sé leer {ruta.name}; usa PDF, Word (.docx), Excel, CSV, correo (.eml) o texto")
 
 
 def frases(texto):
