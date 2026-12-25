@@ -1,0 +1,19 @@
+Cuenta;Fecha;Glosa;Documento;Monto
+Ventas local;30-11-2026;Boletas del mes, sala de ventas;Z-1130;40.450.000
+Ventas local;21-11-2026;Cierre por corte de agua, 3 días sin boletas (nota de crédito interna);NI-044;-2.000.000
+Ventas a empresas;06-11-2026;Hotel Cordillera, pedido mensual;F-2210;9.200.000
+Ventas a empresas;13-11-2026;Colegio San Javier, pedido mensual;F-2218;6.600.000
+Ventas a empresas;27-11-2026;Clínica Las Araucarias, cliente nuevo;F-2231;4.000.000
+Costo de materias primas;05-11-2026;Harina 12.000 kg a $900 (octubre: $780);F-88120;10.800.000
+Costo de materias primas;12-11-2026;Mantequilla y levadura;F-3391;6.100.000
+Costo de materias primas;24-11-2026;Azúcar, huevos y otros;F-3478;4.400.000
+Remuneraciones;30-11-2026;Planilla de sueldos noviembre;PL-11;17.900.000
+Arriendo;01-11-2026;Arriendo local noviembre;R-311;4.200.000
+Electricidad y gas;18-11-2026;Electricidad, consumo noviembre;F-77310;2.350.000
+Electricidad y gas;18-11-2026;Electricidad, cobro atrasado de septiembre;F-77311;800.000
+Electricidad y gas;25-11-2026;Gas;F-5520;200.000
+Despachos;30-11-2026;Fletes del mes;F-901;1.150.000
+Mantención;10-11-2026;Reparación mayor del horno 2;F-1204;2.400.000
+Mantención;28-11-2026;Reembolso del seguro por horno 2;LQ-77;-1.500.000
+Asesorías;15-11-2026;Asesoría contable mensual;F-410;600.000
+Asesorías;26-11-2026;Honorarios varios;BH-19;1.000.000

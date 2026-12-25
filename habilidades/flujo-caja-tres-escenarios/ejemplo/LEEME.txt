@@ -1,0 +1,6 @@
+Empresa ficticia: Panadería Los Aromos SpA.
+Caja al 4 de enero de 2027: $7.500.000. Caja mínima que quiere mantener: $3.000.000.
+Vende al contado en el local unos $9.000.000 por semana.
+Sueldos: $17.900.000 el último día de cada mes. Arriendo: $4.200.000 el día 5. Electricidad y gas: $2.500.000 el día 18.
+Compra materias primas por unos $4.500.000 a la semana (varía con las ventas).
+Eventos del Valle debe una factura desde octubre y no contesta.

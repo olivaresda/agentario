@@ -1,0 +1,6 @@
+VALORES FICTICIOS PARA EL EJEMPLO. No los uses en un caso real.
+Índice           Enero 2026   Noviembre 2026
+Trigo (USD/ton)      245,00          274,40
+IPC (base 100)       108,20          112,53
+Diésel ($/litro)   1.050,00        1.123,50
+Fuente: boletín de ejemplo, diciembre de 2026
