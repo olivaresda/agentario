@@ -1,0 +1,37 @@
+Folio;Fecha;Cliente;Detalle;Cantidad;Neto;Vence
+F-301;05-01-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;04-02-2026
+F-302;05-01-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;04-02-2026
+F-303;05-02-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;07-03-2026
+F-304;05-02-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;07-03-2026
+F-305;05-03-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;04-04-2026
+F-306;05-03-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;04-04-2026
+F-307;05-03-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;19-04-2026
+F-308;12-03-2026;Clínica Las Araucarias S.A.;Mantención servidores;1;900.000;26-04-2026
+F-309;05-04-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;05-05-2026
+F-310;05-04-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;05-05-2026
+F-311;05-04-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;20-05-2026
+F-312;05-05-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;04-06-2026
+F-313;05-05-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;04-06-2026
+F-314;05-05-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;19-06-2026
+F-315;30-05-2026;Corp. Educacional San Javier;Horas adicionales visita;3;105.000;29-06-2026
+F-316;05-06-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;05-07-2026
+F-317;05-06-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;05-07-2026
+F-318;05-06-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;20-07-2026
+F-319;05-07-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;04-08-2026
+F-320;05-07-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;04-08-2026
+F-321;05-07-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;19-08-2026
+F-322;05-08-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;04-09-2026
+F-323;05-08-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;04-09-2026
+F-324;05-08-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;19-09-2026
+F-325;05-09-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;05-10-2026
+F-326;05-09-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;05-10-2026
+F-327;05-09-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;20-10-2026
+F-328;12-09-2026;Clínica Las Araucarias S.A.;Mantención servidores;1;900.000;27-10-2026
+F-329;28-09-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;12-11-2026
+F-330;05-10-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;04-11-2026
+F-331;05-10-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;04-11-2026
+F-332;05-10-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;04-12-2026
+F-333;20-10-2026;Clínica Las Araucarias S.A.;Cambio de servidor;1;780.000;04-12-2026
+F-334;05-11-2026;Hotel Cordillera Ltda.;Soporte mensual;1;850.000;05-12-2026
+F-335;05-11-2026;Corp. Educacional San Javier;Soporte mensual;1;510.000;05-12-2026
+F-336;05-11-2026;Clínica Las Araucarias S.A.;Soporte continuo;1;1.200.000;20-12-2026

@@ -10,6 +10,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from documentos import comprime, frases, paginas_de
 from planillas import Libro, Problema, corre, fecha, normal
 
 EXIGE = re.compile(
@@ -19,44 +20,6 @@ EXIGE = re.compile(
 ESTADOS = ("cumple", "parcial", "no cumple", "por definir")
 TIPOS = ("obligatorio", "puntuable", "administrativo", "informativo")
 VACIAS = set("para como este esta estos estas sobre entre desde hasta cada todo toda todos todas sera seran sean deben debera deberan".split())
-
-
-def paginas_de(ruta):
-    ruta = Path(ruta)
-    if not ruta.exists():
-        raise Problema(f"no encuentro {ruta}")
-    ext = ruta.suffix.lower()
-    if ext == ".pdf":
-        import pdfplumber
-        with pdfplumber.open(ruta) as pdf:
-            return [(f"p. {i}", p.extract_text() or "") for i, p in enumerate(pdf.pages, 1)]
-    if ext == ".docx":
-        import docx
-        from docx.table import Table
-        d = docx.Document(ruta)
-        bloques = []
-        for b in d.iter_inner_content():
-            if isinstance(b, Table):
-                for f in b.rows:
-                    celdas = list(dict.fromkeys(c.text.strip() for c in f.cells))
-                    bloques.append(" | ".join(c for c in celdas if c))
-            elif b.text.strip():
-                bloques.append(b.text.strip())
-        # Word no guarda números de página: se cita por bloque de 25 párrafos
-        return [(f"párrafos {i+1}-{min(i+25, len(bloques))}", "\n".join(bloques[i:i + 25])) for i in range(0, len(bloques), 25)]
-    if ext in (".txt", ".md"):
-        return [("texto", ruta.read_text(encoding="utf-8"))]
-    raise Problema(f"no sé leer {ruta.name}; usa PDF, Word (.docx) o texto")
-
-
-def frases(texto):
-    t = re.sub(r"-\n(?=[a-záéíóúñ])", "", texto)
-    t = re.sub(r"(?<![.:;\n])\n(?!\n|\d+[.)] |[-•])", " ", t)  # une líneas cortadas a mitad de frase
-    for linea in t.split("\n"):
-        for f in re.split(r"(?<=[.;])\s+(?=[A-ZÁÉÍÓÚÑ¿0-9])", linea):
-            f = f.strip()
-            if len(f) > 15:
-                yield f
 
 
 def extraer(trabajo, *archivos):
@@ -82,10 +45,6 @@ def extraer(trabajo, *archivos):
 
 def palabras(t):
     return {p for p in re.findall(r"[a-z0-9]{4,}", normal(t))} - VACIAS
-
-
-def comprime(t):
-    return re.sub(r"[^a-z0-9]", "", normal(t))
 
 
 def carga(trabajo, matriz):
