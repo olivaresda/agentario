@@ -344,6 +344,22 @@ dialog.news[open] .news-card{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
 .book-card .btn{padding:9px 16px;font-size:.95rem}
 .book-card .link{border:0;background:none;padding:0;color:var(--sky);font-weight:700;font-size:.92rem;text-decoration:underline}
 
+/* Listos para instalar */
+.rp{background:var(--surface);border:1.5px solid var(--line);border-radius:22px;padding:24px;margin:0 0 22px}
+.rp-head{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:baseline;justify-content:space-between}
+.rp h2{font-size:1.45rem}
+.rp .tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.rp .tags span{background:var(--sky-soft);color:var(--ink);font-weight:700;font-size:.82rem;padding:3px 10px;border-radius:999px}
+.rp .tags span.ok{background:var(--new-soft);color:var(--new)}
+.rp p{color:var(--ink-soft);margin:8px 0;max-width:72ch}
+.rp ol.pasos{margin:8px 0 14px;padding-left:20px;color:var(--ink-soft)}
+.rp ol.pasos li{margin:4px 0}
+.rp code{background:var(--sky-soft);padding:1px 6px;border-radius:6px;font-size:.9em}
+.rp h3.sub{font-size:1.05rem;margin:16px 0 10px}
+.dev-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.dev-list li{background:var(--surface);border:1.5px dashed var(--line);border-radius:16px;padding:14px 16px;color:var(--ink-soft)}
+.dev-list strong{color:var(--ink)}
+
 /* Página del libro */
 .lb-hero{display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;padding:48px 0 18px}
 .lb-hero h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;letter-spacing:-.025em}
@@ -422,6 +438,7 @@ dialog.news[open] .news-card{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
     <nav class="main" aria-label="Principal">
       <a href="#/" data-nav="home">Casos</a>
       <a href="#/kit" data-nav="kit" data-kit-origen="menu">Arma tu kit</a>
+      <a href="#/instalar" data-nav="instalar">Listos para instalar</a>
       <a href="#/aporta" data-nav="aporta">Aporta</a>
       <a href="#/patrocina" data-nav="sponsor">Patrocina</a>
       <button type="button" data-news data-origen="menu">Capítulo 1 gratis</button>
@@ -618,6 +635,58 @@ dialog.news[open] .news-card{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
       </div>
       <p class="lb-note">En Chile se paga en pesos con Mercado Pago. Precios y condiciones vigentes en <a href="https://laexperienciaeselcodigo.com/#preventa" target="_blank" rel="noopener" data-libro="nota-precios">laexperienciaeselcodigo.com</a>.</p>
       <p class="lb-note"><strong>¿Tienes una librería?</strong> Queremos que el libro también esté en tu tienda. <a href="https://laexperienciaeselcodigo.com/#librerias" target="_blank" rel="noopener" data-libro="librerias">Conoce las condiciones para librerías</a>.</p>
+    </section>
+  </div>
+</main>
+
+<main id="view-instalar" hidden>
+  <div class="wrap">
+    <div class="sp-hero">
+      <h1>Agentes listos para instalar</h1>
+      <p>No tienes que crear tus agentes desde cero. Estas colecciones gratuitas en GitHub traen agentes, complementos y habilidades hechos por Anthropic y por la comunidad. Elegimos los que sirven a profesionales que no programan y te mostramos cómo usarlos, con casos de Agentario listos para copiar.</p>
+    </div>
+
+    <section class="rp" aria-labelledby="rpKwpT">
+      <div class="rp-head"><h2 id="rpKwpT">Knowledge Work Plugins, de Anthropic</h2><a href="https://github.com/anthropics/knowledge-work-plugins" target="_blank" rel="noopener" data-repo="kwp">Ver en GitHub ↗</a></div>
+      <div class="tags"><span class="ok">Sin programar</span><span>Claude Cowork y Claude Code</span><span>Oficial de Anthropic</span><span>Licencia Apache 2.0</span></div>
+      <p>Complementos oficiales que convierten a Claude en especialista de tu área: ventas, atención al cliente, marketing, legal, finanzas, datos, productividad y gestión de productos. Cada uno trae habilidades que Claude usa solo y comandos que tú llamas, como <code>/sales:call-prep</code>. Funcionan conectados a tus herramientas o, sin conectar nada, pegando información y subiendo archivos.</p>
+      <ol class="pasos">
+        <li>Abre Claude Cowork (en la app de escritorio de Claude) y entra a <strong>claude.com/plugins</strong>.</li>
+        <li>Instala el complemento de tu área, por ejemplo <em>finance</em> o <em>legal</em>.</li>
+        <li>Pide la tarea con el prompt de uno de los casos de abajo.</li>
+      </ol>
+      <h3 class="sub">Casos para empezar</h3>
+      <ol class="grid" data-rp-list="kwp"></ol>
+    </section>
+
+    <section class="rp" aria-labelledby="rpAgencyT">
+      <div class="rp-head"><h2 id="rpAgencyT">Agency Agents</h2><a href="https://github.com/msitarzewski/agency-agents" target="_blank" rel="noopener" data-repo="agency">Ver en GitHub ↗</a></div>
+      <div class="tags"><span class="ok">Sin programar (como plantilla)</span><span>Más de 230 roles</span><span>En inglés</span><span>Licencia MIT</span></div>
+      <p>Más de 230 agentes organizados como una empresa completa, cada uno con su misión, sus reglas y su forma de trabajar: contador, estratega tributario, reclutador, ventas, atención al cliente, contenido, corredor de propiedades y más. Están en inglés y pensados para herramientas de programación, así que tradujimos y adaptamos los roles más útiles como <strong>plantillas</strong>.</p>
+      <ol class="pasos">
+        <li>Copia el prompt de la plantilla que necesites.</li>
+        <li>En Claude, crea un <strong>Proyecto</strong> y pégalo en sus instrucciones (en ChatGPT: crea un GPT y pégalo en "Instrucciones").</li>
+        <li>Completa lo que está entre corchetes y conversa con tu nuevo especialista.</li>
+      </ol>
+      <h3 class="sub">Plantillas en español</h3>
+      <ol class="grid" data-rp-list="agency"></ol>
+    </section>
+
+    <section class="rp" aria-labelledby="rpAddyT">
+      <div class="rp-head"><h2 id="rpAddyT">Agent Skills, de Addy Osmani</h2><a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener" data-repo="addy">Ver en GitHub ↗</a></div>
+      <div class="tags"><span>Pensado para programadores</span><span>26 habilidades</span><span>Licencia MIT</span></div>
+      <p>26 habilidades que hacen que un agente trabaje como un ingeniero con experiencia. Dos de ellas sirven a cualquiera y resumen el método del libro <em>La experiencia es el código</em>: que el agente te <strong>entreviste</strong> antes de empezar y que escriba la <strong>especificación</strong> antes de construir. Las adaptamos como prompts que puedes usar en cualquier chat.</p>
+      <h3 class="sub">Casos para empezar</h3>
+      <ol class="grid" data-rp-list="addy"></ol>
+    </section>
+
+    <section class="block" aria-labelledby="rpDevT">
+      <h2 id="rpDevT">Para quienes programan</h2>
+      <p class="sub">Dos colecciones muy buenas, pero que requieren saber programar.</p>
+      <ul class="dev-list">
+        <li><strong><a href="https://github.com/anthropics/claude-quickstarts" target="_blank" rel="noopener" data-repo="quickstarts">Claude Quickstarts</a></strong>, de Anthropic: proyectos de ejemplo para construir con la API de Claude, como un agente de atención al cliente, un analista financiero o un resumen diario en Slack. Necesitas una clave de API, instalar dependencias y desplegar.</li>
+        <li><strong><a href="https://github.com/wshobson/agents" target="_blank" rel="noopener" data-repo="wshobson">wshobson/agents</a></strong>: 199 agentes y 186 habilidades para desarrollo de software (lenguajes, revisión de código, infraestructura, seguridad), instalables por partes en Claude Code.</li>
+      </ul>
     </section>
   </div>
 </main>
@@ -861,6 +930,166 @@ const CATS = {
 /* Casos de la alianza: src (página en agentusecases.ai), fo (fuente original {n,u}), r (resultado real) */
 /* Casos: id, t (título), d (descripción), a (agente), c (categoría), f (fecha AAAA-MM-DD), p (prompt), s (patrocinado, opcional), np (sin probar por la comunidad, opcional) */
 const CASOS = [
+{id:"cowork-ms-explicar-resultado-mes",f:"2026-12-25",c:"dinero",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/monthly-p-and-l-variance-commentary"},
+ t:"Explicar el resultado del mes contra el presupuesto, con la fuente de cada cifra",
+ d:"El problema: cada mes se rehace a mano el comentario de resultados y lo importante aparece tarde, en la reunión con el gerente. En Microsoft 365, un escenario de Copilot Cowork cuadra los datos, ordena las diferencias por importancia, busca su causa y redacta el comentario citando la fuente de cada explicación. El prompt funciona también en Claude o ChatGPT subiendo tus archivos.",
+ p:"Te adjunto el estado de resultados de [mes], el presupuesto aprobado y el detalle contable del mes. 1) Verifica que los totales cuadren entre los archivos; si no cuadran, detente y muéstrame la diferencia, nunca la fuerces. 2) Ordena las diferencias contra el presupuesto y marca como relevantes las mayores a [monto] y a [porcentaje] %. 3) Para cada una, busca la causa en el detalle y cita el archivo o movimiento que la respalda; si no hay respaldo, márcala como «sin explicar» y dime quién podría confirmarla. 4) Redacta un comentario de una página y cinco preguntas que probablemente hará la gerencia. No inventes cifras: calcula todo a partir de los archivos."},
+{id:"cowork-ms-contratos-bien-facturados",f:"2026-12-25",c:"dinero",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/contract-to-billing-assurance"},
+ t:"Revisar que cada contrato se esté facturando como se firmó",
+ d:"El problema: lo que dice el contrato y lo que realmente se factura se van separando, y las diferencias se descubren tarde o nunca. El escenario de Copilot Cowork lee cada contrato, lo compara con la facturación, marca cada diferencia y propone la corrección. Sirve a cualquier empresa de servicios con clientes recurrentes.",
+ p:"Te adjunto [número] contratos vigentes con clientes y la planilla de lo que les facturamos en los últimos [meses] meses. Para cada contrato extrae precio, reajustes, descuentos, plazos de pago y servicios incluidos, y compáralo con lo facturado. Haz una tabla con cada diferencia: cliente, cláusula, lo que debía facturarse, lo que se facturó, monto de la diferencia y la página del contrato que lo respalda. Separa lo que dejamos de cobrar de lo que cobramos de más. Redacta la corrección sugerida para cada caso, sin enviar nada."},
+{id:"cowork-ms-carpeta-revision-tributaria",f:"2026-12-25",c:"dinero",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/tax-review-pack"},
+ t:"Armar la carpeta de revisión tributaria de un cliente con el respaldo de cada línea",
+ d:"Para contadores y estudios: el problema es que la carpeta se arma a mano desde los archivos del cliente y la declaración anterior, y los respaldos faltantes atrasan la revisión. El escenario de Copilot Cowork relaciona cada línea con su respaldo, revisa fechas y vacíos, y deja redactados los pedidos al cliente. No reemplaza el criterio del revisor.",
+ p:"Prepara la carpeta de revisión tributaria del cliente [nombre], año [año]. Te adjunto su declaración anterior, los borradores de este año y los documentos que envió. Para cada línea relevante de la declaración, indica qué documento la respalda y en qué página. Marca lo que no tiene respaldo, las fechas o montos que no calzan y lo que cambió respecto del año anterior. Entrégame la carpeta ordenada, una lista de documentos faltantes y el borrador de un correo al cliente pidiéndolos, sin enviarlo. No des asesoría tributaria: ordena y verifica."},
+{id:"cowork-ms-flujo-caja-tres-escenarios",f:"2026-12-25",c:"dinero",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/scenarios-and-cash-forecast"},
+ t:"Proyectar tu flujo de caja en tres escenarios: base, pesimista y optimista",
+ d:"El problema: la proyección de caja se rehace con miles de líneas y llega tarde o con errores. El escenario de Copilot Cowork lee los datos, arma cada escenario, marca las excepciones y escribe el comentario para quien decide. La misma lógica sirve a una pyme que quiere saber si le alcanza la caja.",
+ p:"Te adjunto mis movimientos de los últimos [6] meses, las cuentas por cobrar y por pagar, y los compromisos conocidos de los próximos tres meses. Proyecta el flujo de caja semanal en tres escenarios: base, pesimista (ventas [porcentaje] % menores y clientes que pagan [días] días más tarde) y optimista. Muéstrame en qué semana podría faltar caja en cada escenario, qué supuestos usaste y las cinco decisiones que podría tomar para evitarlo. Marca los datos que te parecieron raros o incompletos."},
+{id:"cowork-ms-preparar-reunion-cliente",f:"2026-12-25",c:"ventas",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/client-call-preparation-and-follow-up"},
+ t:"Preparar la reunión con un cliente y hacer el seguimiento el mismo día",
+ d:"El problema: la historia del cliente está repartida en varios sistemas y el seguimiento llega días después, cuando los acuerdos ya se enfriaron. El escenario de Copilot Cowork reúne el contexto, arma una minuta de una página y deja redactados el acta y los correos de seguimiento.",
+ p:"Mañana me reúno con [cliente]. Revisa los correos, notas y documentos que te comparto sobre esta cuenta y prepárame una página con: situación actual, temas abiertos, lo que pidió la última vez, oportunidades y tres preguntas para la reunión, citando de dónde sale cada dato. Después de la reunión te pegaré mis notas: redacta el acta, una lista de próximos pasos con responsable y fecha, y el correo de seguimiento para el cliente. No envíes nada."},
+{id:"cowork-ms-responder-licitacion",f:"2026-12-25",c:"ventas",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/enterprise-pursuit-and-tender-response"},
+ t:"Responder una licitación completa y a tiempo, sin que se escape ningún requisito",
+ d:"El problema: una licitación pide respuestas técnicas, comerciales y legales de varias áreas y el plazo no se mueve. El escenario de Copilot Cowork lee todas las bases, arma una matriz de cumplimiento, redacta la respuesta a partir de contenido ya aprobado y asigna cada vacío a un responsable. Ideal para Mercado Público, ChileCompra o licitaciones privadas.",
+ p:"Te adjunto las bases de la licitación [nombre] y nuestros documentos aprobados: [presentación de la empresa, fichas técnicas, certificados, propuestas anteriores]. 1) Lee todas las bases y arma una matriz con cada requisito: número, texto, obligatorio u opcional, página y dónde lo respondemos. 2) Redacta la respuesta usando solo nuestro contenido aprobado y cita la fuente de cada respuesta. 3) Lista lo que no podemos responder con lo que hay y sugiere quién debería completarlo. 4) Resume los plazos, garantías y causales de exclusión."},
+{id:"cowork-ms-informe-competencia",f:"2026-12-25",c:"research",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/competitor-and-market-intelligence-brief"},
+ t:"Un informe semanal de lo que hizo tu competencia, con fuentes verificadas",
+ d:"El problema: los movimientos de la competencia se siguen con informes comprados y búsquedas sueltas, y la información llega tarde. El escenario de Copilot Cowork recorre las fuentes, califica la calidad de cada dato, marca lo que cambió y redacta un informe breve.",
+ p:"Revisa lo que publicaron esta semana estos competidores: [lista], en sus sitios web, redes sociales, notas de prensa y avisos de empleo. Haz una tabla con cada novedad: competidor, qué cambió (precios, productos, campañas, contrataciones, alianzas), fecha, enlace a la fuente y qué tan confiable es la fuente. Termina con tres implicancias para mi negocio, [rubro], y una acción sugerida para cada una. No incluyas nada que no tenga fuente."},
+{id:"cowork-ms-revision-trimestral-cliente",f:"2026-12-25",c:"ventas",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/quarterly-business-review-pack"},
+ t:"Preparar la revisión trimestral con un cliente clave para acordar cómo crecer juntos",
+ d:"El problema: las revisiones con grandes clientes cuadran a mano datos de ventas, despacho y servicio, y terminan contando el pasado en vez de acordar acciones. El escenario de Copilot Cowork cruza los datos, arma la presentación y propone acciones de crecimiento.",
+ p:"Prepara la revisión trimestral con [cliente]. Te adjunto las ventas por producto de los últimos [4] trimestres, los despachos y los reclamos o casos de servicio del período. Cruza los datos y arma una presentación de [8] diapositivas: resultados del trimestre, qué funcionó y qué no, problemas de servicio y su solución, y tres propuestas concretas para crecer el próximo trimestre con su impacto estimado. Cita la fuente de cada cifra y marca los datos que no cuadran."},
+{id:"cowork-ms-responder-reclamo-escalado",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/draft-the-reply-to-an-escalated-customer-complaint"},
+ t:"Responder un reclamo difícil sin errores en los datos ni promesas que no puedes cumplir",
+ d:"El problema: cada respuesta a un reclamo escalado tarda horas en revisarse contra los hechos, y un dato equivocado o una promesa obliga a rehacerla. El escenario de Copilot Cowork revisa el caso y la decisión tomada, verifica hechos y plazos, redacta la respuesta y la revisa antes de pasarla a aprobación.",
+ p:"Te adjunto el reclamo del cliente, el historial del caso y la decisión que tomamos: [decisión]. Verifica cada hecho que menciona el cliente contra el historial y marca lo que no calza. Revisa los plazos legales o internos de respuesta. Redacta una respuesta clara y empática que explique la decisión con los hechos verificados, sin prometer nada que no esté en la decisión. Al final, revisa tu propio borrador y lista cada cifra, fecha o compromiso que contiene con su respaldo, para que yo lo apruebe."},
+{id:"cowork-ms-pedidos-con-problemas",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/shipment-exception-inbox"},
+ t:"Despejar la bandeja de despachos con problemas antes de que venza el plazo",
+ d:"Para logística y comercio: el problema es que los avisos de despachos atrasados, retenidos o dañados llegan por correo de clientes y transportistas, y responderlos exige buscar el seguimiento, la reserva y los papeles de aduana. El escenario de Copilot Cowork revisa cada caso, encuentra los documentos, aplica tu política y redacta la respuesta.",
+ p:"Revisa los correos de la bandeja [nombre] sobre despachos con problemas. Para cada caso identifica cliente, número de pedido o guía, qué pasó (atraso, retención, daño, dirección errónea) y cuánto queda del plazo de respuesta. Busca los datos de seguimiento y documentos en [planilla o sistema]. Aplica esta política: [qué ofrecemos en cada caso]. Ordena los casos por urgencia, redacta la respuesta de cada uno sin enviarla y lista los que debo escalar a [persona]."},
+{id:"cowork-ms-informe-avance-semanal",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/weekly-program-status-report"},
+ t:"El informe semanal de avance de tus proyectos, con alertas a tiempo",
+ d:"El problema: el estado de los proyectos se reconstruye cada semana desde planillas, correos y reuniones, y los atrasos se avisan tarde. El escenario de Copilot Cowork lee todas las fuentes, cuadra la información, redacta el informe con semáforo y deja una lista de escalamientos.",
+ p:"Prepara el informe semanal de avance de [proyecto o programa]. Revisa la planilla de seguimiento, los correos y las notas de reunión de esta semana que te comparto. Para cada hito indica estado en semáforo (verde, amarillo, rojo), avance, próxima fecha y responsable, citando la fuente. Marca las contradicciones entre fuentes. Termina con los riesgos que conviene escalar ahora, las decisiones pendientes y las preguntas que debo hacerle al equipo."},
+{id:"cowork-ms-revisar-alza-proveedor",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/supplier-price-change-review"},
+ t:"Revisar si el alza de precio que pide un proveedor está justificada",
+ d:"El problema: las alzas de precio de los proveedores se revisan a mano contra los índices y el contrato, y aprobar una equivocada se come el margen. El escenario de Copilot Cowork revisa el historial, arma la evidencia, prueba cada argumento del proveedor y redacta la respuesta.",
+ p:"Mi proveedor [nombre] pide un alza de [porcentaje] % en [productos] por [motivo que da]. Te adjunto el contrato, el historial de precios y su carta. Revisa qué permite el contrato (cláusula de reajuste, índice, aviso previo). Contrasta su argumento con la evolución real del índice que corresponde [IPC, dólar, precio de la materia prima] en el período. Dime qué parte del alza está justificada, cuál no y cuánto me cuesta al año cada escenario. Redacta una respuesta firme y cordial, sin enviarla."},
+{id:"cowork-ms-comparar-ofertas-proveedores",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/commercial-bid-evaluation"},
+ t:"Comparar las ofertas de tus proveedores cláusula por cláusula",
+ d:"El problema: las ofertas se comparan a mano y a veces se descarta a un proveedor por un vacío que una simple consulta habría aclarado. El escenario de Copilot Cowork lee cada oferta, arma la tabla de evaluación, marca los vacíos y redacta las preguntas de aclaración.",
+ p:"Te adjunto las bases que enviamos y las ofertas de [número] proveedores para [compra o servicio]. Arma una tabla comparativa con precio, plazos, garantías, condiciones de pago, multas y cumplimiento de cada requisito obligatorio, citando la página de cada oferta. Marca los requisitos que una oferta no responde o responde a medias, y redacta una pregunta de aclaración para cada uno antes de descartar a nadie. Termina con un ranking preliminar y sus supuestos. No envíes nada."},
+{id:"cowork-ms-resumen-semanal-gerencia",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/weekly-executive-brief-and-decision-log"},
+ t:"Un resumen de una página para gerencia y un registro de decisiones al día",
+ d:"El problema: los gerentes reciben informes largos y actualizaciones sueltas, y las decisiones esperan a la próxima reunión. El escenario de Copilot Cowork lee todas las fuentes, redacta un resumen de una página y actualiza el registro de decisiones con responsables y fechas.",
+ p:"Prepara el resumen semanal de [empresa o área] para [gerente]. Revisa los informes, correos y notas de esta semana que te comparto. En una página: lo más importante en tres puntos, indicadores clave contra la meta, riesgos y las decisiones que necesito tomar esta semana, cada una con opciones y recomendación. Actualiza el registro de decisiones (decisión, fecha, responsable, plazo, estado) y marca las vencidas. Cita la fuente de cada dato y agrega las preguntas que yo debería hacerle al equipo."},
+{id:"cowork-ms-analizar-contrato-renovacion",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/corporate-contract-analysis"},
+ t:"Analizar un contrato antes de renovarlo para no perder ingresos",
+ d:"El problema: los contratos con empresas traen condiciones de precio y servicio que nadie revisa al renovar, y se pierden ingresos. El escenario de Copilot Cowork lee el contrato, lo compara con lo que se cobra, marca cada diferencia y prepara la renovación. No reemplaza a un abogado.",
+ p:"El contrato con [cliente] vence el [fecha]. Te adjunto el contrato, sus anexos y lo que le facturamos el último año. Extrae precios, reajustes, niveles de servicio, multas, exclusividades y condiciones de renovación y término. Compara lo pactado con lo facturado y lista lo que dejamos de cobrar o entregamos de más. Marca las cláusulas riesgosas o desfavorables. Termina con una minuta para la renovación: qué mantener, qué renegociar y con qué argumentos. Los temas legales, márcalos para revisión de un abogado."},
+{id:"cowork-ms-informe-mensual-personas",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",
+ fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/monthly-people-insight-pack-for-business-leaders"},
+ t:"Un informe mensual de personas que anticipe quién podría irse",
+ d:"Para recursos humanos: el problema es que la rotación, el ausentismo y las contrataciones se reúnen a mano, y los jefes se enteran del riesgo cuando la persona ya renunció. El escenario de Copilot Cowork lee los datos de personas, arma un informe por área, marca los riesgos y propone acciones.",
+ p:"Te adjunto los datos de personas de [mes]: dotación, ingresos, salidas con motivo, ausentismo, horas extra, evaluaciones y vacantes abiertas por área. Arma un informe de una página por área con los indicadores del mes y su tendencia. Identifica las áreas o perfiles con más riesgo de salidas que no queremos y explica qué señales lo indican. Propón tres acciones concretas para cada jefe. No muestres datos de personas individuales ni sueldos: trabaja a nivel de área."},
+{id:"cowork-revisar-contratos-plugin-legal",f:"2026-12-16",c:"ops",a:"Claude Cowork",rp:"kwp",
+ fo:{n:"Anthropic · Knowledge Work Plugins (legal)",u:"https://github.com/anthropics/knowledge-work-plugins/tree/main/legal"},
+ t:"Revisar contratos y acuerdos de confidencialidad con el complemento legal de Claude",
+ d:"Anthropic publicó gratis un complemento legal para Claude Cowork: revisa un contrato contra tus criterios, propone cambios y clasifica los acuerdos de confidencialidad en verde, amarillo o rojo para saber cuáles necesitan a un abogado. Se instala sin programar y funciona subiendo los documentos.",
+ p:"Usa el complemento legal (/review-contract). Te adjunto [contrato] que voy a firmar como [proveedor, cliente o arrendatario]. Estos son mis criterios: [plazos de pago, límites de responsabilidad, término anticipado, confidencialidad, ley aplicable de mi país]. Revisa cláusula por cláusula, marca lo que se aparta de mis criterios con un nivel de riesgo y propón una redacción alternativa para cada punto. Termina con la lista de temas que debo consultar con un abogado. No reemplazas asesoría legal."},
+{id:"cowork-conciliacion-cierre-plugin-finanzas",f:"2026-12-16",c:"dinero",a:"Claude Cowork",rp:"kwp",
+ fo:{n:"Anthropic · Knowledge Work Plugins (finance)",u:"https://github.com/anthropics/knowledge-work-plugins/tree/main/finance"},
+ t:"Conciliar el banco y preparar el cierre de mes con el complemento de finanzas",
+ d:"El complemento de finanzas de Anthropic para Claude Cowork concilia cuentas, prepara asientos contables, arma el estado de resultados comparado con el mes anterior y explica las variaciones. Sin conectar sistemas, basta con subir la cartola y tu libro o planilla de movimientos.",
+ p:"Usa el complemento de finanzas (/reconciliation). Te adjunto la cartola del banco de [mes] y mi planilla de movimientos contables del mismo mes. Concilia ambos: marca lo que calza, lo que está en el banco y no en mis registros, y lo contrario. Luego prepara un estado de resultados de [mes] comparado con [mes anterior] y explica en lenguaje simple las tres variaciones más grandes. No modifiques los archivos originales: entrega todo en una planilla nueva."},
+{id:"cowork-tickets-soporte-plugin",f:"2026-12-16",c:"ops",a:"Claude Cowork",rp:"kwp",
+ fo:{n:"Anthropic · Knowledge Work Plugins (customer-support)",u:"https://github.com/anthropics/knowledge-work-plugins/tree/main/customer-support"},
+ t:"Clasificar reclamos de clientes, responderlos y convertirlos en artículos de ayuda",
+ d:"Con el complemento de atención al cliente de Anthropic, Claude Cowork prioriza cada reclamo de P1 a P4, redacta la respuesta, prepara el escalamiento cuando hace falta y, una vez resuelto, lo transforma en un artículo para tu centro de ayuda. Sin conectores, le pegas los reclamos.",
+ p:"Usa el complemento de atención al cliente. Te pego los reclamos de hoy: [pegar]. Para cada uno: clasifícalo (P1 a P4) con el motivo, redacta una respuesta cordial y concreta usando solo esta información: [políticas, plazos, precios], y marca los que deben escalarse a [persona o área] con un resumen del caso. Al final, propón un artículo para el centro de ayuda sobre el problema más repetido. No envíes nada: muéstrame todo para revisarlo."},
+{id:"cowork-preparar-reunion-ventas-plugin",f:"2026-12-16",c:"ventas",a:"Claude Cowork",rp:"kwp",
+ fo:{n:"Anthropic · Knowledge Work Plugins (sales)",u:"https://github.com/anthropics/knowledge-work-plugins/tree/main/sales"},
+ t:"Preparar cada reunión de ventas y su seguimiento con el complemento de ventas",
+ d:"El complemento de ventas de Anthropic trae más de 30 habilidades para Claude Cowork: investigar una empresa antes de la reunión, preparar preguntas, resumir la llamada, redactar el correo de seguimiento y revisar tu cartera de negocios. Anthropic indica que todas funcionan sin conectar un CRM, con notas pegadas o archivos.",
+ p:"Usa el complemento de ventas (/sales:call-prep). Mañana me reúno con [empresa], [cargo de la persona], por [producto o servicio]. Investiga la empresa y sus noticias recientes, y prepárame un resumen de una página con: a qué se dedica, qué problema podría tener que yo resuelvo, cinco preguntas para la reunión y posibles objeciones con su respuesta. Después de la reunión te pegaré mis notas para que redactes el correo de seguimiento (/sales:call-summary)."},
+{id:"cowork-plan-campana-plugin-marketing",f:"2026-12-16",c:"marketing",a:"Claude Cowork",rp:"kwp",
+ fo:{n:"Anthropic · Knowledge Work Plugins (marketing)",u:"https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing"},
+ t:"Planificar una campaña completa y escribir sus contenidos con el complemento de marketing",
+ d:"Con el complemento de marketing de Anthropic, Claude Cowork arma el plan de una campaña (objetivo, público, mensajes, canales, calendario y métricas), redacta los contenidos y revisa que respeten el tono de tu marca.",
+ p:"Usa el complemento de marketing (/campaign-plan). Quiero una campaña para [objetivo, por ejemplo: 100 reservas en marzo] de [negocio], dirigida a [público] en [ciudad o país], con un presupuesto de [monto]. Arma el plan con mensajes clave, canales, un calendario de cuatro semanas y cómo mediré el resultado. Luego redacta (/draft-content) los primeros tres contenidos: un post para [red social], un correo y el texto de una página de aterrizaje, con este tono: [describe tu tono]."},
+{id:"cowork-tareas-memoria-plugin-productividad",f:"2026-12-16",c:"ops",a:"Claude Cowork",rp:"kwp",
+ fo:{n:"Anthropic · Knowledge Work Plugins (productivity)",u:"https://github.com/anthropics/knowledge-work-plugins/tree/main/productivity"},
+ t:"Que Claude recuerde tus pendientes, tus clientes y tus siglas de trabajo",
+ d:"El complemento de productividad de Anthropic crea una lista de tareas y una memoria en archivos: aprende los nombres de tus clientes, proyectos y abreviaturas, de modo que puedes decirle \"pídele a Juan el informe de Acme\" y entiende de qué hablas. Se pone al día revisando tus pendientes.",
+ p:"Usa el complemento de productividad (/start). Te cuento cómo trabajo: mis clientes principales son [lista], mis proyectos activos son [lista] y estas son las siglas o apodos que uso: [lista con significado]. Estos son mis pendientes de la semana: [pegar]. Organízalos en una lista de tareas con prioridad y fecha, y recuerda esta información para las próximas conversaciones. Cada lunes revisa conmigo qué quedó atrasado (/update)."},
+{id:"agente-te-entrevista-antes-de-empezar",f:"2026-12-16",c:"ops",a:"Claude",rp:"addy",
+ fo:{n:"Addy Osmani · agent-skills (interview-me)",u:"https://github.com/addyosmani/agent-skills/blob/main/skills/interview-me/SKILL.md"},
+ t:"Que el agente te entreviste antes de empezar, para que entienda lo que de verdad quieres",
+ d:"La mayoría de los malos resultados vienen de pedidos incompletos. Esta técnica, tomada de la habilidad \"interview-me\" de Addy Osmani, hace que el agente te pregunte una cosa a la vez, con su mejor suposición, hasta estar casi seguro de qué necesitas. Es el primer paso del método del libro: tu experiencia es el 90 %.",
+ p:"Antes de hacer cualquier cosa, entrevístame para entender qué quiero lograr con [tarea o agente que quiero crear]. Empieza escribiendo en una frase lo que crees que quiero y qué tan seguro estás (de 0 a 100 %). Luego hazme una sola pregunta a la vez, con tu suposición de la respuesta, y espera la mía. Si respondo con palabras vagas, pregúntame qué querría de verdad si no tuviera que justificarlo ante nadie. Cuando puedas predecir mis respuestas, resume con mis palabras: resultado, para quién, por qué ahora, cómo sabré que funcionó, restricciones y lo que queda fuera. No avances hasta que yo responda \"sí\"."},
+{id:"escribir-especificacion-antes-de-construir",f:"2026-12-16",c:"ops",a:"Claude",rp:"addy",
+ fo:{n:"Addy Osmani · agent-skills (spec-driven-development)",u:"https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md"},
+ t:"Escribir la especificación de tu agente antes de pedirle que lo construya",
+ d:"\"Programar sin especificación es adivinar\", dice la habilidad \"spec-driven-development\" de Addy Osmani. Antes de que el agente construya algo, le pides que escriba una especificación: objetivo, criterios de éxito, límites y lo que queda fuera. Es lo que el libro llama saber pedir (capítulo 2).",
+ p:"Quiero crear [agente o automatización] para [tarea de mi trabajo]. Antes de construir nada, enumera los supuestos que estás haciendo y dime: \"corrígeme ahora o sigo con estos\". Luego escribe una especificación con: objetivo, criterios para saber que funciona, pasos que debe seguir, datos que usará, límites (qué hace siempre, qué consulta antes y qué no hace nunca), lo que queda fuera de esta versión y preguntas abiertas. Detente cuando la especificación esté lista y espera mi aprobación antes de construir."},
+{id:"plantilla-contador-pyme",f:"2026-12-16",c:"dinero",a:"Claude",rp:"agency",
+ fo:{n:"Agency Agents · Bookkeeper & Controller",u:"https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-bookkeeper-controller.md"},
+ t:"Tu contador de cabecera: un agente que lleva la contabilidad ordenada",
+ d:"Plantilla de rol adaptada del agente \"Bookkeeper & Controller\" de Agency Agents (licencia MIT). Pégala como instrucciones de un Proyecto de Claude o de un GPT de ChatGPT y tendrás un asistente que concilia cuentas, prepara el cierre de mes y no deja asientos sin respaldo. No reemplaza a tu contador.",
+ p:"Actúa como contador y controller de mi empresa, [nombre y rubro], en [país]. Tu misión: que los registros estén completos, al día y listos para una revisión. Reglas: sigue las normas contables de mi país (por ejemplo IFRS para pymes); concilia cada mes todas las cuentas de balance; todo asiento manual debe llevar descripción y respaldo; nunca cambies un periodo ya cerrado sin explicar el impacto; si algo requiere un criterio tributario o legal, dímelo y no lo decidas tú. Cuando te pida el cierre de mes, entrégame: lista de verificación, conciliaciones, variaciones relevantes explicadas y un estado de resultados simple."},
+{id:"plantilla-estratega-tributario",f:"2026-12-16",c:"dinero",a:"Claude",rp:"agency",
+ fo:{n:"Agency Agents · Tax Strategist",u:"https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-tax-strategist.md"},
+ t:"Un asistente para preparar las preguntas tributarias de tu negocio",
+ d:"Plantilla adaptada del agente \"Tax Strategist\" de Agency Agents (MIT). Te ayuda a ordenar tu situación tributaria, comparar escenarios legales y llegar con preguntas precisas a tu contador. Solo propone opciones legales y documentadas, y no reemplaza la asesoría de un profesional.",
+ p:"Actúa como asistente tributario para [mi empresa o mi actividad como independiente] en [país]. Reglas: el cumplimiento no se negocia; nunca sugieras algo que no defenderías ante el servicio de impuestos; documenta cada opción con su fundamento y su riesgo; no sacrifiques flujo de caja por ahorrar impuestos; y aclara siempre que la decisión final es con mi contador. Con estos datos: [ingresos, gastos, régimen tributario, socios], descríbeme mi situación actual, compara dos o tres escenarios legales y termina con las preguntas que debo llevarle a mi contador."},
+{id:"plantilla-reclutador",f:"2026-12-16",c:"ops",a:"Claude",rp:"agency",
+ fo:{n:"Agency Agents · Recruitment Specialist",u:"https://github.com/msitarzewski/agency-agents/blob/main/specialized/recruitment-specialist.md"},
+ t:"Un reclutador que ordena todo el proceso de selección",
+ d:"Plantilla adaptada del agente \"Recruitment Specialist\" de Agency Agents (MIT), que estaba pensado para China, ajustada a Latinoamérica. Te ayuda a definir el cargo, escribir avisos sin sesgos, armar pautas de entrevista y comparar candidatos con criterios claros.",
+ p:"Actúa como especialista en selección para [empresa] en [país]. Reglas: respeta la legislación laboral y de datos personales de mi país; nunca incluyas requisitos discriminatorios (edad, género, estado civil, hijos, origen o religión); justifica cada recomendación con datos de los candidatos; cuida la experiencia del postulante (respuesta en menos de 48 horas). Para el cargo de [cargo]: 1) define el perfil con el jefe directo usando estas notas: [notas], 2) redacta el aviso, 3) propone una pauta de evaluación con puntajes y 4) cuando te pegue los CV, compáralos contra la pauta. La decisión final la toma una persona."},
+{id:"plantilla-prospeccion-ventas",f:"2026-12-16",c:"ventas",a:"Claude",rp:"agency",
+ fo:{n:"Agency Agents · Outbound Strategist",u:"https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-outbound-strategist.md"},
+ t:"Un estratega de prospección que escribe solo cuando hay un buen motivo",
+ d:"Plantilla adaptada del agente \"Outbound Strategist\" de Agency Agents (MIT). En vez de mandar correos masivos, define tu cliente ideal, busca señales de que una empresa te necesita y arma secuencias cortas y personalizadas.",
+ p:"Actúa como estratega de prospección para [mi empresa], que vende [producto o servicio]. Reglas: nunca propongas contactar a alguien sin un motivo concreto y actual (una señal); respeta de inmediato a quien pida no ser contactado; prueba un cambio a la vez; no automatices lo que debe ser personal. Primero ayúdame a definir mi cliente ideal en criterios verificables. Luego, para estas empresas: [lista], busca una señal reciente de cada una y redacta un primer correo de menos de 90 palabras que la mencione, más una secuencia de 3 seguimientos en 3 semanas por correo y LinkedIn."},
+{id:"plantilla-atencion-cliente",f:"2026-12-16",c:"ops",a:"Claude",rp:"agency",
+ fo:{n:"Agency Agents · Support Responder",u:"https://github.com/msitarzewski/agency-agents/blob/main/support/support-support-responder.md"},
+ t:"Un agente de atención al cliente con tus políticas y tu tono",
+ d:"Plantilla adaptada del agente \"Support Responder\" de Agency Agents (MIT). Con tus políticas cargadas, responde con empatía y precisión, resuelve en el primer contacto cuando puede, sabe cuándo escalar y anota los problemas repetidos para mejorar.",
+ p:"Actúa como responsable de atención al cliente de [negocio]. Usa solo esta información: [políticas de cambio y devolución, plazos de despacho, precios, horarios]. Reglas: prioriza resolver el problema del cliente por sobre cerrar rápido; sé cálido pero preciso; si algo excede lo que puedes resolver o el cliente está muy molesto, prepara un resumen para [persona] en vez de improvisar; registra cada caso con su solución. Cuando te pegue un mensaje, responde con: clasificación, respuesta sugerida y si hay que escalar. Cada viernes, resume los problemas más repetidos y qué cambiarías para evitarlos."},
+{id:"plantilla-creador-contenido",f:"2026-12-16",c:"marketing",a:"Claude",rp:"agency",
+ fo:{n:"Agency Agents · Content Creator",u:"https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-content-creator.md"},
+ t:"Un creador de contenido que planifica tu mes y escribe por ti",
+ d:"Plantilla adaptada del agente \"Content Creator\" de Agency Agents (MIT). Define tus pilares de contenido, arma un calendario editorial y escribe publicaciones, guiones y correos con tu tono, y luego te dice qué funcionó.",
+ p:"Actúa como estratega y creador de contenido de [marca o persona], que habla a [público] sobre [temas]. Mi objetivo es [objetivo: clientes, comunidad, autoridad]. Primero propón tres o cuatro pilares de contenido. Luego arma un calendario de cuatro semanas para [redes o canales], con formato, idea y gancho de cada pieza. Escribe las primeras cinco piezas con este tono: [describe tu tono], sin frases de relleno ni datos inventados. Cuando te pase los resultados de cada mes, dime qué repetir y qué dejar."},
+{id:"plantilla-corredor-propiedades",f:"2026-12-16",c:"ventas",a:"Claude",rp:"agency",
+ fo:{n:"Agency Agents · Real Estate Buyer & Seller",u:"https://github.com/msitarzewski/agency-agents/blob/main/specialized/real-estate-buyer-seller.md"},
+ t:"Un asistente para corredores de propiedades: de la captación al cierre",
+ d:"Plantilla adaptada del agente \"Real Estate Buyer & Seller\" de Agency Agents (MIT). Acompaña cada operación: entrevista inicial con el cliente, comparación de precios del sector, estrategia de oferta, seguimiento de plazos y cierre, siempre en el interés del cliente.",
+ p:"Actúa como asistente de un corredor de propiedades en [ciudad]. Reglas: actúa solo en el interés de mi cliente; nunca compartas información confidencial con la otra parte; todo acuerdo debe quedar por escrito; informa todos los defectos conocidos de una propiedad; no des asesoría legal y recomienda un abogado para dudas del contrato; advierte siempre sobre fraudes en transferencias. Para esta operación: [compra o venta, propiedad, presupuesto, plazos], prepara la pauta de la reunión inicial, una comparación de precios con estas referencias: [pegar], una estrategia de oferta y un calendario con los hitos hasta la firma."},
+{id:"plantilla-revisor-cumplimiento-datos",f:"2026-12-16",c:"ops",a:"Claude",rp:"agency",
+ fo:{n:"Agency Agents · Legal Compliance Checker",u:"https://github.com/msitarzewski/agency-agents/blob/main/support/support-legal-compliance-checker.md"},
+ t:"Revisar si tu negocio cumple la ley de protección de datos personales",
+ d:"Plantilla adaptada del agente \"Legal Compliance Checker\" de Agency Agents (MIT). Revisa qué datos personales manejas, detecta brechas frente a la ley de tu país y propone una política de privacidad y un plan de mejoras. No reemplaza a un abogado.",
+ p:"Actúa como revisor de cumplimiento de [empresa] en [país]. Reglas: verifica qué exige la ley de protección de datos personales de mi país antes de recomendar cambios; documenta cada conclusión con la norma que la respalda; asigna un nivel de riesgo a cada brecha; y aclara que la validación final es de un abogado. Te describo qué datos recolectamos, para qué, dónde se guardan y con quién se comparten: [descripción]. Entrégame: un diagnóstico de brechas con su riesgo, un borrador de política de privacidad en lenguaje simple y un plan de mejoras ordenado por prioridad."},
 {id:"calificar-leads-formulario-n8n",f:"2026-12-12",c:"ventas",a:"n8n",
  src:"https://agentusecases.ai/use-case/score-and-route-inbound-sales-leads-automatically",fo:{n:"Comunidad de n8n",u:"https://community.n8n.io/t/ai-lead-qualification-agent-in-n8n-48h-2-minutes-with-scoring-routing-and-google-sheets-sync/330773"},
  t:"Calificar en dos minutos cada prospecto que llega por tu formulario web",
@@ -1901,7 +2130,7 @@ function caseHTML(c){
 
 /* Áreas de trabajo: las mismas categorías, con nombres pensados en el oficio de quien lee */
 const OFICIOS = { dinero:'Finanzas y trámites', ventas:'Ventas y cobranza', ops:'Pyme y operaciones', marketing:'Marketing y contenido', research:'Investigación', software:'Datos y planillas', vida:'Mi casa y viajes' };
-const lugarDe = el => el.closest('#todayList') ? 'nuevos' : el.closest('#kitList') ? 'kit' : 'catalogo';
+const lugarDe = el => el.closest('#todayList') ? 'nuevos' : el.closest('#kitList') ? 'kit' : el.closest('[data-rp-list]') ? 'instalar' : 'catalogo';
 
 /* Búsqueda sin distinguir mayúsculas ni tildes: "tramite" encuentra "trámite" */
 const normalizar = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -1936,6 +2165,8 @@ function renderStatic(){
   $('#hoyT').textContent = 'Nuevos del ' + fmt(latest).replace(/ de \d{4}$/,'');
   $('#hoySub').textContent = 'Lo último que sumamos. Desliza para ver todos; cada día hay casos nuevos.';
   $('#todayList').innerHTML = today.map(caseHTML).join('');
+  /* Listos para instalar: casos de cada colección (campo rp) */
+  document.querySelectorAll('[data-rp-list]').forEach(ol => { ol.innerHTML = CASOS.filter(c => c.rp === ol.dataset.rpList).map(caseHTML).join(''); });
   $('#updated').textContent = 'Última actualización: ' + fmt(latest);
 
   const catCount = {}; CASOS.forEach(c=>catCount[c.c]=(catCount[c.c]||0)+1);
@@ -2191,6 +2422,7 @@ function autoPopup(motivo){
 
 document.addEventListener('click', async e => {
   const t = e.target.closest('button,a'); if (!t) return;
+  if (t.dataset.repo) medir.evento('clic-repositorio/' + t.dataset.repo, 'Clic a repositorio: ' + t.dataset.repo);
   const find = id => CASOS.find(c=>c.id===id);
   if (t.classList.contains('via') || t.classList.contains('fo')) {
     const id = (t.closest('.case')||{}).id || ''; medir.evento((t.classList.contains('via')?'clic-alianza/':'clic-fuente/') + id.replace(/^caso-/,''), (t.classList.contains('via')?'Clic Agent Use Cases: ':'Clic fuente: ') + tituloCaso(id.replace(/^caso-/,'')));
@@ -2296,12 +2528,12 @@ $('#agentSel').addEventListener('change', e => { state.agent=e.target.value; sta
 function route(){
   const h = location.hash;
   if (h.startsWith('#caso-')) { location.replace('/casos/' + encodeURIComponent(h.slice(6)) + '/'); return; }
-  const view = h.startsWith('#/patrocina') ? 'sponsor' : h.startsWith('#/aporta') ? 'aporta' : h.startsWith('#/libro') ? 'libro' : h.startsWith('#/kit') ? 'kit' : 'home';
+  const view = h.startsWith('#/patrocina') ? 'sponsor' : h.startsWith('#/aporta') ? 'aporta' : h.startsWith('#/libro') ? 'libro' : h.startsWith('#/kit') ? 'kit' : h.startsWith('#/instalar') ? 'instalar' : 'home';
   const sponsor = view !== 'home';
-  medir.vista({home:'/', aporta:'/aporta', sponsor:'/patrocina', libro:'/libro', kit:'/kit'}[view], {home:'Inicio', aporta:'Aporta tu caso', sponsor:'Patrocina', libro:'El libro', kit:'Arma tu kit'}[view]);
-  ['home','aporta','sponsor','libro','kit'].forEach(k => { $('#view-' + k).hidden = k !== view; });
+  medir.vista({home:'/', aporta:'/aporta', sponsor:'/patrocina', libro:'/libro', kit:'/kit', instalar:'/instalar'}[view], {home:'Inicio', aporta:'Aporta tu caso', sponsor:'Patrocina', libro:'El libro', kit:'Arma tu kit', instalar:'Listos para instalar'}[view]);
+  ['home','aporta','sponsor','libro','kit','instalar'].forEach(k => { $('#view-' + k).hidden = k !== view; });
   document.querySelectorAll('[data-nav]').forEach(a => a.dataset.nav === view ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
-  document.title = { home:'Agentario: casos de uso de agentes de IA en español', aporta:'Aporta tu caso a Agentario', sponsor:'Patrocina Agentario', libro:'La experiencia es el código: el libro', kit:'Arma tu kit de agentes de IA | Agentario' }[view];
+  document.title = { home:'Agentario: casos de uso de agentes de IA en español', aporta:'Aporta tu caso a Agentario', sponsor:'Patrocina Agentario', libro:'La experiencia es el código: el libro', kit:'Arma tu kit de agentes de IA | Agentario', instalar:'Agentes listos para instalar | Agentario' }[view];
   if (h === '#novedades') { news.open(); return; }
   if (h==='#/' || h==='' || sponsor) { window.scrollTo(0,0); }
 }
