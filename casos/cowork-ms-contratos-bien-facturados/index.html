@@ -50,7 +50,9 @@
   <div class="acciones">
     <button class="btn copiar" type="button" data-copiar="prompt">Copiar prompt</button>
     <a class="btn sec" href="https://claude.ai/new?q=Te%20adjunto%20%5Bn%C3%BAmero%5D%20contratos%20vigentes%20con%20clientes%20y%20la%20planilla%20de%20lo%20que%20les%20facturamos%20en%20los%20%C3%BAltimos%20%5Bmeses%5D%20meses.%20Para%20cada%20contrato%20extrae%20precio%2C%20reajustes%2C%20descuentos%2C%20plazos%20de%20pago%20y%20servicios%20incluidos%2C%20y%20comp%C3%A1ralo%20con%20lo%20facturado.%20Haz%20una%20tabla%20con%20cada%20diferencia%3A%20cliente%2C%20cl%C3%A1usula%2C%20lo%20que%20deb%C3%ADa%20facturarse%2C%20lo%20que%20se%20factur%C3%B3%2C%20monto%20de%20la%20diferencia%20y%20la%20p%C3%A1gina%20del%20contrato%20que%20lo%20respalda.%20Separa%20lo%20que%20dejamos%20de%20cobrar%20de%20lo%20que%20cobramos%20de%20m%C3%A1s.%20Redacta%20la%20correcci%C3%B3n%20sugerida%20para%20cada%20caso%2C%20sin%20enviar%20nada." target="_blank" rel="noopener" data-abrir="claude">Abrir en Claude</a>
+    <a class="btn sec" href="https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/contract-to-billing-assurance" target="_blank" rel="noopener" data-habilidad="microsoft">Descargar la habilidad de Microsoft ↗</a>
   </div>
+  <p class="tip">La habilidad oficial (archivo .zip, en inglés) se descarga en la página de Microsoft y se usa con Copilot Cowork, que requiere Microsoft 365 Copilot en tu empresa. Léela antes de instalarla. El prompt de abajo también funciona sin ella.</p>
   <pre class="prompt" id="prompt">Te adjunto [número] contratos vigentes con clientes y la planilla de lo que les facturamos en los últimos [meses] meses. Para cada contrato extrae precio, reajustes, descuentos, plazos de pago y servicios incluidos, y compáralo con lo facturado. Haz una tabla con cada diferencia: cliente, cláusula, lo que debía facturarse, lo que se facturó, monto de la diferencia y la página del contrato que lo respalda. Separa lo que dejamos de cobrar de lo que cobramos de más. Redacta la corrección sugerida para cada caso, sin enviar nada.</pre>
   <p class="oferta" id="oferta" hidden>¿Te sirvió? <a href="/#/kit" data-kit-origen="caso-copiar">Arma tu kit con 5 casos para tu trabajo</a> o <a href="/#novedades" data-capitulo="caso-copiar">recibe gratis el capítulo 1</a>.</p>
   <p class="fuentes"><a class="fo" href="https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/contract-to-billing-assurance" target="_blank" rel="noopener">Fuente original: Microsoft · Escenarios de Copilot Cowork</a></p>
@@ -69,23 +71,23 @@
     <p class="desc">Para contadores y estudios: el problema es que la carpeta se arma a mano desde los archivos del cliente y la declaración anterior, y los respaldos faltantes atrasan la revisión. El escenario de Copilot Cowork relaciona cada línea con su respaldo, revisa fechas y vacíos, y deja redactados los pedidos al cliente. No reemplaza el criterio del revisor.</p>
     <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li><li class="case">
-    <h3><a href="/casos/cowork-ms-explicar-resultado-mes/">Explicar el resultado del mes contra el presupuesto, con la fuente de cada cifra</a></h3>
-    <p class="desc">El problema: cada mes se rehace a mano el comentario de resultados y lo importante aparece tarde, en la reunión con el gerente. En Microsoft 365, un escenario de Copilot Cowork cuadra los datos, ordena las diferencias por importancia, busca su causa y redacta el comentario citando la fuente de cada explicación. El prompt funciona también en Claude o ChatGPT subiendo tus archivos.</p>
+    <h3><a href="/casos/cowork-ms-cobros-a-arrendatarios-y-cierre/">Calcular los gastos a cobrar a arrendatarios y cerrar el mes</a></h3>
+    <p class="desc">El problema: cargos y contribuciones se calculan en planillas y los errores no se recuperan. El escenario de Copilot Cowork cuadra las fuentes, encuentra diferencias y redacta el borrador de cobros y el comentario de cierre. Pensado para administración de propiedades.</p>
     <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li><li class="case">
-    <h3><a href="/casos/cowork-ms-flujo-caja-tres-escenarios/">Proyectar tu flujo de caja en tres escenarios: base, pesimista y optimista</a></h3>
-    <p class="desc">El problema: la proyección de caja se rehace con miles de líneas y llega tarde o con errores. El escenario de Copilot Cowork lee los datos, arma cada escenario, marca las excepciones y escribe el comentario para quien decide. La misma lógica sirve a una pyme que quiere saber si le alcanza la caja.</p>
+    <h3><a href="/casos/cowork-ms-conciliar-facturacion-de-agencia/">Conciliar lo facturado a clientes con lo firmado en agencias y servicios</a></h3>
+    <p class="desc">El problema: contratos, alcances y tarifas se concilian a mano y hay trabajo que nunca se cobra. El escenario de Copilot Cowork lee los acuerdos, los compara con la facturación del mes y prepara las correcciones.</p>
     <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li><li class="case">
-    <h3><a href="/casos/cowork-conciliacion-cierre-plugin-finanzas/">Conciliar el banco y preparar el cierre de mes con el complemento de finanzas</a></h3>
-    <p class="desc">El complemento de finanzas de Anthropic para Claude Cowork concilia cuentas, prepara asientos contables, arma el estado de resultados comparado con el mes anterior y explica las variaciones. Sin conectar sistemas, basta con subir la cartola y tu libro o planilla de movimientos.</p>
-    <p class="meta"><a class="agent" href="/agente/claude-cowork/">Claude Cowork</a><span>16 de diciembre de 2026</span></p>
+    <h3><a href="/casos/cowork-ms-paquete-mensual-de-grupo/">Consolidar el informe mensual de varias áreas o filiales</a></h3>
+    <p class="desc">El problema: el informe se arma pegando archivos de plantas y divisiones, y los días de revisión se pierden cuadrando. El escenario de Copilot Cowork lee todas las fuentes, concilia, redacta con citas y deja las preguntas para cada jefe de área.</p>
+    <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li><li class="case">
-    <h3><a href="/casos/plantilla-contador-pyme/">Tu contador de cabecera: un agente que lleva la contabilidad ordenada</a></h3>
-    <p class="desc">Plantilla de rol adaptada del agente &quot;Bookkeeper &amp; Controller&quot; de Agency Agents (licencia MIT). Pégala como instrucciones de un Proyecto de Claude o de un GPT de ChatGPT y tendrás un asistente que concilia cuentas, prepara el cierre de mes y no deja asientos sin respaldo. No reemplaza a tu contador.</p>
-    <p class="meta"><a class="agent" href="/agente/claude/">Claude</a><span>16 de diciembre de 2026</span></p>
+    <h3><a href="/casos/cowork-ms-alerta-de-margen-en-proyectos/">Descubrir a tiempo los proyectos que van a perder margen</a></h3>
+    <p class="desc">El problema: los sobrecostos se ven en la revisión trimestral, cuando ya no hay cómo recuperarlos. El escenario de Copilot Cowork congela las cifras del mes, compara con la anterior, levanta alertas y redacta el informe.</p>
+    <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li></ol>
-  <p class="ver-row"><a class="ver" href="/categoria/dinero-y-tramites/">Ver los 34 casos de dinero y trámites</a><a class="ver kit" href="/#/kit" data-kit-origen="caso">Arma tu kit de 5 casos</a></p>
+  <p class="ver-row"><a class="ver" href="/categoria/dinero-y-tramites/">Ver los 46 casos de dinero y trámites</a><a class="ver kit" href="/#/kit" data-kit-origen="caso">Arma tu kit de 5 casos</a></p>
 </section>
 <nav class="sig" aria-label="Siguiente caso">
   <a href="/casos/cowork-conciliacion-cierre-plugin-finanzas/" data-siguiente="cowork-conciliacion-cierre-plugin-finanzas"><span>Siguiente en dinero y trámites</span><strong>Conciliar el banco y preparar el cierre de mes con el complemento de finanzas</strong><b aria-hidden="true">→</b></a>

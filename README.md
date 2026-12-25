@@ -21,6 +21,10 @@ Los casos con `src` vienen de [agentusecases.ai](https://agentusecases.ai/), tra
 
 La página `#/instalar` presenta colecciones gratuitas de GitHub con agentes y habilidades listos, elegidas para profesionales que no programan: [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) de Anthropic, [Agency Agents](https://github.com/msitarzewski/agency-agents) y [Agent Skills](https://github.com/addyosmani/agent-skills) de Addy Osmani, más dos para programadores. Cada colección muestra sus casos de Agentario, marcados con el campo `rp` (`kwp`, `agency` o `addy`). Los clics a cada repositorio se registran como `clic-repositorio/<repo>`.
 
+## Escenarios de Microsoft Copilot Cowork
+
+Los casos `cowork-ms-*` parten de la biblioteca de escenarios de Microsoft (77), con prompts propios en español. El campo `sk:1` agrega en la página del caso el botón «Descargar la habilidad de Microsoft», que lleva al escenario oficial (`fo.u`). Los clics se registran como `descargar-habilidad/<caso>`. No se redistribuyen las habilidades de Microsoft.
+
 ## Aporta tu caso
 
 La sección `#/aporta` tiene un formulario para que cualquiera envíe su caso. En GitHub Pages llega por correo a `SUSCRIPCION_EMAIL` (FormSubmit); dentro de claude.ai se guarda en la colección `aportes` del artefacto, visible solo para el dueño.
