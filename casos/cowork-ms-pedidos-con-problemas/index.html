@@ -50,7 +50,9 @@
   <div class="acciones">
     <button class="btn copiar" type="button" data-copiar="prompt">Copiar prompt</button>
     <a class="btn sec" href="https://claude.ai/new?q=Revisa%20los%20correos%20de%20la%20bandeja%20%5Bnombre%5D%20sobre%20despachos%20con%20problemas.%20Para%20cada%20caso%20identifica%20cliente%2C%20n%C3%BAmero%20de%20pedido%20o%20gu%C3%ADa%2C%20qu%C3%A9%20pas%C3%B3%20(atraso%2C%20retenci%C3%B3n%2C%20da%C3%B1o%2C%20direcci%C3%B3n%20err%C3%B3nea)%20y%20cu%C3%A1nto%20queda%20del%20plazo%20de%20respuesta.%20Busca%20los%20datos%20de%20seguimiento%20y%20documentos%20en%20%5Bplanilla%20o%20sistema%5D.%20Aplica%20esta%20pol%C3%ADtica%3A%20%5Bqu%C3%A9%20ofrecemos%20en%20cada%20caso%5D.%20Ordena%20los%20casos%20por%20urgencia%2C%20redacta%20la%20respuesta%20de%20cada%20uno%20sin%20enviarla%20y%20lista%20los%20que%20debo%20escalar%20a%20%5Bpersona%5D." target="_blank" rel="noopener" data-abrir="claude">Abrir en Claude</a>
+    <a class="btn sec" href="https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/shipment-exception-inbox" target="_blank" rel="noopener" data-habilidad="microsoft">Descargar la habilidad de Microsoft ↗</a>
   </div>
+  <p class="tip">La habilidad oficial (archivo .zip, en inglés) se descarga en la página de Microsoft y se usa con Copilot Cowork, que requiere Microsoft 365 Copilot en tu empresa. Léela antes de instalarla. El prompt de abajo también funciona sin ella.</p>
   <pre class="prompt" id="prompt">Revisa los correos de la bandeja [nombre] sobre despachos con problemas. Para cada caso identifica cliente, número de pedido o guía, qué pasó (atraso, retención, daño, dirección errónea) y cuánto queda del plazo de respuesta. Busca los datos de seguimiento y documentos en [planilla o sistema]. Aplica esta política: [qué ofrecemos en cada caso]. Ordena los casos por urgencia, redacta la respuesta de cada uno sin enviarla y lista los que debo escalar a [persona].</pre>
   <p class="oferta" id="oferta" hidden>¿Te sirvió? <a href="/#/kit" data-kit-origen="caso-copiar">Arma tu kit con 5 casos para tu trabajo</a> o <a href="/#novedades" data-capitulo="caso-copiar">recibe gratis el capítulo 1</a>.</p>
   <p class="fuentes"><a class="fo" href="https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/shipment-exception-inbox" target="_blank" rel="noopener">Fuente original: Microsoft · Escenarios de Copilot Cowork</a></p>
@@ -65,30 +67,30 @@
 <section class="block">
   <h2>Más casos de operaciones y pyme</h2>
   <ol class="cases"><li class="case">
+    <h3><a href="/casos/cowork-ms-actualizar-kyc-cliente/">Actualizar el expediente de conocimiento del cliente (KYC) con evidencia</a></h3>
+    <p class="desc">El problema: las revisiones periódicas se acumulan, la evidencia está en varios sistemas y un expediente vencido genera bloqueos y observaciones. El escenario de Copilot Cowork ordena las revisiones que vencen, relaciona cada control con su evidencia, revisa fechas y vacíos y deja redactados los pedidos al cliente. Para entidades reguladas; la calificación de riesgo la decide una persona.</p>
+    <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
+  </li><li class="case">
     <h3><a href="/casos/cowork-ms-analizar-contrato-renovacion/">Analizar un contrato antes de renovarlo para no perder ingresos</a></h3>
     <p class="desc">El problema: los contratos con empresas traen condiciones de precio y servicio que nadie revisa al renovar, y se pierden ingresos. El escenario de Copilot Cowork lee el contrato, lo compara con lo que se cobra, marca cada diferencia y prepara la renovación. No reemplaza a un abogado.</p>
     <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li><li class="case">
-    <h3><a href="/casos/cowork-ms-comparar-ofertas-proveedores/">Comparar las ofertas de tus proveedores cláusula por cláusula</a></h3>
-    <p class="desc">El problema: las ofertas se comparan a mano y a veces se descarta a un proveedor por un vacío que una simple consulta habría aclarado. El escenario de Copilot Cowork lee cada oferta, arma la tabla de evaluación, marca los vacíos y redacta las preguntas de aclaración.</p>
+    <h3><a href="/casos/cowork-ms-faltantes-de-materiales-produccion/">Anticipar los materiales que van a faltar antes de que se detenga la línea</a></h3>
+    <p class="desc">El problema: los faltantes se descubren cuando la línea ya está esperando, y vienen los envíos urgentes y la producción perdida. El escenario de Copilot Cowork lee las excepciones de planificación, ordena los faltantes por impacto, plantea opciones y redacta los pedidos urgentes. Pensado para fábricas.</p>
     <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li><li class="case">
-    <h3><a href="/casos/cowork-ms-informe-avance-semanal/">El informe semanal de avance de tus proyectos, con alertas a tiempo</a></h3>
-    <p class="desc">El problema: el estado de los proyectos se reconstruye cada semana desde planillas, correos y reuniones, y los atrasos se avisan tarde. El escenario de Copilot Cowork lee todas las fuentes, cuadra la información, redacta el informe con semáforo y deja una lista de escalamientos.</p>
+    <h3><a href="/casos/cowork-ms-caso-complejo-de-cliente/">Armar el expediente de un caso complejo de cliente antes de escalarlo</a></h3>
+    <p class="desc">El problema: hay que reunir historial del producto, reparaciones y del cliente, y el caso rebota entre equipos. El escenario de Copilot Cowork junta los antecedentes, aplica la política, propone opciones de solución y redacta la respuesta.</p>
     <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li><li class="case">
-    <h3><a href="/casos/cowork-ms-responder-reclamo-escalado/">Responder un reclamo difícil sin errores en los datos ni promesas que no puedes cumplir</a></h3>
-    <p class="desc">El problema: cada respuesta a un reclamo escalado tarda horas en revisarse contra los hechos, y un dato equivocado o una promesa obliga a rehacerla. El escenario de Copilot Cowork revisa el caso y la decisión tomada, verifica hechos y plazos, redacta la respuesta y la revisa antes de pasarla a aprobación.</p>
-    <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
-  </li><li class="case">
-    <h3><a href="/casos/cowork-ms-revisar-alza-proveedor/">Revisar si el alza de precio que pide un proveedor está justificada</a></h3>
-    <p class="desc">El problema: las alzas de precio de los proveedores se revisan a mano contra los índices y el contrato, y aprobar una equivocada se come el margen. El escenario de Copilot Cowork revisa el historial, arma la evidencia, prueba cada argumento del proveedor y redacta la respuesta.</p>
+    <h3><a href="/casos/cowork-ms-carpeta-de-un-reclamo-escalado/">Armar la carpeta con todos los hechos de un reclamo escalado</a></h3>
+    <p class="desc">El problema: juntar los registros de un reclamo toma horas y las fechas no siempre coinciden. El escenario de Copilot Cowork reúne los antecedentes, arma la cronología con fuentes y revisa plazos y vacíos.</p>
     <p class="meta"><a class="agent" href="/agente/microsoft-copilot-cowork/">Microsoft Copilot Cowork</a><span>25 de diciembre de 2026</span></p>
   </li></ol>
-  <p class="ver-row"><a class="ver" href="/categoria/operaciones-y-pyme/">Ver los 61 casos de operaciones y pyme</a><a class="ver kit" href="/#/kit" data-kit-origen="caso">Arma tu kit de 5 casos</a></p>
+  <p class="ver-row"><a class="ver" href="/categoria/operaciones-y-pyme/">Ver los 92 casos de operaciones y pyme</a><a class="ver kit" href="/#/kit" data-kit-origen="caso">Arma tu kit de 5 casos</a></p>
 </section>
 <nav class="sig" aria-label="Siguiente caso">
-  <a href="/casos/cowork-ms-informe-avance-semanal/" data-siguiente="cowork-ms-informe-avance-semanal"><span>Siguiente en operaciones y pyme</span><strong>El informe semanal de avance de tus proyectos, con alertas a tiempo</strong><b aria-hidden="true">→</b></a>
+  <a href="/casos/cowork-ms-investigar-pagos-pendientes/" data-siguiente="cowork-ms-investigar-pagos-pendientes"><span>Siguiente en operaciones y pyme</span><strong>Despejar la cola diaria de pagos con problemas</strong><b aria-hidden="true">→</b></a>
 </nav>
 </main>
 <footer>

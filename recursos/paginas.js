@@ -52,6 +52,7 @@
 
     if (t.tagName !== 'A') return;
     if (t.dataset.abrir) evento('abrir-en-claude/' + caso, 'Abrir en Claude: ' + document.title);
+    if (t.dataset.habilidad) evento('descargar-habilidad/' + caso, 'Habilidad de Microsoft: ' + document.title);
     if (t.dataset.siguiente) evento('siguiente-caso/' + caso + '/' + t.dataset.siguiente, 'Siguiente caso desde: ' + document.title);
     if (t.dataset.kitOrigen) evento('kit-inicio/' + t.dataset.kitOrigen + '/' + lugarPagina, 'Arma tu kit desde ' + t.dataset.kitOrigen);
     if (t.dataset.capitulo) evento('abrir-capitulo1/' + t.dataset.capitulo + '/' + lugarPagina, 'Capítulo 1 desde ' + t.dataset.capitulo);

@@ -198,8 +198,10 @@ for (const c of CASOS) {
   <p class="tip">${/^claude/i.test(c.a) ? 'Cópialo o ábrelo directo en Claude' : `Cópialo en ${esc(c.a)} o ábrelo directo en Claude`}, y reemplaza lo que está entre [corchetes] con tus datos.</p>
   <div class="acciones">
     <button class="btn copiar" type="button" data-copiar="prompt">Copiar prompt</button>
-    <a class="btn sec" href="${esc(abrirClaude)}" target="_blank" rel="noopener" data-abrir="claude">Abrir en Claude</a>
-  </div>
+    <a class="btn sec" href="${esc(abrirClaude)}" target="_blank" rel="noopener" data-abrir="claude">Abrir en Claude</a>${c.sk && c.fo ? `
+    <a class="btn sec" href="${esc(c.fo.u)}" target="_blank" rel="noopener" data-habilidad="microsoft">Descargar la habilidad de Microsoft ↗</a>` : ''}
+  </div>${c.sk ? `
+  <p class="tip">La habilidad oficial (archivo .zip, en inglés) se descarga en la página de Microsoft y se usa con Copilot Cowork, que requiere Microsoft 365 Copilot en tu empresa. Léela antes de instalarla. El prompt de abajo también funciona sin ella.</p>` : ''}
   <pre class="prompt" id="prompt">${esc(c.p)}</pre>
   <p class="oferta" id="oferta" hidden>¿Te sirvió? <a href="/#/kit" data-kit-origen="caso-copiar">Arma tu kit con 5 casos para tu trabajo</a> o <a href="/#novedades" data-capitulo="caso-copiar">recibe gratis el capítulo 1</a>.</p>
   ${fuentes ? `<p class="fuentes">${fuentes}</p>` : ''}
