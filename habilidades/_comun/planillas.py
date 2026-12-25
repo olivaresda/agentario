@@ -37,6 +37,12 @@ def corre(funcion):
 _carpeta = Path(".")
 
 
+def ubica(ruta):
+    """Busca un archivo desde donde se corre el programa y, si no está, desde la carpeta de la configuración."""
+    ruta = Path(ruta)
+    return _carpeta / ruta if not ruta.exists() and (_carpeta / ruta).exists() else ruta
+
+
 def lee_config(ruta):
     """Lee la configuración. Las rutas que nombra se buscan desde la carpeta donde ella está."""
     global _carpeta
@@ -152,9 +158,7 @@ def pesos(x, decimales=0):
 # ---------- lectura ----------
 
 def _filas(ruta, hoja=None):
-    ruta = Path(ruta)
-    if not ruta.exists() and (_carpeta / ruta).exists():
-        ruta = _carpeta / ruta
+    ruta = ubica(ruta)
     if not ruta.exists():
         raise Problema(f"no encuentro el archivo {ruta}")
     ext = ruta.suffix.lower()
@@ -246,6 +250,7 @@ class Libro:
             "fecha": f(num_format="dd-mm-yyyy", border=1, border_color="#DCE4F5"),
             "total": f(bold=True, num_format="#,##0;[Red]-#,##0", bg_color="#FFE9A8", border=1, border_color="#DCE4F5"),
             "totalt": f(bold=True, bg_color="#FFE9A8", border=1, border_color="#DCE4F5"),
+            "totald": f(bold=True, num_format="#,##0.0;[Red]-#,##0.0", bg_color="#FFE9A8", border=1, border_color="#DCE4F5"),
             "totalp": f(bold=True, num_format="0.0%;[Red]-0.0%", bg_color="#FFE9A8", border=1, border_color="#DCE4F5"),
             "bien": f(bg_color="#E2F6EE", font_color="#0F7F57", text_wrap=True, border=1, border_color="#DCE4F5"),
             "ojo": f(bg_color="#FFF3CF", font_color="#7A5200", text_wrap=True, border=1, border_color="#DCE4F5"),

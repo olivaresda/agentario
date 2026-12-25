@@ -1,0 +1,6 @@
+Pedido;Cliente;Guía;Estado;Comprometida;Entregada;Valor;Transportista
+8790;Hotel Cordillera;RS-5402;Entregado;09-12-2026;09-12-2026;1.480.000;Ruta Sur
+8812;Café La Plaza;RS-5477;En tránsito;10-12-2026;;236.000;Ruta Sur
+8825;Javiera Díaz;EX-9921;Entregado;15-12-2026;14-12-2026;54.000;Express Uno
+8831;Rocío Pinto;EX-9940;En tránsito;18-12-2026;;38.500;Express Uno
+8836;Distribuidora Oriente;RS-5521;Retenido;17-12-2026;;890.000;Ruta Sur

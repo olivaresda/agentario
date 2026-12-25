@@ -205,7 +205,7 @@ for (const c of CASOS) {
   <pre class="prompt" id="prompt">${esc(c.p)}</pre>
   ${c.hb ? `<section class="habilidad" aria-labelledby="habT">
     <h2 id="habT">Habilidad para Claude</h2>
-    <p>¿Lo haces seguido? Instala la habilidad del Agentario: trae el método completo, los cálculos hechos por un programa y un archivo donde escribes tu propio criterio. En español, y funciona con cualquier plan de Claude.</p>
+    <p>¿Lo haces seguido? Instala la habilidad del Agentario: trae el método completo, los cálculos hechos por un programa y un archivo donde escribes tu propio criterio. En español, y funciona con cualquier plan de Claude. Es gratis y puedes adaptarla y compartirla si mencionas al autor (<a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>).</p>
     <p class="acciones"><a class="btn" href="/habilidades/${esc(c.hb)}.zip" download data-hab="${esc(c.hb)}">Descargar habilidad (.zip)</a></p>
     <ol>
       <li>En Claude, activa <strong>Settings › Capabilities › Code execution and file creation</strong>.</li>

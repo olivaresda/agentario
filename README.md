@@ -26,7 +26,8 @@ La página `#/instalar` presenta colecciones gratuitas de GitHub con agentes y h
 Están en `habilidades/`, una carpeta por habilidad: `SKILL.md` (el método), `MI-CRITERIO.md` (lo llena cada persona), `references/configuracion.md`, `scripts/` (los cálculos) y `ejemplo/` (datos ficticios). Son originales: no copian las de Microsoft ni de otros.
 
 - Después de cambiar algo, corre `python3 herramientas/empaquetar-habilidades.py`. Revisa el formato y rehace los `.zip` que se descargan del sitio.
-- `habilidades/_comun/planillas.py` lee y escribe planillas; el empaquetador lo copia dentro de cada `.zip`.
+- `habilidades/_comun/` tiene lo que comparten: `planillas.py` (leer y escribir planillas), `documentos.py` (leer PDF, Word y Excel citando el lugar) y `textos.py` (encontrar fechas y montos en un texto). El empaquetador copia en cada `.zip` solo lo que usa, más `LICENCIA.txt`.
+- Licencia: [CC BY 4.0](habilidades/LICENSE), solo para lo que está en `habilidades/`. El resto del sitio y el libro no están incluidos.
 - Para ofrecer una habilidad en un caso, agrega `hb:"nombre-de-la-carpeta"` al caso en `index.html` y regenera las páginas. Aparece sola en «Listos para instalar».
 - Las descargas se miden en GoatCounter como `descargar-habilidad-agentario/<nombre>`.
 

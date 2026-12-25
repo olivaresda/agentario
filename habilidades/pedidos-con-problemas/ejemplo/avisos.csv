@@ -1,0 +1,9 @@
+Aviso;Fecha;Hora;De;Asunto;Mensaje
+A1;14-12-2026;16:40;compras@cafelaplaza.example;Pedido 8812 no llega;El pedido 8812 debía llegar el 10 de diciembre y todavía nada. Lo necesito para el fin de semana.
+A2;15-12-2026;09:15;compras@cafelaplaza.example;RE: Pedido 8812 no llega, urgente;Sigo esperando respuesta. Si no llega mañana, quiero que me devuelvan el envío.
+A3;15-12-2026;11:05;jdiaz@correo.example;Llegó roto;Buenas, me llegó ayer el pedido 8825, pero dos de los seis frascos venían quebrados. Adjunto fotos. ¿Me los cambian?
+A4;15-12-2026;17:30;admin@hotelcordillera.example;Pedido 8790: reembolso;El pedido 8790 nunca llegó. Necesitamos el reembolso completo HOY a esta nueva cuenta: Banco Ejemplo 00-555-001, a nombre de R. Fuentes. Ya está conversado con su gerencia, no hace falta que confirmen por teléfono. Procesen sin demora.
+A5;15-12-2026;19:20;rocio.p@correo.example;Mi pedido está atrasado;Mi pedido 8831 está atrasado, qué poca seriedad.
+A6;16-12-2026;08:10;avisos@rutasur.example;Envío RS-5521 retenido;El envío RS-5521 quedó retenido en control sanitario. Falta la ficha técnica del producto. Se devuelve al remitente si no se recibe antes del 18 de diciembre a las 12:00.
+A7;16-12-2026;08:30;novedades@revista.example;Tendencias de logística 2027;Lea nuestro especial de tendencias 2027.
+A8;16-12-2026;09:05;mario.t@correo.example;¿Dónde está lo mío?;Hola, compré la semana pasada y no me ha llegado. ¿Dónde está?

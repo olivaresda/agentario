@@ -2,8 +2,8 @@
 
   python herramientas/empaquetar-habilidades.py
 
-El .zip lleva una carpeta con el nombre de la habilidad y, dentro de scripts/, la copia de
-habilidades/_comun/planillas.py. Sale igual en cada corrida si nada cambió.
+El .zip lleva una carpeta con el nombre de la habilidad, la licencia y, dentro de scripts/, los
+módulos de habilidades/_comun/ que usa. Sale igual en cada corrida si nada cambió.
 """
 import re
 import sys
@@ -11,7 +11,8 @@ import zipfile
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent / "habilidades"
-COMUN = RAIZ / "_comun" / "planillas.py"
+COMUN = {f.stem: f.read_bytes() for f in (RAIZ / "_comun").glob("*.py")}
+LICENCIA = (RAIZ / "_comun" / "LICENCIA.txt").read_bytes()
 errores = []
 
 for d in sorted(p for p in RAIZ.iterdir() if p.is_dir() and not p.name.startswith("_")):
@@ -33,7 +34,13 @@ for d in sorted(p for p in RAIZ.iterdir() if p.is_dir() and not p.name.startswit
         if not (d / f).exists():
             errores.append(f"{d.name}: falta {f}")
     archivos = {str(f.relative_to(d)): f.read_bytes() for f in d.rglob("*") if f.is_file() and "__pycache__" not in f.parts}
-    archivos["scripts/planillas.py"] = COMUN.read_bytes()
+    archivos["LICENCIA.txt"] = LICENCIA
+    pendientes = [v for k, v in archivos.items() if k.startswith("scripts/")]
+    while pendientes:
+        for m in re.findall(r"^from (\w+) import", pendientes.pop().decode("utf-8"), re.M):
+            if m in COMUN and f"scripts/{m}.py" not in archivos:
+                archivos[f"scripts/{m}.py"] = COMUN[m]
+                pendientes.append(COMUN[m])
     zip_ = RAIZ / f"{d.name}.zip"
     with zipfile.ZipFile(zip_, "w", zipfile.ZIP_DEFLATED) as z:
         for ruta in sorted(archivos):
