@@ -360,6 +360,11 @@ dialog.news[open] .news-card{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
 .dev-list li{background:var(--surface);border:1.5px dashed var(--line);border-radius:16px;padding:14px 16px;color:var(--ink-soft)}
 .dev-list strong{color:var(--ink)}
 
+/* Habilidades descargables */
+.hab-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hab-list li{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.hab-list li > a:first-child{font-weight:700;color:var(--ink);flex:1 1 260px}
+
 /* Página del libro */
 .lb-hero{display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;padding:48px 0 18px}
 .lb-hero h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;letter-spacing:-.025em}
@@ -646,6 +651,21 @@ dialog.news[open] .news-card{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
       <p>No tienes que crear tus agentes desde cero. Estas colecciones gratuitas en GitHub traen agentes, complementos y habilidades hechos por Anthropic y por la comunidad. Elegimos los que sirven a profesionales que no programan y te mostramos cómo usarlos, con casos de Agentario listos para copiar.</p>
     </div>
 
+    <section class="rp" aria-labelledby="rpHabT">
+      <div class="rp-head"><h2 id="rpHabT">Habilidades del Agentario, para Claude</h2></div>
+      <div class="tags"><span class="ok">Sin programar</span><span>En español</span><span>Hechas por el Agentario</span><span>Todos los planes de Claude</span></div>
+      <p>Una habilidad es un prompt que creció: trae el método completo de un trabajo, las reglas que un buen profesional no se salta y los programas que hacen los cálculos, para que Claude no sume de memoria. Cada una incluye un archivo, <code>MI-CRITERIO.md</code>, donde escribes cómo trabajas tú: tus límites, tus proveedores, tu tono. Esa es la idea del libro: el agente pone el código, tú pones el criterio.</p>
+      <ol class="pasos">
+        <li>Descarga la habilidad. Es un archivo .zip y no tienes que abrirlo.</li>
+        <li>En Claude, entra a <strong>Settings › Capabilities</strong> y activa <strong>Code execution and file creation</strong>.</li>
+        <li>Entra a <a href="https://claude.ai/plugins" target="_blank" rel="noopener">claude.ai/plugins</a>, presiona <strong>Add › Upload plugin</strong> y sube el .zip. Si tu menú muestra <strong>Customize</strong>, es en <strong>Skills › + › Upload a skill</strong>.</li>
+        <li>Pide la tarea con tus palabras y adjunta tus archivos. Para probarla primero, escribe: «Muéstrame cómo funciona con los datos de ejemplo».</li>
+      </ol>
+      <p>Una habilidad le da instrucciones y programas a Claude, así que revisa siempre lo que instalas, venga de donde venga. Los programas de las nuestras no se conectan a internet, y todas dejan los mensajes en borrador.</p>
+      <h3 class="sub">Descargar</h3>
+      <ul class="hab-list" id="habList"></ul>
+    </section>
+
     <section class="rp" aria-labelledby="rpKwpT">
       <div class="rp-head"><h2 id="rpKwpT">Knowledge Work Plugins, de Anthropic</h2><a href="https://github.com/anthropics/knowledge-work-plugins" target="_blank" rel="noopener" data-repo="kwp">Ver en GitHub ↗</a></div>
       <div class="tags"><span class="ok">Sin programar</span><span>Claude Cowork y Claude Code</span><span>Oficial de Anthropic</span><span>Licencia Apache 2.0</span></div>
@@ -930,7 +950,7 @@ const CATS = {
 /* Casos de la alianza: src (página en agentusecases.ai), fo (fuente original {n,u}), r (resultado real) */
 /* Casos: id, t (título), d (descripción), a (agente), c (categoría), f (fecha AAAA-MM-DD), p (prompt), s (patrocinado, opcional), np (sin probar por la comunidad, opcional) */
 const CASOS = [
-{id:"cowork-ms-explicar-resultado-mes",f:"2026-12-25",c:"dinero",a:"Microsoft Copilot Cowork",sk:1,
+{id:"cowork-ms-explicar-resultado-mes",f:"2026-12-25",c:"dinero",a:"Microsoft Copilot Cowork",sk:1,hb:"explicar-resultado-mes",
  fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/monthly-p-and-l-variance-commentary"},
  t:"Explicar el resultado del mes contra el presupuesto, con la fuente de cada cifra",
  d:"El problema: cada mes se rehace a mano el comentario de resultados y lo importante aparece tarde, en la reunión con el gerente. En Microsoft 365, un escenario de Copilot Cowork cuadra los datos, ordena las diferencias por importancia, busca su causa y redacta el comentario citando la fuente de cada explicación. El prompt funciona también en Claude o ChatGPT subiendo tus archivos.",
@@ -945,7 +965,7 @@ const CASOS = [
  t:"Armar la carpeta de revisión tributaria de un cliente con el respaldo de cada línea",
  d:"Para contadores y estudios: el problema es que la carpeta se arma a mano desde los archivos del cliente y la declaración anterior, y los respaldos faltantes atrasan la revisión. El escenario de Copilot Cowork relaciona cada línea con su respaldo, revisa fechas y vacíos, y deja redactados los pedidos al cliente. No reemplaza el criterio del revisor.",
  p:"Prepara la carpeta de revisión tributaria del cliente [nombre], año [año]. Te adjunto su declaración anterior, los borradores de este año y los documentos que envió. Para cada línea relevante de la declaración, indica qué documento la respalda y en qué página. Marca lo que no tiene respaldo, las fechas o montos que no calzan y lo que cambió respecto del año anterior. Entrégame la carpeta ordenada, una lista de documentos faltantes y el borrador de un correo al cliente pidiéndolos, sin enviarlo. No des asesoría tributaria: ordena y verifica."},
-{id:"cowork-ms-flujo-caja-tres-escenarios",f:"2026-12-25",c:"dinero",a:"Microsoft Copilot Cowork",sk:1,
+{id:"cowork-ms-flujo-caja-tres-escenarios",f:"2026-12-25",c:"dinero",a:"Microsoft Copilot Cowork",sk:1,hb:"flujo-caja-tres-escenarios",
  fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/scenarios-and-cash-forecast"},
  t:"Proyectar tu flujo de caja en tres escenarios: base, pesimista y optimista",
  d:"El problema: la proyección de caja se rehace con miles de líneas y llega tarde o con errores. El escenario de Copilot Cowork lee los datos, arma cada escenario, marca las excepciones y escribe el comentario para quien decide. La misma lógica sirve a una pyme que quiere saber si le alcanza la caja.",
@@ -955,7 +975,7 @@ const CASOS = [
  t:"Preparar la reunión con un cliente y hacer el seguimiento el mismo día",
  d:"El problema: la historia del cliente está repartida en varios sistemas y el seguimiento llega días después, cuando los acuerdos ya se enfriaron. El escenario de Copilot Cowork reúne el contexto, arma una minuta de una página y deja redactados el acta y los correos de seguimiento.",
  p:"Mañana me reúno con [cliente]. Revisa los correos, notas y documentos que te comparto sobre esta cuenta y prepárame una página con: situación actual, temas abiertos, lo que pidió la última vez, oportunidades y tres preguntas para la reunión, citando de dónde sale cada dato. Después de la reunión te pegaré mis notas: redacta el acta, una lista de próximos pasos con responsable y fecha, y el correo de seguimiento para el cliente. No envíes nada."},
-{id:"cowork-ms-responder-licitacion",f:"2026-12-25",c:"ventas",a:"Microsoft Copilot Cowork",sk:1,
+{id:"cowork-ms-responder-licitacion",f:"2026-12-25",c:"ventas",a:"Microsoft Copilot Cowork",sk:1,hb:"responder-licitacion",
  fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/enterprise-pursuit-and-tender-response"},
  t:"Responder una licitación completa y a tiempo, sin que se escape ningún requisito",
  d:"El problema: una licitación pide respuestas técnicas, comerciales y legales de varias áreas y el plazo no se mueve. El escenario de Copilot Cowork lee todas las bases, arma una matriz de cumplimiento, redacta la respuesta a partir de contenido ya aprobado y asigna cada vacío a un responsable. Ideal para Mercado Público, ChileCompra o licitaciones privadas.",
@@ -970,7 +990,7 @@ const CASOS = [
  t:"Preparar la revisión trimestral con un cliente clave para acordar cómo crecer juntos",
  d:"El problema: las revisiones con grandes clientes cuadran a mano datos de ventas, despacho y servicio, y terminan contando el pasado en vez de acordar acciones. El escenario de Copilot Cowork cruza los datos, arma la presentación y propone acciones de crecimiento.",
  p:"Prepara la revisión trimestral con [cliente]. Te adjunto las ventas por producto de los últimos [4] trimestres, los despachos y los reclamos o casos de servicio del período. Cruza los datos y arma una presentación de [8] diapositivas: resultados del trimestre, qué funcionó y qué no, problemas de servicio y su solución, y tres propuestas concretas para crecer el próximo trimestre con su impacto estimado. Cita la fuente de cada cifra y marca los datos que no cuadran."},
-{id:"cowork-ms-responder-reclamo-escalado",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",sk:1,
+{id:"cowork-ms-responder-reclamo-escalado",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",sk:1,hb:"responder-reclamo-dificil",
  fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/draft-the-reply-to-an-escalated-customer-complaint"},
  t:"Responder un reclamo difícil sin errores en los datos ni promesas que no puedes cumplir",
  d:"El problema: cada respuesta a un reclamo escalado tarda horas en revisarse contra los hechos, y un dato equivocado o una promesa obliga a rehacerla. El escenario de Copilot Cowork revisa el caso y la decisión tomada, verifica hechos y plazos, redacta la respuesta y la revisa antes de pasarla a aprobación.",
@@ -985,12 +1005,12 @@ const CASOS = [
  t:"El informe semanal de avance de tus proyectos, con alertas a tiempo",
  d:"El problema: el estado de los proyectos se reconstruye cada semana desde planillas, correos y reuniones, y los atrasos se avisan tarde. El escenario de Copilot Cowork lee todas las fuentes, cuadra la información, redacta el informe con semáforo y deja una lista de escalamientos.",
  p:"Prepara el informe semanal de avance de [proyecto o programa]. Revisa la planilla de seguimiento, los correos y las notas de reunión de esta semana que te comparto. Para cada hito indica estado en semáforo (verde, amarillo, rojo), avance, próxima fecha y responsable, citando la fuente. Marca las contradicciones entre fuentes. Termina con los riesgos que conviene escalar ahora, las decisiones pendientes y las preguntas que debo hacerle al equipo."},
-{id:"cowork-ms-revisar-alza-proveedor",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",sk:1,
+{id:"cowork-ms-revisar-alza-proveedor",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",sk:1,hb:"revisar-alza-proveedor",
  fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/supplier-price-change-review"},
  t:"Revisar si el alza de precio que pide un proveedor está justificada",
  d:"El problema: las alzas de precio de los proveedores se revisan a mano contra los índices y el contrato, y aprobar una equivocada se come el margen. El escenario de Copilot Cowork revisa el historial, arma la evidencia, prueba cada argumento del proveedor y redacta la respuesta.",
  p:"Mi proveedor [nombre] pide un alza de [porcentaje] % en [productos] por [motivo que da]. Te adjunto el contrato, el historial de precios y su carta. Revisa qué permite el contrato (cláusula de reajuste, índice, aviso previo). Contrasta su argumento con la evolución real del índice que corresponde [IPC, dólar, precio de la materia prima] en el período. Dime qué parte del alza está justificada, cuál no y cuánto me cuesta al año cada escenario. Redacta una respuesta firme y cordial, sin enviarla."},
-{id:"cowork-ms-comparar-ofertas-proveedores",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",sk:1,
+{id:"cowork-ms-comparar-ofertas-proveedores",f:"2026-12-25",c:"ops",a:"Microsoft Copilot Cowork",sk:1,hb:"comparar-ofertas-proveedores",
  fo:{n:"Microsoft · Escenarios de Copilot Cowork",u:"https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/scenario/commercial-bid-evaluation"},
  t:"Comparar las ofertas de tus proveedores cláusula por cláusula",
  d:"El problema: las ofertas se comparan a mano y a veces se descarta a un proveedor por un vacío que una simple consulta habría aclarado. El escenario de Copilot Cowork lee cada oferta, arma la tabla de evaluación, marca los vacíos y redacta las preguntas de aclaración.",
@@ -2448,8 +2468,20 @@ function filtered(){
     (!state.onlyPartner||!!c.src) &&
     (!q || normalizar(c.t+' '+c.d+' '+c.a+' '+c.p+' '+(c.r||'')+' '+(CATS[c.c]||'')).includes(q)));
   list.sort((a,b)=> (b.s?1:0)-(a.s?1:0) || (state.sort==='az' ? a.t.localeCompare(b.t,'es') : b.f.localeCompare(a.f)));
-  return list;
+  return state.sort==='az' ? list : variar(list);
 }
+/* Del más nuevo al más antiguo, pero sin repetir agente en 4 tarjetas seguidas mientras haya otro disponible:
+   así una tanda grande de un mismo agente no se toma la portada. Los patrocinados quedan al inicio. */
+function variar(list){
+  const fijos = list.filter(c=>c.s), resto = list.filter(c=>!c.s), out = [];
+  while (resto.length) {
+    const ultimos = out.slice(-3).map(c=>c.a);
+    const i = resto.findIndex(c=>!ultimos.includes(c.a));
+    out.push(resto.splice(i < 0 ? 0 : i, 1)[0]);
+  }
+  return fijos.concat(out);
+}
+const NUEVOS_MAX = 12; /* tarjetas del carrusel de nuevos */
 
 function renderList(){
   const list = filtered();
@@ -2467,9 +2499,13 @@ function renderStatic(){
   $('#sunN').textContent = today.length;
   $('#sunD').textContent = fmt(latest);
   $('#pillHoy').textContent = (today.length === 1 ? '1 caso nuevo' : today.length + ' casos nuevos') + ' · ' + fmt(latest).replace(/ de \d{4}$/,'');
-  $('#hoyT').textContent = 'Nuevos del ' + fmt(latest).replace(/ de \d{4}$/,'');
-  $('#hoySub').textContent = 'Lo último que sumamos. Desliza para ver todos; cada día hay casos nuevos.';
-  $('#todayList').innerHTML = today.map(caseHTML).join('');
+  const muestra = today.length > NUEVOS_MAX;
+  const nuevos = muestra ? variar(CASOS.slice().sort((a,b)=>b.f.localeCompare(a.f))).slice(0, NUEVOS_MAX) : today;
+  $('#hoyT').textContent = muestra ? 'Lo más nuevo' : 'Nuevos del ' + fmt(latest).replace(/ de \d{4}$/,'');
+  $('#hoySub').textContent = muestra ? `Sumamos ${today.length} casos el ${fmt(latest).replace(/ de \d{4}$/,'')}. Aquí va una muestra variada; todos están en el catálogo.` : 'Lo último que sumamos. Desliza para ver todos; cada día hay casos nuevos.';
+  $('#todayList').innerHTML = nuevos.map(caseHTML).join('');
+  /* Habilidades propias para Claude: casos con el campo hb (nombre del .zip en /habilidades/) */
+  $('#habList').innerHTML = CASOS.filter(c=>c.hb).map(c=>`<li><a href="/casos/${esc(c.id)}/">${esc(c.t)}</a><a class="btn sun-b" href="/habilidades/${esc(c.hb)}.zip" download data-hab="${esc(c.hb)}">Descargar .zip</a></li>`).join('');
   /* Listos para instalar: casos de cada colección (campo rp) */
   document.querySelectorAll('[data-rp-list]').forEach(ol => { ol.innerHTML = CASOS.filter(c => c.rp === ol.dataset.rpList).map(caseHTML).join(''); });
   $('#updated').textContent = 'Última actualización: ' + fmt(latest);
@@ -2727,6 +2763,7 @@ function autoPopup(motivo){
 
 document.addEventListener('click', async e => {
   const t = e.target.closest('button,a'); if (!t) return;
+  if (t.dataset.hab) medir.evento('descargar-habilidad-agentario/' + t.dataset.hab, 'Habilidad del Agentario: ' + t.dataset.hab);
   if (t.dataset.repo) medir.evento('clic-repositorio/' + t.dataset.repo, 'Clic a repositorio: ' + t.dataset.repo);
   const find = id => CASOS.find(c=>c.id===id);
   if (t.classList.contains('via') || t.classList.contains('fo')) {

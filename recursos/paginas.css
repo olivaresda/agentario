@@ -102,3 +102,9 @@ body:has(.sig) main{padding-bottom:96px}
 .sig span{grid-column:1;font-size:.8rem;opacity:.8}
 .sig strong{grid-column:1;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1rem;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sig b{grid-column:2;grid-row:1 / span 2;font-size:1.4rem;color:var(--sun)}
+
+/* Habilidad descargable para Claude */
+.habilidad{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:18px 20px;margin:24px 0}
+.habilidad h2{margin-top:0}
+.habilidad ol{margin:12px 0 0;padding-left:20px;color:var(--ink-soft)}
+.habilidad li{margin:6px 0}

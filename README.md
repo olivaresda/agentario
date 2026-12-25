@@ -21,6 +21,15 @@ Los casos con `src` vienen de [agentusecases.ai](https://agentusecases.ai/), tra
 
 La página `#/instalar` presenta colecciones gratuitas de GitHub con agentes y habilidades listos, elegidas para profesionales que no programan: [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) de Anthropic, [Agency Agents](https://github.com/msitarzewski/agency-agents) y [Agent Skills](https://github.com/addyosmani/agent-skills) de Addy Osmani, más dos para programadores. Cada colección muestra sus casos de Agentario, marcados con el campo `rp` (`kwp`, `agency` o `addy`). Los clics a cada repositorio se registran como `clic-repositorio/<repo>`.
 
+## Habilidades propias para Claude
+
+Están en `habilidades/`, una carpeta por habilidad: `SKILL.md` (el método), `MI-CRITERIO.md` (lo llena cada persona), `references/configuracion.md`, `scripts/` (los cálculos) y `ejemplo/` (datos ficticios). Son originales: no copian las de Microsoft ni de otros.
+
+- Después de cambiar algo, corre `python3 herramientas/empaquetar-habilidades.py`. Revisa el formato y rehace los `.zip` que se descargan del sitio.
+- `habilidades/_comun/planillas.py` lee y escribe planillas; el empaquetador lo copia dentro de cada `.zip`.
+- Para ofrecer una habilidad en un caso, agrega `hb:"nombre-de-la-carpeta"` al caso en `index.html` y regenera las páginas. Aparece sola en «Listos para instalar».
+- Las descargas se miden en GoatCounter como `descargar-habilidad-agentario/<nombre>`.
+
 ## Escenarios de Microsoft Copilot Cowork
 
 Los casos `cowork-ms-*` parten de la biblioteca de escenarios de Microsoft (77), con prompts propios en español. El campo `sk:1` agrega en la página del caso el botón «Descargar la habilidad de Microsoft», que lleva al escenario oficial (`fo.u`). Los clics se registran como `descargar-habilidad/<caso>`. No se redistribuyen las habilidades de Microsoft.

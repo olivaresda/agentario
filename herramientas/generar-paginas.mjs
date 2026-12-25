@@ -203,7 +203,17 @@ for (const c of CASOS) {
   </div>${c.sk ? `
   <p class="tip">La habilidad oficial (archivo .zip, en inglés) se descarga en la página de Microsoft y se usa con Copilot Cowork, que requiere Microsoft 365 Copilot en tu empresa. Léela antes de instalarla. El prompt de abajo también funciona sin ella.</p>` : ''}
   <pre class="prompt" id="prompt">${esc(c.p)}</pre>
-  <p class="oferta" id="oferta" hidden>¿Te sirvió? <a href="/#/kit" data-kit-origen="caso-copiar">Arma tu kit con 5 casos para tu trabajo</a> o <a href="/#novedades" data-capitulo="caso-copiar">recibe gratis el capítulo 1</a>.</p>
+  ${c.hb ? `<section class="habilidad" aria-labelledby="habT">
+    <h2 id="habT">Habilidad para Claude</h2>
+    <p>¿Lo haces seguido? Instala la habilidad del Agentario: trae el método completo, los cálculos hechos por un programa y un archivo donde escribes tu propio criterio. En español, y funciona con cualquier plan de Claude.</p>
+    <p class="acciones"><a class="btn" href="/habilidades/${esc(c.hb)}.zip" download data-hab="${esc(c.hb)}">Descargar habilidad (.zip)</a></p>
+    <ol>
+      <li>En Claude, activa <strong>Settings › Capabilities › Code execution and file creation</strong>.</li>
+      <li>Entra a <a href="https://claude.ai/plugins" target="_blank" rel="noopener">claude.ai/plugins</a>, presiona <strong>Add › Upload plugin</strong> y sube el .zip sin abrirlo. Si tu menú muestra <strong>Customize</strong>, es en <strong>Skills › + › Upload a skill</strong>.</li>
+      <li>Escribe: «Muéstrame cómo funciona con los datos de ejemplo». Después, úsala con tus archivos.</li>
+    </ol>
+  </section>
+  ` : ''}<p class="oferta" id="oferta" hidden>¿Te sirvió? <a href="/#/kit" data-kit-origen="caso-copiar">Arma tu kit con 5 casos para tu trabajo</a> o <a href="/#novedades" data-capitulo="caso-copiar">recibe gratis el capítulo 1</a>.</p>
   ${fuentes ? `<p class="fuentes">${fuentes}</p>` : ''}
 </article>
 ${bandaLibro('caso-pagina')}
