@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gracias por tu compra · La experiencia es el código</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,700&family=Playfair+Display:wght@700&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+<!--
+  Página de regreso de Mercado Pago: aquí llega el comprador después de pagar y
+  deja su dirección. En el link de pago va como: https://laexperienciaeselcodigo.com/gracias
+  No carga los píxeles de publicidad, porque pide nombre, dirección y teléfono.
+-->
+<script>
+  /* Lee lo que Mercado Pago agrega a la dirección y luego la deja limpia */
+  (function () {
+    var p = new URLSearchParams(location.search);
+    var estado = (p.get('collection_status') || p.get('status') || '').toLowerCase();
+    var numero = p.get('payment_id') || p.get('collection_id') || '';
+    window.LIBRO = {
+      numero: /^\d+$/.test(numero) ? numero : '',
+      estado: /^[a-z_]+$/.test(estado) ? estado : '',
+      desde: p.get('desde') === 'portada' ? 'portada' : ''
+    };
+    var fallido = /^(rejected|cancelled|null|failure)$/.test(window.LIBRO.estado);
+    window.LIBRO.tipo = fallido ? 'fallido' : window.LIBRO.desde ? 'manual' : 'pago';
+    try { if (location.search) history.replaceState(null, '', location.pathname); } catch (e) {}
+  })();
+</script>
+<style>
+  :root {
+    --paper: #E9EEF2; --card: #FBFCFD; --ink: #14233A; --muted: #4E5E72; --line: #C3CDD7; --borde: #7C8B9C;
+    --pencil: #C9962B; --on-pencil: #14233A; --err: #A33A2B;
+    --sans: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #101B2C; --card: #172538; --ink: #E6ECF2; --muted: #A3B1C2; --line: #2C3D55; --borde: #6B7D95; --pencil: #E0B04A; --on-pencil: #101B2C; --err: #F0907F; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Literata", Georgia, "Times New Roman", serif; font-size: 1.1875rem; line-height: 1.6; }
+  a { color: inherit; text-underline-offset: 4px; }
+  a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--pencil); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 40rem; margin: 0 auto; padding: 0 1.5rem; }
+  header.wrap { padding-top: calc(1rem + env(safe-area-inset-top, 0px)); padding-bottom: 1rem; font: 600 1.0625rem/1.5 var(--sans); }
+  header a { text-decoration: none; display: inline-block; padding: .4rem 0; }
+  main.wrap { padding-top: .75rem; padding-bottom: calc(3.5rem + env(safe-area-inset-bottom, 0px)); }
+  h1 { font: 700 clamp(2.4rem, 7vw, 3.5rem)/1.08 "Playfair Display", Georgia, serif; margin: 0 0 .9rem; text-wrap: balance; }
+  h1:focus { outline: none; }
+  p { margin: 0 0 1.1rem; text-wrap: pretty; overflow-wrap: anywhere; }
+  .bajada { color: var(--muted); }
+  form { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1.5rem 1.25rem; margin-top: 1.75rem; display: grid; gap: 1.1rem; }
+  .campo { display: grid; gap: .4rem; }
+  label { font: 600 1.0625rem/1.4 var(--sans); }
+  input { width: 100%; min-height: 3.1rem; padding: .5rem .9rem; font: 400 1.125rem/1.4 "Literata", Georgia, serif; color: var(--ink); background: var(--paper); border: 1px solid var(--borde); border-radius: 3px; }
+  input[aria-invalid="true"] { border-color: var(--err); border-width: 2px; }
+  .miel { position: absolute; left: -9999px; }
+  .btn { display: inline-block; font: 600 1.3125rem/1.2 var(--sans); text-align: center; text-decoration: none; padding: 1rem 1.6rem; border-radius: 3px; border: 2px solid var(--ink); color: var(--ink); background: transparent; cursor: pointer; }
+  .btn.oro { background: var(--pencil); border-color: var(--pencil); color: var(--on-pencil); }
+  .btn:hover { filter: brightness(1.07); }
+  .btn[disabled] { opacity: .6; cursor: wait; }
+  .msg { font: 400 1.0625rem/1.5 var(--sans); margin: 0; }
+  .msg:empty { display: none; }
+  .msg.err { color: var(--err); }
+  .nota { font: 400 1rem/1.5 var(--sans); color: var(--muted); margin: 0; }
+</style>
+<script src="/precio.js" defer></script>
+</head>
+<body>
+  <header class="wrap"><a href="/">La experiencia es el código</a></header>
+  <main class="wrap">
+
+    <section id="v-direccion">
+      <h1 id="t-direccion">Gracias por tu compra</h1>
+      <p class="bajada" id="b-direccion">Me falta un dato: a dónde te envío el libro.</p>
+      <form id="form-direccion" novalidate>
+        <div class="campo"><label for="g-nombre">Nombre de quien recibe</label><input id="g-nombre" name="nombre" autocomplete="name" required></div>
+        <div class="campo"><label for="g-dir">Calle, número y departamento</label><input id="g-dir" name="direccion" autocomplete="street-address" required></div>
+        <div class="campo"><label for="g-comuna">Comuna y ciudad</label><input id="g-comuna" name="comuna" autocomplete="address-level2" required></div>
+        <div class="campo"><label for="g-correo">Correo, para mandarte el ebook y los capítulos</label><input id="g-correo" name="correo" type="email" autocomplete="email" required></div>
+        <div class="campo"><label for="g-fono">Teléfono, para el despacho</label><input id="g-fono" name="telefono" type="tel" autocomplete="tel" required></div>
+        <div class="campo"><label for="g-firma">¿A nombre de quién lo firmo? (opcional)</label><input id="g-firma" name="dedicatoria" autocomplete="off"></div>
+        <input class="miel" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn oro" type="submit">Enviar mi dirección</button>
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+        <p class="nota">Uso estos datos solo para enviarte el libro y lo que incluye tu compra.</p>
+      </form>
+    </section>
+
+    <section id="v-listo" hidden>
+      <h1 id="t-listo" tabindex="-1">Listo, ya tengo tu dirección</h1>
+      <p>El libro impreso sale el 5 de abril de 2027. Si te cambias de casa antes, escríbeme a <a href="mailto:dolivaresm@fen.uchile.cl">dolivaresm@fen.uchile.cl</a>.</p>
+      <p>Mientras tanto, empieza por el capítulo 1.</p>
+      <a class="btn" href="/capitulo-1/">Leer el capítulo 1</a>
+    </section>
+
+    <section id="v-fallido" hidden>
+      <h1>El pago no se completó</h1>
+      <p>Mercado Pago no registró el cobro. Puedes intentarlo de nuevo, con la misma tarjeta o con otra.</p>
+      <p><a class="btn oro" data-comprar data-nivel="fundador-reintento" href="https://mpago.li/1Zpqom6">Intentar de nuevo</a></p>
+      <p class="bajada">Si crees que sí te cobraron, escríbeme a <a href="mailto:dolivaresm@fen.uchile.cl">dolivaresm@fen.uchile.cl</a> antes de volver a pagar.</p>
+    </section>
+
+  </main>
+<script>
+(function () {
+  var CORREO = 'dolivaresm@fen.uchile.cl';
+  var L = window.LIBRO || { numero: '', estado: '', tipo: 'pago' };
+  var $ = function (id) { return document.getElementById(id); };
+
+  if (L.tipo === 'fallido') { $('v-direccion').hidden = true; $('v-fallido').hidden = false; document.title = 'El pago no se completó · La experiencia es el código'; }
+  if (L.tipo === 'manual') { $('t-direccion').textContent = '¿A dónde te envío el libro?'; $('b-direccion').textContent = 'Si ya pagaste, deja aquí tu dirección. Usa el mismo correo del pago, para encontrar tu compra.'; }
+  if (/^(pending|in_process|authorized)$/.test(L.estado)) $('b-direccion').textContent = 'Tu pago todavía se está procesando. Deja igual tu dirección y te aviso cuando se confirme.';
+
+  var f = $('form-direccion'), msg = $('msg'), btn = f.querySelector('button');
+  function val(n) { return f.elements[n].value.trim(); }
+  function falta(n, texto) {
+    f.elements[n].setAttribute('aria-invalid', 'true');
+    msg.textContent = texto; msg.className = 'msg err'; f.elements[n].focus();
+  }
+  f.addEventListener('input', function (e) { e.target.removeAttribute('aria-invalid'); if (msg.className === 'msg err') { msg.textContent = ''; msg.className = 'msg'; } });
+
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (f.elements._honey.value) return;
+    if (!val('nombre')) return falta('nombre', 'Escribe el nombre de quien recibe el libro.');
+    if (!/\d/.test(val('direccion'))) return falta('direccion', 'Escribe la calle con su número.');
+    if (!val('comuna')) return falta('comuna', 'Escribe la comuna y la ciudad.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('correo'))) return falta('correo', 'Revisa el correo: parece que falta algo.');
+    if (val('telefono').replace(/\D/g, '').length < 8) return falta('telefono', 'Revisa el teléfono: faltan números.');
+
+    btn.disabled = true; msg.textContent = 'Enviando…'; msg.className = 'msg';
+    fetch('https://formsubmit.co/ajax/' + encodeURIComponent(CORREO), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        recibe: val('nombre'), direccion: val('direccion'), comuna: val('comuna'),
+        email: val('correo').toLowerCase(), telefono: val('telefono'), firmar_a: val('dedicatoria') || '(sin indicar)',
+        pago_mercado_pago: L.numero || '(sin número: buscar por correo)', estado_del_pago: L.estado || '(sin dato)',
+        llego_desde: L.tipo === 'manual' ? 'enlace «¿Ya pagaste?»' : 'Mercado Pago',
+        _subject: 'Dirección de envío del libro: ' + val('nombre'), _template: 'table', _captcha: 'false'
+      })
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.success === false || j.success === 'false') throw new Error('envio'); });
+    }).then(function () {
+      $('v-direccion').hidden = true; $('v-listo').hidden = false; $('t-listo').focus(); window.scrollTo(0, 0);
+      try { window.goatcounter.count({ path: 'libro/direccion-enviada', title: 'Dejó su dirección de envío', event: true }); } catch (x) {}
+    }).catch(function () {
+      var cuerpo = 'Recibe: ' + val('nombre') + '\nDirección: ' + val('direccion') + '\nComuna: ' + val('comuna') + '\nTeléfono: ' + val('telefono') + '\nFirmar a: ' + val('dedicatoria') + (L.numero ? '\nPago: ' + L.numero : '');
+      msg.textContent = 'No pudimos enviar tu dirección. '; msg.className = 'msg err';
+      var a = document.createElement('a'); a.textContent = 'Mándamela por correo';
+      a.href = 'mailto:' + CORREO + '?subject=' + encodeURIComponent('Dirección de envío del libro') + '&body=' + encodeURIComponent(cuerpo);
+      msg.appendChild(a); msg.appendChild(document.createTextNode(': ya va escrita.'));
+    }).then(function () { btn.disabled = false; });
+  });
+})();
+</script>
+<!--
+  Medición de Agentario → libro, para pegar en laexperienciaeselcodigo.com
+  justo antes de </body>. Usa la misma cuenta de GoatCounter que Agentario
+  (agentario.goatcounter.com), así todo el recorrido queda en un solo panel.
+
+  Qué registra (todo aparece en el panel con el prefijo "libro/"):
+  - libro/visita/<origen>/<caso>     llegada al sitio del libro desde Agentario
+  - libro/ve-preventa/<origen>/<caso> la persona llegó a ver la sección #preventa
+  - libro/clic-pagar/<nivel>/<origen>/<caso> clic en un botón o enlace de pago
+  - libro/compra/<origen>/<caso>     llegada a una página de gracias (ver nota)
+
+  <origen> y <caso> salen de las marcas utm_medium y utm_content que pone
+  Agentario en cada enlace. Si la visita no viene de Agentario, se anota "directo".
+
+  Nota: para medir compras reales, configura en Mercado Pago la URL de retorno
+  de pago aprobado hacia una página de tu sitio cuya dirección contenga "gracias"
+  (por ejemplo https://laexperienciaeselcodigo.com/gracias).
+-->
+<script>
+(function () {
+  var GC = 'https://agentario.goatcounter.com/count';
+  var KEY = 'agentario-origen';
+  var p = new URLSearchParams(location.search);
+  var o = null;
+  try {
+    if (p.get('utm_source') === 'agentario') {
+      o = { medio: p.get('utm_medium') || 'otro', caso: p.get('utm_content') || 'sin-caso' };
+      sessionStorage.setItem(KEY, JSON.stringify(o));
+    } else {
+      o = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+    }
+  } catch (e) {}
+  var etiqueta = o ? o.medio + '/' + o.caso : 'directo';
+  var cola = [];
+  function contar(path, title, evento) {
+    var d = { path: path, title: title, event: !!evento };
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count(d); else cola.push(d);
+  }
+  var s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = GC;
+  s.dataset.goatcounterSettings = '{"no_onload":true}';
+  s.onload = function () { while (cola.length) window.goatcounter.count(cola.shift()); };
+  document.head.appendChild(s);
+
+  // Visita al sitio del libro (como página) y, si viene de Agentario, también como evento
+  contar('/sitio-libro' + location.pathname, 'Sitio del libro: ' + document.title);
+  if (o) contar('libro/visita/' + etiqueta, 'Llegó al libro desde Agentario · ' + etiqueta, true);
+
+  // Compra: regreso de Mercado Pago (no cuenta pagos rechazados ni a quien entra desde la portada)
+  if (window.LIBRO && window.LIBRO.tipo === 'pago') contar('libro/compra/' + etiqueta, 'Compra del libro · ' + etiqueta, true);
+
+  // Vio la sección de preventa
+  function observarPreventa() {
+    var sec = document.getElementById('preventa');
+    if (!sec || !('IntersectionObserver' in window)) return;
+    var visto = false;
+    new IntersectionObserver(function (es, obs) {
+      if (!visto && es.some(function (x) { return x.isIntersecting; })) {
+        visto = true; obs.disconnect();
+        contar('libro/ve-preventa/' + etiqueta, 'Vio la preventa · ' + etiqueta, true);
+      }
+    }, { threshold: 0, rootMargin: '0px 0px -40% 0px' }).observe(sec);
+  }
+
+  // Clic en pagar: enlaces o botones dentro de #preventa, o cualquier enlace a Mercado Pago
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('a,button'); if (!t) return;
+    var href = t.getAttribute('href') || '';
+    var enPreventa = !!t.closest('#preventa');
+    if (!enPreventa && !/mercadopago|mpago\.l[ai]|checkout|pago/i.test(href)) return;
+    var nivel = (t.closest('[data-nivel]') && t.closest('[data-nivel]').getAttribute('data-nivel')) ||
+      (t.textContent || 'boton').trim().toLowerCase().replace(/[^a-z0-9áéíóúñ ]/g, '').replace(/\s+/g, '-').slice(0, 30);
+    contar('libro/clic-pagar/' + nivel + '/' + etiqueta, 'Clic en pagar: ' + nivel + ' · ' + etiqueta, true);
+  }, true);
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', observarPreventa); else observarPreventa();
+})();
+</script>
+</body>
+</html>
