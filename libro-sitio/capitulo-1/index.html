@@ -13,7 +13,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Chapter","name":"Capítulo 1 · Preparar el entorno","position":1,
  "isPartOf":{"@type":"Book","name":"La experiencia es el código","alternativeHeadline":"IA agéntica para profesionales que saben lo que piden","author":{"@type":"Person","name":"Daniel Olivares"},"inLanguage":"es","url":"https://laexperienciaeselcodigo.com"},
@@ -158,7 +158,7 @@ pre code,pre.cmd code{display:block;background:none;padding:0;font:.8em/1.65 var
 .copy:hover{border-color:var(--gold)}
 .copy.ok{background:var(--open);border-color:var(--open);color:#fff}
 pre.cmd .copy{position:absolute;right:10px;top:7px}
-.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);opacity:0;background:var(--navy);color:var(--navy-ink);font:500 13px var(--mono);padding:10px 16px;border-radius:999px;transition:all .25s;pointer-events:none;z-index:50}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);opacity:0;background:var(--navy);color:var(--navy-ink);font:500 13px var(--mono);padding:10px 16px;border-radius:999px;transition:all .25s;pointer-events:none;z-index:50}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 
 /* Recuadros como en un libro de texto */
@@ -226,7 +226,18 @@ dialog.drawer::backdrop{background:rgba(10,12,18,.45)}
 
 a:focus-visible,button:focus-visible,.book:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media print{.bar,.side,.copy,.cover-spread,.toast{display:none}.sheet{box-shadow:none}}
+
+/* Barra fija: ver un agente y comprar el libro */
+.compra{position:sticky;bottom:0;z-index:30;background:var(--paper);border-top:1px solid var(--rule);box-shadow:0 -8px 24px -14px rgba(16,27,44,.4);font-family:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif}
+.compra-in{max-width:1180px;margin:0 auto;padding:12px clamp(12px,4vw,24px) calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:12px}
+.compra p{flex:1 1 auto;margin:0;font-size:18px;line-height:1.4;color:var(--ink-soft)}
+.compra p strong{color:var(--ink);font-weight:600}
+.compra a{text-align:center;white-space:nowrap;text-decoration:none;font-weight:600;font-size:19px;line-height:1.2;padding:13px clamp(6px,2vw,16px);border-radius:3px;border:2px solid var(--ink);color:var(--ink)}
+.compra a.comprar{background:var(--gold-bright);border-color:var(--gold-bright);color:#15223a}
+.compra a:hover{filter:brightness(1.07)}
+.compra a:focus-visible{outline:3px solid var(--gold-bright);outline-offset:3px}
+@media (max-width:759px){.compra p{display:none}.compra a{flex:1 1 0}}
+@media print{.compra,.bar,.side,.copy,.cover-spread,.toast{display:none}.sheet{box-shadow:none}}
 
 /* Componentes filosóficos y Voz Silver (6 nov 2026) */
 :root{--burg:#7a2e3a;--burg-bg:rgba(122,46,58,.06)}
@@ -245,6 +256,7 @@ blockquote.cita p{text-align:left!important}
 .box.terms .box-h{color:var(--violet)}
 </style>
 <script src="/pixeles.js" defer></script>
+<script src="/precio.js" defer></script>
 </head>
 <body>
 
@@ -256,7 +268,6 @@ blockquote.cita p{text-align:left!important}
   <button class="tool" type="button" id="bigger" aria-label="Letra más grande">A+</button>
   <button class="tool" type="button" id="mode" aria-label="Cambiar modo de lectura">Noche</button>
   <button class="tool" type="button" id="open-toc">Índice</button>
-  <a class="tool cta hide-s" href="https://laexperienciaeselcodigo.com/#preventa">Precompra</a>
   <span class="progress" id="progress"></span>
 </div></header>
 
@@ -1558,6 +1569,12 @@ Haz el cambio mínimo necesario, muéstrame qué cambiaste y explícame por qué
   </div>
 </dialog>
 
+<div class="compra" role="region" aria-label="Ver un agente o comprar el libro"><div class="compra-in">
+  <p><strong>La experiencia es el código</strong>, <span data-precio>$52.000</span> con envío incluido en Chile</p>
+  <a data-ver-agente href="https://agentario.laexperienciaeselcodigo.com/casos/minuta-reunion/" target="_blank" rel="noopener">Ver un agente</a>
+  <a class="comprar" data-comprar data-nivel="fundador-capitulo" href="https://mpago.li/1Zpqom6">Comprar el libro</a>
+</div></div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -1696,12 +1713,17 @@ Haz el cambio mínimo necesario, muéstrame qué cambiaste y explícame por qué
     }, { threshold: 0, rootMargin: '0px 0px -40% 0px' }).observe(sec);
   }
 
+  // Clic en "Ver un agente" de la barra fija
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('[data-ver-agente]')) contar('libro/ver-agente' + location.pathname, 'Clic en Ver un agente · ' + location.pathname, true);
+  }, true);
+
   // Clic en pagar: enlaces o botones dentro de #preventa, o cualquier enlace a Mercado Pago
   document.addEventListener('click', function (e) {
     var t = e.target.closest('a,button'); if (!t) return;
     var href = t.getAttribute('href') || '';
     var enPreventa = !!t.closest('#preventa');
-    if (!enPreventa && !/mercadopago|mpago\.la|checkout|pago/i.test(href)) return;
+    if (!enPreventa && !/mercadopago|mpago\.l[ai]|checkout|pago/i.test(href)) return;
     var nivel = (t.closest('[data-nivel]') && t.closest('[data-nivel]').getAttribute('data-nivel')) ||
       (t.textContent || 'boton').trim().toLowerCase().replace(/[^a-z0-9áéíóúñ ]/g, '').replace(/\s+/g, '-').slice(0, 30);
     contar('libro/clic-pagar/' + nivel + '/' + etiqueta, 'Clic en pagar: ' + nivel + ' · ' + etiqueta, true);
